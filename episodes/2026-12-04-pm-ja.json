@@ -1,0 +1,312 @@
+{
+ "title": "MiniMax、2.74兆パラメータのM4を発表",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月四日、金曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月4日、金曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、中国のミニマックスが発表した、大きなエーアイモデル、エムフォーの話など、五本お届けします。",
+   "show": "夕方は、中国の MiniMax が発表した、大きなAIモデル、M4 の話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "MiniMax、2.74兆パラメータのAIモデル「M4」を発表",
+   "points": [
+    "全体で2.74兆パラメータ。トークンごとに働くのは660億。文脈は100万トークン",
+    "Huawei の 950DT や T-Head の Zhenwu M890 など、複数のチップで動く",
+    "API などで提供。重みは、評価のあと数週間のうちに公開したいとしている"
+   ],
+   "url": "https://www.minimax.io/blog/m4",
+   "lines": [
+    {
+     "say": "まずは、中国のミニマックスです。新しいエーアイモデル、エムフォーを発表しました。パラメータは全部で、にーてんななよんちょうです。",
+     "show": "まずは、中国の MiniMax です。新しいAIモデル、M4 を発表しました。パラメータは全部で、2.74兆です。"
+    },
+    {
+     "say": "ファーウェイなどのチップで動くのが特徴です。重みも、数週間のうちに公開したいとしています。",
+     "show": "Huawei などのチップで動くのが特徴です。重みも、数週間のうちに公開したいとしています。"
+    }
+   ],
+   "details": [
+    "MiniMax の発表です。M4 は、全体で2.74兆パラメータ、トークンごとに働くパラメータは660億で、文脈の長さは100万トークン。はじめからマルチモーダルのモデルとして作られています。68あるアテンションの層すべてに、新しい疎なアテンション MSA2 を使い、トークンあたりの KV キャッシュを前の版の4分の1に減らしたとしています。",
+    "Huawei の 950DT と、T-Head の Zhenwu M890 SuperNode のほか、複数のチップで動きます。KV キャッシュの大部分を SSD に移す MFlashKV と組み合わせ、高価なメモリー（HBM）への依存を減らしました。性能については、多くの課題で中国のモデルやオープンソースのモデルの先頭にあるものの、海外の最良のモデルとはまだ大きな差がある、と書いています。",
+    "API、M Plan のサブスクリプション、MiniMax Code で使えます。API の価格は、100万トークンあたり入力0.80ドル、出力3.10ドル。重みは、安全性の評価と第三者による評価のあと、数週間のうちに公開したいとしています。公開版では、サイバーセキュリティの能力の一部を抑えてあるそうです。"
+   ],
+   "link": {
+    "url": "https://www.minimax.io/blog/m4",
+    "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
+    "site": "MiniMax",
+    "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp"
+   }
+  },
+  {
+   "label": "Amazon・Apple・Google など8社、新しい暗号への移行を急ぐよう共同で声明",
+   "points": [
+    "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の8社",
+    "NIST の耐量子暗号の標準へ、できるだけ早く移るよう呼びかけ",
+    "米 NSA が、AIによる脅威を理由に、移行を「ただちに」急ぐよう求めていた"
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+   "lines": [
+    {
+     "say": "二本目は、暗号の話です。アマゾン、アンソロピック、アップル、グーグルなど八社が、共同の声明を出しました。",
+     "show": "2本目は、暗号の話です。Amazon、Anthropic、Apple、Google など8社が、共同の声明を出しました。"
+    },
+    {
+     "say": "量子コンピューターの時代に向けた、新しい暗号の標準への切り替えを、できるだけ早く進めるよう、呼びかけています。アメリカ政府の指針を、支持するものです。",
+     "show": "量子コンピューターの時代に向けた、新しい暗号の標準への切り替えを、できるだけ早く進めるよう、呼びかけています。アメリカ政府の指針を、支持するものです。"
+    }
+   ],
+   "details": [
+    "Al Jazeera の12月3日の記事です。Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の8社が、水曜日の遅くに共同の声明を出しました。米国政府の指針を「強く支持する」とし、移行をできるだけ早く進めるよう、組織に呼びかけています。",
+    "移る先は、米国国立標準技術研究所（NIST）が2024年にまとめた、耐量子暗号の3つの標準（ML-KEM、ML-DSA、SLH-DSA）です。記事には、具体的な期限は書かれていません。",
+    "米国家安全保障局（NSA）は、政府のネットワークの運用者に、耐量子暗号の導入を「ただちに」急ぐよう求めました。AI企業が最近、古い暗号の標準の安全性にかかわる発見を明らかにした、としています。一方で、NSA、国家サイバー長官室、CISA は共同で、暗号に「差し迫った広い範囲の脅威」があるとは見ていない、とも述べています。"
+   ],
+   "link": {
+    "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+    "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+    "site": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25322653515251-1796283878.jpg?resize=1920%2C1440"
+   }
+  },
+  {
+   "label": "Black Forest Labs、約3秒で画像を作る FLUX 3.1 Image を公開",
+   "points": [
+    "100万画素の画像を約3秒で生成。生成も編集も、4K（1,600万画素）まで",
+    "塗った範囲だけを直す編集。参照する画像は、1回に10枚まで",
+    "100万画素の画像1枚あたり、速いモードで0.015ドル、品質のモードで0.030ドル"
+   ],
+   "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/",
+   "lines": [
+    {
+     "say": "三本目は、画像を作るエーアイです。ブラック・フォレスト・ラボが、フラックス・さんてんいち・イメージを公開しました。",
+     "show": "3本目は、画像を作るAIです。Black Forest Labs が、FLUX 3.1 Image を公開しました。"
+    },
+    {
+     "say": "百万画素の画像を、およそ三秒で作れるそうです。画像の一部だけを塗って直す編集や、フォーケーの解像度にも対応しています。",
+     "show": "100万画素の画像を、およそ3秒で作れるそうです。画像の一部だけを塗って直す編集や、4K の解像度にも対応しています。"
+    }
+   ],
+   "details": [
+    "Unite.AI の12月3日の記事です。FLUX 3.1 Image は、12月3日に、Image Studio と BFL の API で提供が始まりました。100万画素の画像の生成は約3秒。生成も編集も 4K（1,600万画素）まで対応し、BFL によると、最大の解像度でも15秒かからないそうです。",
+    "塗った範囲について変更を言葉で伝えると、塗っていない画素はそのまま残ります。API では、参照する画像を1回に10枚まで渡せて、商品の配置や、絵コンテの登場人物をそろえる用途が挙げられています。色を16進のコードで指定したり、画像の中の文字を差し替えたり訳したりもできます。",
+    "モードは2つで、機能は同じです。100万画素の画像1枚あたり、速いモードが0.015ドル、品質のモードが0.030ドル。BFL が示した順位では、前の FLUX 3 Image から14上がり、Nano Banana 2.1 を上回ったとしています。"
+   ],
+   "link": {
+    "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/",
+    "title": "Black Forest Labs Releases FLUX 3.1 Image with 4K Editing",
+    "site": "Unite.AI",
+    "image": "https://www.unite.ai/wp-content/uploads/2026/12/black-forest-labs-releases-flux-3-1-image-with-4k-editing.jpg"
+   }
+  },
+  {
+   "label": "Google、医療向けのAIモデル MedGemma 2 を公開。小さいほうは端末で動く",
+   "points": [
+    "12月3日に公開。Gemma 4 をもとにした 4B と 26B の2つ",
+    "4B は端末やモバイル向け。文字、画像、音声を受け取る",
+    "26B は病院のサーバーやプライベートクラウド向け。文字と画像を受け取る"
+   ],
+   "url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+   "lines": [
+    {
+     "say": "四本目は、医療です。グーグルが、医療向けのエーアイモデル、メドジェマ・ツーを公開しました。",
+     "show": "4本目は、医療です。Google が、医療向けのAIモデル、MedGemma 2 を公開しました。"
+    },
+    {
+     "say": "小さいほうのモデルは、モバイルなどの端末で動かせて、文字や画像のほか、音声も受け取れます。大きいほうは、病院のサーバー向けです。",
+     "show": "小さいほうのモデルは、モバイルなどの端末で動かせて、文字や画像のほか、音声も受け取れます。大きいほうは、病院のサーバー向けです。"
+    }
+   ],
+   "details": [
+    "Google の開発者向けサイトにあるモデルカードです。MedGemma 2 は、12月3日に2つのモデルが公開されました。どちらも Gemma 4 をもとにしていて、基本の構造は変えていません。Model Garden、Hugging Face、GitHub から入手でき、利用には Health AI Developer Foundations の利用規約が適用されます。",
+    "4B は、実質およそ45億パラメータ。端末、モバイル、手元の開発環境向けで、文字、画像（立体の画像や動画を含む）、音声を受け取り、文字で答えます。医療の問題集 MedQA では82.3で、前の MedGemma 1.5 4B の69.1から上がりました。ただし、一部の画像の課題では、前のモデルのほうが高い結果です。",
+    "26B は、全体で252億パラメータ、トークンごとに働くのは約38億の MoE のモデル。病院の中のサーバーやプライベートクラウド向けで、文字と画像を受け取ります。音声には対応していません。"
+   ],
+   "link": {
+    "url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+    "title": "MedGemma 2 | Health AI Developer Foundations | Google for Developers",
+    "site": "Google for Developers",
+    "image": "https://www.gstatic.com/devrel-devsite/prod/vc11e4c9d4c060345ba98585d538d4546e842f4a6ee5c5f9e85be4bd345767217/developers/images/opengraph/google-blue.png"
+   }
+  },
+  {
+   "label": "Axel Labs、7,480億パラメータの DeepSeek-V4.1-Flash を RTX 4090 1枚で動かす",
+   "points": [
+    "510.3GB ある公式の重みを、量子化し直さずにそのまま使用",
+    "GPU は RTX 4090（24GB）1枚。本体のメモリーを 468.1GiB 使う",
+    "撮影した1回の実行で、毎秒78.76トークン。短い問いでは平均42.81"
+   ],
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "lines": [
+    {
+     "say": "最後は、動かす側の話です。アクセル・ラボが、七千四百八十億パラメータのディープシーク・ブイ・よんてんいち・フラッシュを、ジーピーユー一枚で動かしたと報告しました。",
+     "show": "最後は、動かす側の話です。Axel Labs が、7,480億パラメータの DeepSeek-V4.1-Flash を、GPU 1枚で動かしたと報告しました。"
+    },
+    {
+     "say": "使ったのは、アールティーエックス・よんせんきゅうじゅう。ただし、本体のメモリーも、大量に使っています。",
+     "show": "使ったのは、RTX 4090。ただし、本体のメモリーも、大量に使っています。"
+    }
+   ],
+   "details": [
+    "Axel Labs の12月3日の報告です。動かしたのは、7,480億パラメータの DeepSeek-V4.1-Flash-1017。公式に配布されている 510.3GB の重み（FP8 と MXFP4）を、量子化し直さずに使いました。52個のファイルすべてを、SHA-256 で照合しています。",
+    "働いていた GPU は、メモリー 24GB の NVIDIA GeForce RTX 4090 が1枚。CPU は AMD EPYC 9534 で、同社のエンジン Axel Engine が、本体のメモリーを 468.1GiB 使いました。報告は、本体のメモリーがこの結果の大きな部分を占める、と書いています。",
+    "撮影した1回の実行では、6,862トークンを91.61秒で出力し、生成の速さは毎秒78.76トークン。短い問い18件の別のテストでは、平均で毎秒42.81トークンでした。約12万8,000トークンの入力では、最初のトークンが出るまで196.90秒かかっています。"
+   ],
+   "link": {
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+    "site": "Axel Labs",
+    "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、ミニマックスのエムフォー。ファーウェイなどのチップで動く、大きなモデルです。",
+   "show": "夕方の注目は、MiniMax の M4。Huawei などのチップで動く、大きなモデルです。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-04",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 117.19,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.531,
+   "show": "おつかれさまです、AIテックラジオです。12月4日、金曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.781,
+   "end": 14.386,
+   "show": "夕方は、中国の MiniMax が発表した、大きなAIモデル、M4 の話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.436,
+   "end": 24.375,
+   "show": "まずは、中国の MiniMax です。新しいAIモデル、M4 を発表しました。パラメータは全部で、2.74兆です。",
+   "part": 1
+  },
+  {
+   "start": 24.625,
+   "end": 30.822,
+   "show": "Huawei などのチップで動くのが特徴です。重みも、数週間のうちに公開したいとしています。",
+   "part": 1
+  },
+  {
+   "start": 31.872,
+   "end": 40.427,
+   "show": "2本目は、暗号の話です。Amazon、Anthropic、Apple、Google など8社が、共同の声明を出しました。",
+   "part": 2
+  },
+  {
+   "start": 40.677,
+   "end": 51.343,
+   "show": "量子コンピューターの時代に向けた、新しい暗号の標準への切り替えを、できるだけ早く進めるよう、呼びかけています。アメリカ政府の指針を、支持するものです。",
+   "part": 2
+  },
+  {
+   "start": 52.393,
+   "end": 59.433,
+   "show": "3本目は、画像を作るAIです。Black Forest Labs が、FLUX 3.1 Image を公開しました。",
+   "part": 3
+  },
+  {
+   "start": 59.683,
+   "end": 68.227,
+   "show": "100万画素の画像を、およそ3秒で作れるそうです。画像の一部だけを塗って直す編集や、4K の解像度にも対応しています。",
+   "part": 3
+  },
+  {
+   "start": 69.277,
+   "end": 75.901,
+   "show": "4本目は、医療です。Google が、医療向けのAIモデル、MedGemma 2 を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 76.151,
+   "end": 85.495,
+   "show": "小さいほうのモデルは、モバイルなどの端末で動かせて、文字や画像のほか、音声も受け取れます。大きいほうは、病院のサーバー向けです。",
+   "part": 4
+  },
+  {
+   "start": 86.545,
+   "end": 97.639,
+   "show": "最後は、動かす側の話です。Axel Labs が、7,480億パラメータの DeepSeek-V4.1-Flash を、GPU 1枚で動かしたと報告しました。",
+   "part": 5
+  },
+  {
+   "start": 97.889,
+   "end": 104.865,
+   "show": "使ったのは、RTX 4090。ただし、本体のメモリーも、大量に使っています。",
+   "part": 5
+  },
+  {
+   "start": 105.915,
+   "end": 112.005,
+   "show": "夕方の注目は、MiniMax の M4。Huawei などのチップで動く、大きなモデルです。",
+   "part": 6
+  },
+  {
+   "start": 112.255,
+   "end": 115.135,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.436
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.436,
+   "end": 31.872
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.872,
+   "end": 52.393
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.393,
+   "end": 69.277
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.277,
+   "end": 86.545
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 86.545,
+   "end": 105.915
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 105.915,
+   "end": 117.185
+  }
+ ],
+ "made_at": "2026-12-04T16:24:36"
+}
