@@ -1,0 +1,312 @@
+{
+ "title": "心臓発作を予測するAI、英NHSで承認",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月三日、木曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月3日、木曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、心臓発作のリスクを予測するエーアイが、イギリスの医療で使えるようになった話など、五本お届けします。",
+   "show": "夕方は、心臓発作のリスクを予測するAIが、イギリスの医療で使えるようになった話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "心臓発作のリスクを予測するAI「CaRi-Heart」、英 NHS で承認",
+   "points": [
+    "NICE が指針を公表。イングランドの NHS での利用を推奨",
+    "心臓の CT 画像から、冠動脈のまわりの脂肪の変化を読み、炎症を見つける",
+    "試験的な導入では、約半数でスタチンの処方が始まるか、量が増えた"
+   ],
+   "url": "https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2026/december/ai-technology-that-predicts-heart-attacks-approved-for-nhs-use",
+   "lines": [
+    {
+     "say": "まずは、イギリスです。心臓のシーティー画像から、心臓発作のリスクを予測するエーアイ、カリ・ハートが、イングランドの公的な医療、エヌエイチエスで使えるようになりました。",
+     "show": "まずは、イギリスです。心臓の CT 画像から、心臓発作のリスクを予測するAI、CaRi-Heart が、イングランドの公的な医療、NHS で使えるようになりました。"
+    },
+    {
+     "say": "血管のまわりの脂肪の変化から、画像では直接見えない炎症を見つけます。リスクの高い人には、薬などが提案されるそうです。",
+     "show": "血管のまわりの脂肪の変化から、画像では直接見えない炎症を見つけます。リスクの高い人には、薬などが提案されるそうです。"
+    }
+   ],
+   "details": [
+    "英国心臓財団（BHF）の12月2日の発表です。英国国立医療技術評価機構（NICE）が指針を公表し、胸の痛みのあとに心臓の CT 検査（CCTA）を受けるすべての人に、CaRi-Heart を使うよう推奨しました。CCTA は、イングランドで年に約30万件行われています。",
+    "オックスフォード大学のチャラランボス・アントニアデス教授のチームが開発し、大学発の企業 Caristo Diagnostics が製品にしました。CCTA の約80%では、はっきりした狭まりや詰まりが見つかりませんが、その中にも、のちに心臓発作を起こす人が多くいます。CaRi-Heart は、冠動脈のまわりの脂肪の変化から炎症を見つけ、そうした人のリスクを示します。",
+    "NHS イングランドで続いている試験的な導入では、1,600人を超える人のうち約半数が、リスクの見直しのあと、スタチンを初めて処方されるか、量を増やされました。オックスフォードの試算では、CCTA を受ける人の心臓による死亡の12%、心臓発作の11%を防げる可能性があるとしています。"
+   ],
+   "link": {
+    "url": "https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2026/december/ai-technology-that-predicts-heart-attacks-approved-for-nhs-use",
+    "title": "AI technology that predicts heart attacks approved for NHS use",
+    "site": "British Heart Foundation",
+    "image": "https://www.bhf.org.uk/-/media/news-images/2026/december/charis-1200x630.jpg?rev=e2bcd961c31b4a498d13a8a16a443782"
+   }
+  },
+  {
+   "label": "Opera、ChatGPT や Claude をブラウザーにつなぐ機能をだれでも使えるように",
+   "points": [
+    "Opera One に ChatGPT や Claude のアカウントをつなぐ「Browser Connector」",
+    "AIが、開いているタブを読む、比べる、履歴を探す、タブを閉じる",
+    "4月からの先行テストを終え、全員に提供。タブを閉じる機能は初めはオフ"
+   ],
+   "url": "https://www.makeuseof.com/opera-one-lets-you-connect-chatgpt-and-claude-in-case-you-cant-close-tabs-by-yourself-anymore/",
+   "lines": [
+    {
+     "say": "二本目は、ブラウザーのオペラです。チャット・ジーピーティーやクロードを、オペラ・ワンにつなぐ機能、ブラウザー・コネクターが、だれでも使えるようになりました。",
+     "show": "2本目は、ブラウザーの Opera です。ChatGPT や Claude を、Opera One につなぐ機能、Browser Connector が、だれでも使えるようになりました。"
+    },
+    {
+     "say": "エーアイが、開いているタブを読んで比べたり、閲覧の履歴を探したりできます。",
+     "show": "AIが、開いているタブを読んで比べたり、閲覧の履歴を探したりできます。"
+    }
+   ],
+   "details": [
+    "MakeUseOf の12月2日の記事です。Opera One に、ChatGPT か Claude のアカウントを無料でつなげます。専用の拡張機能は要りません。設定で「AI Services」を探し、Browser Connection を入れて、画面の手順どおりに認可します。",
+    "つなぐと、AIは開いているタブやページを読み、情報を比べ、閲覧の履歴を探せます。記事によると、ブラウザーの側が Model Context Protocol でタブをAIにつなぎます。開いている買い物のタブの商品を比べる、先週見たレシピを履歴から探す、といった使い方が挙げられています。",
+    "Browser Connector は、2026年4月から Opera One と Opera GX の先行版（Early Bird）で試されていました。データがAIに渡るのは、機能が有効な間だけ。履歴を読む、開いているページを見るといった操作には、明示的な同意が要り、許可はいつでも切り替えられます。"
+   ],
+   "link": {
+    "url": "https://www.makeuseof.com/opera-one-lets-you-connect-chatgpt-and-claude-in-case-you-cant-close-tabs-by-yourself-anymore/",
+    "title": "Opera One lets you connect ChatGPT and Claude in case you can't close tabs by yourself anymore",
+    "site": "MakeUseOf",
+    "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/opera-air-with-muo-website-on-macbook.jpeg"
+   }
+  },
+  {
+   "label": "ElevenLabs、クレタ島の方言を聞き取るAIに向けて100時間を録音",
+   "points": [
+    "ギリシャの Athena Research Center と協力。山あいの村アノギアで録音",
+    "クレタの方言も標準のギリシャ語も聞き取る、音声認識モデルを計画",
+    "録音したデータは、研究者が使えるように公開する"
+   ],
+   "url": "https://elevenlabs.io/blog/cretan-language",
+   "lines": [
+    {
+     "say": "三本目は、イレブン・ラボズです。ギリシャの、クレタ島の方言を、エーアイが聞き取れるようにする取り組みを紹介しました。",
+     "show": "3本目は、ElevenLabs です。ギリシャの、クレタ島の方言を、AIが聞き取れるようにする取り組みを紹介しました。"
+    },
+    {
+     "say": "山あいの村で、地元の人の話し声を、百時間ぶんを、録音しました。このデータは、研究者が使えるように公開するとしています。",
+     "show": "山あいの村で、地元の人の話し声を、100時間ぶんを、録音しました。このデータは、研究者が使えるように公開するとしています。"
+    }
+   ],
+   "details": [
+    "ElevenLabs の12月2日のブログ記事です。ギリシャの言語と文化の研究機関 Athena Research Center と協力し、クレタ島の山あいの村アノギアで、地元の話し手の声を100時間ぶんを、録音しました。ElevenLabs は、ギリシャ政府と覚書を結んでいます。",
+    "計画しているのは、クレタの方言を、標準のギリシャ語と同じように聞き取れる音声認識（speech-to-text）のモデルです。のちに ElevenAgents に加えることも考えられています。記事は、100時間は学習には控えめな量だが「出発点」だとしています。性能の数字や、公開の時期は示されていません。",
+    "クレタの方言は、ギリシャ政府のサービスで選べるようになる予定です。記事は、標準のギリシャ語で「女の子」を指す kopela が、クレタの方言で「男の子」を指す kopeli と似て聞こえる例を挙げています。"
+   ],
+   "link": {
+    "url": "https://elevenlabs.io/blog/cretan-language",
+    "title": "Building Voice AI That Understands the Cretan Dialect",
+    "site": "ElevenLabs",
+    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8hs1jc4lq2l-mandolin_canyon_16x9.webp"
+   }
+  },
+  {
+   "label": "ジェフ・ディーン氏の Discovery Loop、シードで12億ドルを調達",
+   "points": [
+    "Radical Ventures と Khosla Ventures が主導。Alphabet と200人を超える個人投資家も参加",
+    "まず、AIモデルを自動で開発するソフトウェアを作る",
+    "社員は43人。自動の改善ループを5,000回以上回したとしている"
+   ],
+   "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+   "lines": [
+    {
+     "say": "四本目は、グーグルの元チーフ・サイエンティスト、ジェフ・ディーンさんの会社、ディスカバリー・ループです。最初の資金調達で、十二億ドルを集めたと発表しました。",
+     "show": "4本目は、Google の元チーフサイエンティスト、ジェフ・ディーンさんの会社、Discovery Loop です。最初の資金調達で、12億ドルを集めたと発表しました。"
+    },
+    {
+     "say": "まず、エーアイのモデルを自動で開発する仕組みを作り、その先で、薬やエネルギーなどの研究を速めることを目指しています。",
+     "show": "まず、AIのモデルを自動で開発する仕組みを作り、その先で、薬やエネルギーなどの研究を速めることを目指しています。"
+    }
+   ],
+   "details": [
+    "SiliconANGLE の12月2日の記事です。シードラウンドは Radical Ventures と Khosla Ventures が共同で主導し、ほかのベンチャーキャピタル、Google の親会社 Alphabet、200人を超える個人投資家が参加しました。個人投資家には、ジェフリー・ヒントン氏、フェイフェイ・リー氏、ヤン・ルカン氏がいます。評価額は公表されていません。",
+    "CEO のディーン氏は、2011年に Google Brain を共同で立ち上げた人で、会社は8月に始まりました。共同創業者は、サンジェイ・ゲマワット氏、オリオール・ビニャルス氏、クオック・リー氏です。最初の目標は、AIモデルを自動で開発するソフトウェアのエンジン。Web サイトでは、創薬、発電、水の浄化、サイバーセキュリティを、その先の分野に挙げています。",
+    "これまでに、AIエージェント向けのファイルシステム、変更を追うバージョン管理、ハードウェアの使い方を最適化するスケジューラーを作りました。ディーン氏は、自動の改善ループを5,000回以上回し、初期の結果を少数の企業と共有し始めたとしています。資金は、チームを大きくするのに使います。"
+   ],
+   "link": {
+    "url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+    "title": "Jeff Dean's Discovery Loop raises $1.2B seed round to accelerate scientific research",
+    "site": "SiliconANGLE",
+    "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Discovery-Loop.png"
+   }
+  },
+  {
+   "label": "Novo Nordisk、AIとロボットで実験を24時間続けるラボを開設",
+   "points": [
+    "米マサチューセッツ州ウォルサムに、2億5,000万ドルの研究開発施設",
+    "ロボット、自動化、機械学習、AIを組み合わせた「Lab of the Future」",
+    "早い段階の企業を支えるプログラム「Novo Horizon」も開始"
+   ],
+   "url": "https://www.prnewswire.com/news-releases/novo-opens-state-of-the-art-ai-lab-and-launches-global-incubator-program-302954682.html",
+   "lines": [
+    {
+     "say": "五本目は、製薬のノボ・ノルディスクです。アメリカのマサチューセッツ州に、二億五千万ドルをかけた研究施設を開きました。",
+     "show": "5本目は、製薬の Novo Nordisk です。アメリカのマサチューセッツ州に、2億5,000万ドルをかけた研究施設を開きました。"
+    },
+    {
+     "say": "中には、ロボットとエーアイで、実験を二十四時間続けられるラボがあります。早い段階の企業を支えるプログラムも始めます。",
+     "show": "中には、ロボットとAIで、実験を24時間続けられるラボがあります。早い段階の企業を支えるプログラムも始めます。"
+    }
+   ],
+   "details": [
+    "12月2日の発表です。施設はマサチューセッツ州ウォルサムにあり、広さは20万平方フィート。費用は2億5,000万ドルです。",
+    "施設の中の「Lab of the Future」は、ロボット、自動化、機械学習、AIを組み合わせた自律型のラボで、実験を24時間365日動かせます。同社は、科学的な発見を速め、人によるミスを減らせるとしています。",
+    "Novo Horizon は、同社が力を入れる分野の、早い段階の取り組みを支える世界規模のインキュベーターで、ウォルサムが最初の拠点です。参加する企業は、実験の場所、専門知識、人のつながり、資金を得られます。対象は、糖尿病、肥満、関連する心臓・代謝の病気などの分野。ウォルサムでの募集は2027年の第1四半期に始まり、ほかの拠点は2027年のうちに発表する見通しです。"
+   ],
+   "link": {
+    "url": "https://www.prnewswire.com/news-releases/novo-opens-state-of-the-art-ai-lab-and-launches-global-incubator-program-302954682.html",
+    "title": "Novo opens state-of-the-art AI lab and launches global incubator program",
+    "site": "PR Newswire",
+    "image": "https://mmx.prnewswire.com/media/MS1989915/Novo-Logo.jpg?id=OA3108675&p=facebook"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、カリ・ハート。心臓のシーティー画像から、発作のリスクを、エーアイが予測します。",
+   "show": "夕方の注目は、CaRi-Heart。心臓の CT 画像から、発作のリスクを、AIが予測します。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-03",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 121.47,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.456,
+   "show": "おつかれさまです、AIテックラジオです。12月3日、木曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.706,
+   "end": 14.503,
+   "show": "夕方は、心臓発作のリスクを予測するAIが、イギリスの医療で使えるようになった話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.553,
+   "end": 27.02,
+   "show": "まずは、イギリスです。心臓の CT 画像から、心臓発作のリスクを予測するAI、CaRi-Heart が、イングランドの公的な医療、NHS で使えるようになりました。",
+   "part": 1
+  },
+  {
+   "start": 27.27,
+   "end": 35.793,
+   "show": "血管のまわりの脂肪の変化から、画像では直接見えない炎症を見つけます。リスクの高い人には、薬などが提案されるそうです。",
+   "part": 1
+  },
+  {
+   "start": 36.843,
+   "end": 46.283,
+   "show": "2本目は、ブラウザーの Opera です。ChatGPT や Claude を、Opera One につなぐ機能、Browser Connector が、だれでも使えるようになりました。",
+   "part": 2
+  },
+  {
+   "start": 46.533,
+   "end": 51.685,
+   "show": "AIが、開いているタブを読んで比べたり、閲覧の履歴を探したりできます。",
+   "part": 2
+  },
+  {
+   "start": 52.735,
+   "end": 60.66,
+   "show": "3本目は、ElevenLabs です。ギリシャの、クレタ島の方言を、AIが聞き取れるようにする取り組みを紹介しました。",
+   "part": 3
+  },
+  {
+   "start": 60.91,
+   "end": 70.286,
+   "show": "山あいの村で、地元の人の話し声を、100時間ぶんを、録音しました。このデータは、研究者が使えるように公開するとしています。",
+   "part": 3
+  },
+  {
+   "start": 71.336,
+   "end": 82.024,
+   "show": "4本目は、Google の元チーフサイエンティスト、ジェフ・ディーンさんの会社、Discovery Loop です。最初の資金調達で、12億ドルを集めたと発表しました。",
+   "part": 4
+  },
+  {
+   "start": 82.274,
+   "end": 90.445,
+   "show": "まず、AIのモデルを自動で開発する仕組みを作り、その先で、薬やエネルギーなどの研究を速めることを目指しています。",
+   "part": 4
+  },
+  {
+   "start": 91.495,
+   "end": 99.58,
+   "show": "5本目は、製薬の Novo Nordisk です。アメリカのマサチューセッツ州に、2億5,000万ドルをかけた研究施設を開きました。",
+   "part": 5
+  },
+  {
+   "start": 99.83,
+   "end": 108.182,
+   "show": "中には、ロボットとAIで、実験を24時間続けられるラボがあります。早い段階の企業を支えるプログラムも始めます。",
+   "part": 5
+  },
+  {
+   "start": 109.232,
+   "end": 116.293,
+   "show": "夕方の注目は、CaRi-Heart。心臓の CT 画像から、発作のリスクを、AIが予測します。",
+   "part": 6
+  },
+  {
+   "start": 116.543,
+   "end": 119.423,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.553
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.553,
+   "end": 36.843
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.843,
+   "end": 52.735
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.735,
+   "end": 71.336
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.336,
+   "end": 91.495
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 91.495,
+   "end": 109.232
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.232,
+   "end": 121.473
+  }
+ ],
+ "made_at": "2026-12-03T16:26:24"
+}

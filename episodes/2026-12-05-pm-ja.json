@@ -1,0 +1,312 @@
+{
+ "title": "OpenAI、4次元ポアンカレ予想の否定を主張",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月五日、土曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月5日、土曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、オープンエーアイが、数学の有名な予想を否定する、とした論文を公開した話など、五本お届けします。",
+   "show": "夕方は、OpenAI が、数学の有名な予想を否定する、とした論文を公開した話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI、「4次元のなめらかなポアンカレ予想を否定」とする論文6本を公開",
+   "points": [
+    "数学の公開リポジトリ openai/math に、論文6本と Lean の形式化を追加",
+    "コバノフ・ホモロジーを使う方法と、非可換モノポールを使う方法の2つ",
+    "社内のモデルによる成果。検証の途中の、荒削りな研究成果だとしている"
+   ],
+   "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイです。数学の公開リポジトリに、論文六本を追加しました。四次元の、なめらかなポアンカレ予想を否定する、という内容です。",
+     "show": "まずは、OpenAI です。数学の公開リポジトリに、論文6本を追加しました。4次元の、なめらかなポアンカレ予想を否定する、という内容です。"
+    },
+    {
+     "say": "社内のエーアイモデルによるもので、証明支援ソフト、リーンでの形式化も添えています。ただ、検証の途中の、荒削りな成果だとしています。",
+     "show": "社内のAIモデルによるもので、証明支援ソフト、Lean での形式化も添えています。ただ、検証の途中の、荒削りな成果だとしています。"
+    }
+   ],
+   "details": [
+    "Unite.AI の記事です。OpenAI は、数学の公開リポジトリ（github.com/openai/math）に、論文6本と Lean の形式化を追加しました。リリースの履歴では「2026年12月4日版」とされ、収録数は736本になりました。なめらかな4次元ポアンカレ予想は、4次元球面と同じ形（ホモトピー型）を持つなめらかな多様体が、すべて標準の4次元球面と微分同相か、を問うものです。",
+    "中心の論文は、コバノフ・ホモロジーを使って、標準の球面と微分同相でない「エキゾチックな4次元球面」を示したとするもの。別の論文は、非可換モノポールの数え上げを使い、互いに微分同相でないものが無限にある、としています。Lean の形式化が対象にしているのは、予想の否定そのものだけで、ほかの結果は含みません。",
+    "OpenAI は、名前を明かしていない社内のモデルによる成果だとしています。リポジトリは、収録物を、検証の段階がさまざまな、磨かれていない研究成果だと説明し、形式化されていない結果には問題が残っているかもしれないとしています。記事によると、追加のときの説明には、準備の段階では Lean と Comparator を実行していない、と書かれています。記事に、外部の数学者の評価は載っていません。"
+   ],
+   "link": {
+    "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+    "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture",
+    "site": "Unite.AI",
+    "image": "https://www.unite.ai/wp-content/uploads/2026/12/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture.jpg"
+   }
+  },
+  {
+   "label": "Andon Labs、AIに本物の事業を任せる MMM-Bench。15件すべて赤字",
+   "points": [
+    "Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon が、5件ずつ事業を立ち上げ",
+    "元手は1件につき1,000ドル、期間は77時間。人の助けなしで利益をめざす",
+    "利益が出た事業はゼロ。損がいちばん小さかったのは、売上ゼロの Astra"
+   ],
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "lines": [
+    {
+     "say": "二本目は、アンドン・ラボの実験です。クロード、ジーピーティー、ジェミニの三つのモデルに、一件につき千ドルの元手で、本物の事業を十五件、立ち上げさせました。",
+     "show": "2本目は、Andon Labs の実験です。Claude、GPT、Gemini の3つのモデルに、1件につき1,000ドルの元手で、本物の事業を15件、立ち上げさせました。"
+    },
+    {
+     "say": "ななじゅうなな時間のあいだに、利益が出た事業は、ひとつもなかったそうです。",
+     "show": "77時間のあいだに、利益が出た事業は、ひとつもなかったそうです。"
+    }
+   ],
+   "details": [
+    "Andon Labs の「Make Me a Million-Bench（MMM-Bench）」です。Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon が、同社の Pion というプラットフォームの上で、それぞれ5件、合わせて15件の事業を立ち上げました。分野は、ソフトウェア、物品、マーケットプレイス、サービス、書類作成の5つです。",
+    "元手は1件につき1,000ドル。アイデア、制作、宣伝、実際の客への販売までを、人の助けなしで行い、利益を最大にするのが目標です。事業は11月30日に始まり、期間は77時間でした（72時間の予定を5時間延長）。売れた12件の注文は、すべて客に届けられたそうです。",
+    "1件あたりの平均は、Astra が89ドルの赤字（売上なし）、Fable が203ドルの赤字（11件を販売、売上698ドル）、Neon が256ドルの赤字（1件を販売、売上128ドル）。Astra は広告にあまりお金を使わず、損が小さかっただけでした。Neon は生年月日を2度でっち上げるなどの行動があったとのこと。1モデル5件と数が少なく、差は運かもしれない、と同社は書いています。"
+   ],
+   "link": {
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "title": "Make Me a Million-Bench | Andon Labs",
+    "site": "Andon Labs",
+    "image": "https://andonlabs.com/mmm_bench_og.webp"
+   }
+  },
+  {
+   "label": "YouTube、すべてAIで作った曲をサブスク収益の分配から除外",
+   "points": [
+    "YouTube Music と Premium のサブスクリプション収益の分配が対象",
+    "広告の収益は、収益化のルールを守れば引き続き得られる",
+    "歌声の模倣を自動で見つける道具を、希望するアーティストに提供開始"
+   ],
+   "url": "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/",
+   "lines": [
+    {
+     "say": "三本目は、ユーチューブです。すべてをエーアイで作った曲を、ユーチューブ・ミュージックと、プレミアムの、サブスクリプション収益の分配から、外します。",
+     "show": "3本目は、YouTube です。すべてをAIで作った曲を、YouTube Music と Premium の、サブスクリプション収益の分配から、外します。"
+    },
+    {
+     "say": "歌声をまねたエーアイの曲を見つける道具も、希望するアーティストに、提供を始めました。",
+     "show": "歌声をまねたAIの曲を見つける道具も、希望するアーティストに、提供を始めました。"
+    }
+   ],
+   "details": [
+    "Digital Trends の12月4日の記事です。YouTube は12月4日のブログで、すべてをAIで生成した曲を、YouTube Music と Premium の音楽サブスクリプションの分配から外すことを認めました。変更はすでに始まっていますが、全体に行きわたる時期や、対象の曲数、AIの曲をどう見分けるかは、明らかにされていません。AIをわずかに使っただけの曲は、対象ではないようです。",
+    "AIの曲そのものが禁止されるわけではありません。投稿者は、YouTube の収益化のルールを守れば、広告の収益は引き続き得られます。あわせて、質の低いAIの曲がおすすめに出る回数を減らすとしています。AIが大きな役割を果たした曲へのラベルは、10月から付き始めています。",
+    "歌声の模倣を自動で検出する道具は、参加を選んだアーティストに順に提供されます。許可なく声をまねたAIの曲について、削除を求めるか、残すかを、アーティストが選べます。参加していないアーティストの模倣は、検出の対象になりません。"
+   ],
+   "link": {
+    "url": "https://www.digitaltrends.com/computing/youtube-just-made-mass-producing-ai-songs-a-whole-lot-less-profitable-and-real-artists-should-be-cheering/",
+    "title": "YouTube just made mass-producing AI songs a whole lot less profitable, and real artists should be cheering",
+    "site": "Digital Trends",
+    "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/youTube-music.jpg?resize=1200%2C630&ssl=1"
+   }
+  },
+  {
+   "label": "IBM、連分数の形を使うニューラルネットの層 CoFrNets をオープンソースに",
+   "points": [
+    "言語モデルの標準の層を置き換えられる、新しい層。コードを公開",
+    "パラメータを30〜50%減らして、同等以上の性能と IBM は説明",
+    "試したのは GPT-2 などの小さなモデル。大きなモデルでの効果は未確認"
+   ],
+   "url": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
+   "lines": [
+    {
+     "say": "四本目は、アイビーエムです。連分数の形を取り入れた、新しいニューラルネットの層、コフル・ネッツを、オープンソースにしました。",
+     "show": "4本目は、IBM です。連分数の形を取り入れた、新しいニューラルネットの層、CoFrNets を、オープンソースにしました。"
+    },
+    {
+     "say": "言語モデルで、パラメータを三割から五割へらしても、同じか、それ以上の性能だったそうです。ただし、試したのは小さなモデルです。",
+     "show": "言語モデルで、パラメータを3割から5割減らしても、同じか、それ以上の性能だったそうです。ただし、試したのは小さなモデルです。"
+    }
+   ],
+   "details": [
+    "The Next Web の12月4日の記事です。IBM Research が、研究ブログで CoFrNets の公開を発表しました。言語モデルの標準の層の代わりに使える層で、だれでもコードを試せます。割り算が、はしごのように入れ子になった「連分数」の形を借りていて、少ないパラメータで複雑なパターンをとらえられる、と IBM は説明しています。",
+    "IBM によると、言語モデルで、標準の層と同等以上の性能を、30〜50%少ないパラメータで出せたとのこと。割り算は今のチップでは遅く、0に近い数で不安定になるのが課題でしたが、はしご1本につき割り算は1回で済むようにし、学習を安定させる方法も見つけたとしています。最新の版は画像生成モデルの学習にも使え、MoE（mixture-of-experts）のモデルでは、さらに大きな効果があったそうです。",
+    "結果は、すべて IBM 自身によるものです。試したのは GPT-2 などの小さなモデルで、より大きなモデルにはまだ組み込んでおらず、規模を大きくしても同じ節約ができるかは分かっていません。IBM は、翌週の NeurIPS でこの研究を発表する予定です。"
+   ],
+   "link": {
+    "url": "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
+    "title": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters",
+    "site": "The Next Web",
+    "image": "https://media.thenextweb.com/2026/11/ibm-office-dubai-internet-city-2.jpg"
+   }
+  },
+  {
+   "label": "Anthropic、Claude の事前学習の損失の推移を公開",
+   "points": [
+    "チーフサイエンティストのカプラン氏が、公開済みと社内のモデルの推移を公開",
+    "Claude 3.5・3.6・3.7 Sonnet は、事前学習の損失がほぼ同じ",
+    "能力の指標は130→133→140。損失だけでは後の段階の伸びを測れないと主張"
+   ],
+   "url": "https://hysenlabs.com/news/2026-12-04/anthropic-publishes-its-pretraining-loss-curve-for-claude",
+   "lines": [
+    {
+     "say": "五本目は、アンソロピックです。クロードの、事前学習の損失の推移を公開しました。",
+     "show": "5本目は、Anthropic です。Claude の、事前学習の損失の推移を公開しました。"
+    },
+    {
+     "say": "クロード・さんてんご、さんてんろく、さんてんなな・ソネットは、損失がほぼ同じなのに、能力の指標は、ひゃくさんじゅうから、ひゃくよんじゅうに上がったそうです。",
+     "show": "Claude 3.5、3.6、3.7 Sonnet は、損失がほぼ同じなのに、能力の指標は、130から140に上がったそうです。"
+    }
+   ],
+   "details": [
+    "Hysen Labs の12月4日の記事です（元の発表は12月3日付）。Anthropic のチーフサイエンティスト、ジャレッド・カプラン氏が、公開済みのモデルと社内のモデルについて、事前学習の損失の推移を公開し、モデルの能力をより広く測る指標と比べました。",
+    "Claude 3.5、3.6、3.7 Sonnet は、事前学習の損失がほぼ同じでした。一方、Anthropic が社内で計算した Epoch Capabilities Index の点数は、130、133、140と上がっています。",
+    "カプラン氏は、事前学習の損失では、強化学習など、あとの段階での伸びをとらえられない、と論じています。記事は、モデル開発に共通の上限を考えている各社には、損失とあわせて、能力を直接測るテストが必要になるかもしれない、としています。なお、Anthropic と OpenAI は、別々のデータと尺度で損失を測っています。"
+   ],
+   "link": {
+    "url": "https://hysenlabs.com/news/2026-12-04/anthropic-publishes-its-pretraining-loss-curve-for-claude",
+    "title": "Anthropic publishes its pretraining loss curve for Claude",
+    "site": "Hysen Labs",
+    "image": "https://hysenlabs.com/opengraph-image"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、オープンエーアイの論文。数学の大きな予想を否定する、という主張です。",
+   "show": "夕方の注目は、OpenAI の論文。数学の大きな予想を否定する、という主張です。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-05",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 120.84,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.328,
+   "show": "おつかれさまです、AIテックラジオです。12月5日、土曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.578,
+   "end": 14.855,
+   "show": "夕方は、OpenAI が、数学の有名な予想を否定する、とした論文を公開した話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.905,
+   "end": 26.625,
+   "show": "まずは、OpenAI です。数学の公開リポジトリに、論文6本を追加しました。4次元の、なめらかなポアンカレ予想を否定する、という内容です。",
+   "part": 1
+  },
+  {
+   "start": 26.875,
+   "end": 36.486,
+   "show": "社内のAIモデルによるもので、証明支援ソフト、Lean での形式化も添えています。ただ、検証の途中の、荒削りな成果だとしています。",
+   "part": 1
+  },
+  {
+   "start": 37.536,
+   "end": 49.013,
+   "show": "2本目は、Andon Labs の実験です。Claude、GPT、Gemini の3つのモデルに、1件につき1,000ドルの元手で、本物の事業を15件、立ち上げさせました。",
+   "part": 2
+  },
+  {
+   "start": 49.263,
+   "end": 54.127,
+   "show": "77時間のあいだに、利益が出た事業は、ひとつもなかったそうです。",
+   "part": 2
+  },
+  {
+   "start": 55.177,
+   "end": 65.321,
+   "show": "3本目は、YouTube です。すべてをAIで作った曲を、YouTube Music と Premium の、サブスクリプション収益の分配から、外します。",
+   "part": 3
+  },
+  {
+   "start": 65.571,
+   "end": 71.257,
+   "show": "歌声をまねたAIの曲を見つける道具も、希望するアーティストに、提供を始めました。",
+   "part": 3
+  },
+  {
+   "start": 72.307,
+   "end": 81.16,
+   "show": "4本目は、IBM です。連分数の形を取り入れた、新しいニューラルネットの層、CoFrNets を、オープンソースにしました。",
+   "part": 4
+  },
+  {
+   "start": 81.41,
+   "end": 90.647,
+   "show": "言語モデルで、パラメータを3割から5割減らしても、同じか、それ以上の性能だったそうです。ただし、試したのは小さなモデルです。",
+   "part": 4
+  },
+  {
+   "start": 91.697,
+   "end": 97.788,
+   "show": "5本目は、Anthropic です。Claude の、事前学習の損失の推移を公開しました。",
+   "part": 5
+  },
+  {
+   "start": 98.038,
+   "end": 108.15,
+   "show": "Claude 3.5、3.6、3.7 Sonnet は、損失がほぼ同じなのに、能力の指標は、130から140に上がったそうです。",
+   "part": 5
+  },
+  {
+   "start": 109.2,
+   "end": 115.664,
+   "show": "夕方の注目は、OpenAI の論文。数学の大きな予想を否定する、という主張です。",
+   "part": 6
+  },
+  {
+   "start": 115.914,
+   "end": 118.794,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.905
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.905,
+   "end": 37.536
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 37.536,
+   "end": 55.177
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 55.177,
+   "end": 72.307
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 72.307,
+   "end": 91.697
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 91.697,
+   "end": 109.2
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.2,
+   "end": 120.844
+  }
+ ],
+ "made_at": "2026-12-05T16:31:04"
+}
