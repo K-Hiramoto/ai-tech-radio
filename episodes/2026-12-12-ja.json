@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-12",
+ "title": "Midjourney V9、入力中に画像が現れる",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月十二日、土曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月12日、土曜日の朝です。"
+  },
+  {
+   "say": "今日は、ミッドジャーニーの新しい画像モデル、ブイ・ナインなど、五本お届けします。",
+   "show": "今日は、Midjourneyの新しい画像モデル「V9」など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Midjourney、新しい画像モデル V9 を公開。入力中に画像が現れるライブプレビュー",
+   "points": [
+    "V8.2 の延長ではなく、新しい基盤モデル。プロンプトを打っているあいだに画像ができていく",
+    "指示の読み取りに計算を多く使う Thinking モードと、最大4Kをうたう2倍のアップスケーラー",
+    "契約者はウェブと Discord で利用できる。重みの公開や、公開の API はない"
+   ],
+   "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
+   "lines": [
+    {
+     "say": "まずは、ミッドジャーニーです。新しい画像モデル、ブイ・ナインを公開しました。プロンプトを入力しているあいだに、画像ができていく、ライブプレビューが付きました。",
+     "show": "まずは、Midjourneyです。新しい画像モデル「V9」を公開しました。プロンプトを入力しているあいだに画像ができていく、ライブプレビューが付きました。"
+    },
+    {
+     "say": "指示の読み取りに、計算を多く使う、シンキング・モードや、最大フォーケーをうたう、アップスケーラーも加わっています。",
+     "show": "指示の読み取りに計算を多く使う「Thinking モード」や、最大4Kをうたうアップスケーラーも加わっています。"
+    }
+   ],
+   "details": [
+    "AlphaSignal の12月9日付の記事によると、V9 は V8.2 を伸ばしたものではなく、新しい基盤モデルを使っています。プロンプトを打っているあいだに画像ができていくライブプレビューが付き、プロンプトは、およそ1,024トークンまで書けます。縦と横で別々に設定できるタイリングや、複数のスタイルの重み付けも加わりました。",
+    "Thinking モードは、プロンプトの読み取りに計算を多く回す設定です。物がたくさんある場面、はっきり決めた配置、画像の中の文字で、指示どおりになりやすい一方、見た目の質は少し下がることがあるとされています。アップスケーラーは2倍の専用の仕組みで、4Kは目標の値であり、細部まで保証するものではないと、記事は書いています。",
+    "いま契約している人は、ウェブのアプリと Discord で使えます。重みは公開されておらず、公開の API もありません。料金について記事は、公開前の情報からの見積もりとして、ふつうの生成で前のモデルより約20%多く、Thinking モードで約2倍としていますが、確定した値ではないとしています。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
+    "title": "Midjourney V9 Ships 4K Upscaling, Live Previews, and Thinking Mode",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode/v2/card.jpg"
+   }
+  },
+  {
+   "label": "Black Forest Labs、画像・動画・音声を参照して音付きの動画を作る FLUX 3.1 Video を提供",
+   "points": [
+    "画像・動画・音声の参照を最大8つ組み合わせて、音の合った動画を作る",
+    "長さは5〜20秒。解像度は HD から UHD まで、24fps の MP4",
+    "12月9日に API で一般提供。Design Arena の、参照から動画を作る2つのランキングで1位"
+   ],
+   "url": "https://ai.info/news/black-forest-labs-flux-3-1-video-audio-references",
+   "lines": [
+    {
+     "say": "次は、ブラック・フォレスト・ラブズです。動画を作るモデル、フラックス・さんてんいち・ビデオを、エーピーアイで提供し始めました。",
+     "show": "次は、Black Forest Labsです。動画を作るモデル「FLUX 3.1 Video」を、APIで提供し始めました。"
+    },
+    {
+     "say": "画像、動画、音声の参照を、最大八つまで組み合わせて、音の付いた、五秒から二十秒の動画を作れます。",
+     "show": "画像、動画、音声の参照を最大8つまで組み合わせて、音の付いた5秒から20秒の動画を作れます。"
+    }
+   ],
+   "details": [
+    "FLUX 3.1 Video は、1回の依頼で、画像・動画・音声の参照を最大8つまで組み合わせ、音の合った動画を作ります。文章から動画を作る、最初の1枚の画像を動かす、すでにある映像を編集する、といった使い方もできます。動画と音声の参照は、最初の20秒だけが使われます。",
+    "動画の長さは5〜20秒を1秒きざみで選ぶか、自動にできます。解像度は HD、FHD、QHD、UHD で、縦横比は 21:9 から 9:21 までの8種類。出力は、音の付いた 24fps の MP4 です。速さを優先する fast と、既定の quality の2つのモードがあります。",
+    "AI.info によると、12月9日の時点で、Design Arena の「複数の画像から動画」（Elo 1338）と「マルチモーダルから動画」（Elo 1400）の両方で1位でした。料金は出力の秒数ごとで、HD の参照からの生成と編集は、fast で1秒0.11ドル、quality で0.13ドル。12月23日までは50%引きです。とても長い動画や、参照の多い指示、動きの激しい場面は苦手だとされています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/black-forest-labs-flux-3-1-video-audio-references",
+    "title": "Black Forest Labs releases FLUX 3.1 Video with audio references",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F9b48e861-a6f9-465c-a2b5-c82b0a56c7ea.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Latent Labs、抗体を設計するモデル Latent-X3 を発表。AbbVie と提携",
+   "points": [
+    "学習で見ていない24の標的すべてで、結合する抗体を確認したと発表",
+    "標的ごとの成功率は、前の Latent-X2 の44%から100%に",
+    "数字は同社の発表で、第三者の検証はない。体内での効き目や安全性は、まだ調べられていない"
+   ],
+   "url": "https://mlq.ai/news/latent-labs-launches-latent-x3-antibody-model-and-signs-abbvie-deal/",
+   "lines": [
+    {
+     "say": "三本目は、レイテント・ラブズです。抗体を設計するモデル、レイテント・エックス・スリーを発表しました。学習で見ていない、二十四の標的すべてで、結合する抗体を確認できたそうです。",
+     "show": "3本目は、Latent Labsです。抗体を設計するモデル「Latent-X3」を発表しました。学習で見ていない24の標的すべてで、結合する抗体を確認できたそうです。"
+    },
+    {
+     "say": "数字は会社の発表で、第三者による検証は、まだありません。アッヴィとの提携も発表しました。",
+     "show": "数字は会社の発表で、第三者による検証は、まだありません。AbbVieとの提携も発表しました。"
+    }
+   ],
+   "details": [
+    "Latent Labs は、ロンドンとサンフランシスコに拠点を置く会社です。Latent-X3 は、作り直しや選別を繰り返さずに、1回で抗体を設計するモデルだとしています。同社によると、学習で見ていない24の標的すべてで結合する抗体が確認でき、多くは標的ごとに1枚のプレートぶんの設計から見つかりました。いちばん良い結合の強さの中央値は 5.21 nM だそうです。",
+    "設計した抗体のうち結合したものの割合は20.3%で、前の Latent-X2 の6倍近く。標的ごとの成功率は44%から100%になったとしています。MLQ.ai は、これらの数字が同社の製品ページと技術レポートによるもので、第三者の検証はないと書いています。体の中での動き、安全性、動物などでの効き目は、まだ調べられていません。",
+    "AbbVie との提携は12月10日の発表です。AbbVie の研究者が Latent Labs のモデルとエージェントを使えるようになり、AbbVie だけが使うモデルも一緒に開発します。対象は、免疫、神経科学、がんの分野の生物学的製剤で、金額は公表されていません。Latent-X3 は Latent Labs Platform で提供され、研究者は申し込んで使います。"
+   ],
+   "link": {
+    "url": "https://mlq.ai/news/latent-labs-launches-latent-x3-antibody-model-and-signs-abbvie-deal/",
+    "title": "Latent Labs launches Latent-X3 antibody model and signs AbbVie deal",
+    "site": "MLQ.ai",
+    "image": "https://mlq.ai/media/news_images/latent-labs-launches-latent-x3-antibody-model-and-signs-abbvie-deal.jpg"
+   }
+  },
+  {
+   "label": "Google、SynthID Detector で C2PA の来歴情報も確認できるように",
+   "points": [
+    "アップロードした画像・動画・音声について、SynthID の透かしと C2PA の Content Credentials を1か所で確認",
+    "透かしのパートナーに、新しく HeyGen が加わる",
+    "Google Cloud の Verify AI API は、画像向けに一般提供"
+   ],
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "lines": [
+    {
+     "say": "四本目は、グーグルです。エーアイの透かしを調べる、シンス・アイディー・ディテクターが、シー・ツー・ピーエーの来歴情報も、確認できるようになりました。",
+     "show": "4本目は、Googleです。AIの透かしを調べる「SynthID Detector」が、C2PAの来歴情報も確認できるようになりました。"
+    },
+    {
+     "say": "対象は、画像、動画、音声です。ベリファイ・エーアイ・エーピーアイも、画像向けに一般提供になりました。",
+     "show": "対象は、画像、動画、音声です。「Verify AI API」も、画像向けに一般提供になりました。"
+    }
+   ],
+   "details": [
+    "SynthID Detector は、アップロードされた画像・動画・音声に、SynthID の透かしが入っているかを調べる道具です。Google の12月10日付のブログによると、これに加えて、C2PA の Content Credentials（来歴の情報）も調べるようになり、2つの結果を1か所で見られます。",
+    "透かしのパートナーとして、Google、OpenAI、NVIDIA、Kakao、Apple に加えて、新しく HeyGen の名前が挙がっています。",
+    "Google Cloud の Verify AI API は、画像向けに一般提供になりました。C2PA の Content Credentials の確認と、より広い AI 画像の検出を、1つの API にまとめたものです。動画や音声を API で扱えるかどうかや、検出の精度の数字は、ブログには書かれていません。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "title": "New updates to SynthID Detector",
+    "site": "Google",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png"
+   }
+  },
+  {
+   "label": "NVIDIA の研究者、AI が書いた CUDA カーネルは「テストに通っても5.9%が安全でない」と報告",
+   "points": [
+    "8つのモデルが書いた CUDA カーネルのうち、評価に通った2,876本を調べた",
+    "170本（5.9%）に、メモリー安全性の違反かデータ競合。うち76本は、出力は正しいまま",
+    "最適化のループに検査を入れると、安全でないカーネルは17本から2〜6本に減った"
+   ],
+   "url": "https://i10x.ai/news/llm-generated-cuda-kernels-memory-safety-data-races-nvidia-study",
+   "lines": [
+    {
+     "say": "最後は、エヌビディアの研究者の論文です。エーアイが書いた、ジーピーユー向けのプログラム、クーダ・カーネルを調べました。",
+     "show": "最後は、NVIDIAの研究者の論文です。AIが書いた、GPU向けのプログラム「CUDAカーネル」を調べました。"
+    },
+    {
+     "say": "テストに通った、二千八百七十六本のうち、百七十本、およそ六パーセントに、安全上の問題が見つかったそうです。",
+     "show": "テストに通った2,876本のうち、170本（5.9%）に、メモリーの扱いなど、安全上の問題が見つかったそうです。"
+    }
+   ],
+   "details": [
+    "論文は「Correct but Unsafe」という題のプレプリント（arXiv:2612.06798）で、査読はまだ受けていません。201のタスクがある SOL-ExecBench で、Claude Opus 5.5、GPT-6 Sol、Gemini 3.1 Pro など8つのモデルにカーネルを書かせ、評価に通った2,876本（6,010本のうち47.9%）だけを、安全性の面から調べました。",
+    "170本（5.9%）に、メモリー安全性の違反かデータ競合がありました。100本がメモリー安全性の違反、85本がデータ競合で、両方あるものもあります。76本は、問題が起きる入力でも出力は正しいままでした。86本は、公開されたテストの大きさでは問題が出ず、許されているほかの大きさでだけ出ました。モデルごとの割合は、1.8%から10.0%まで幅があります。",
+    "実際に使われている最適化の仕組みでも、いちばん速いとして選ばれた12本のうち2本に違反が確かめられました。10回の最適化のループで GPT-6 Sol を試すと、検査なしでは157回のうち17回が安全でないカーネルで終わりましたが、検査を入れると2〜6回に減りました。プロンプトを変えるだけでは、はっきりした効果はなかったとしています。"
+   ],
+   "link": {
+    "url": "https://i10x.ai/news/llm-generated-cuda-kernels-memory-safety-data-races-nvidia-study",
+    "title": "LLM-Generated CUDA Kernels: 1 in 17 That Pass Tests Is Unsafe, NVIDIA Finds",
+    "site": "i10X News",
+    "image": "https://i10x.ai/news/wp-content/uploads/2026/12/llm-generated-cuda-kernels-memory-safety-data-races-nvidia-study-title.webp"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ミッドジャーニーのブイ・ナイン。入力中に画像が現れる、ライブプレビューが付きました。",
+   "show": "今日の注目は、MidjourneyのV9。入力中に画像が現れる、ライブプレビューが付きました。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 120.94,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.435,
+   "show": "おはようございます、AIテックラジオです。12月12日、土曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.685,
+   "end": 12.157,
+   "show": "今日は、Midjourneyの新しい画像モデル「V9」など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.207,
+   "end": 24.129,
+   "show": "まずは、Midjourneyです。新しい画像モデル「V9」を公開しました。プロンプトを入力しているあいだに画像ができていく、ライブプレビューが付きました。",
+   "part": 1
+  },
+  {
+   "start": 24.379,
+   "end": 32.166,
+   "show": "指示の読み取りに計算を多く使う「Thinking モード」や、最大4Kをうたうアップスケーラーも加わっています。",
+   "part": 1
+  },
+  {
+   "start": 33.216,
+   "end": 41.237,
+   "show": "次は、Black Forest Labsです。動画を作るモデル「FLUX 3.1 Video」を、APIで提供し始めました。",
+   "part": 2
+  },
+  {
+   "start": 41.487,
+   "end": 49.626,
+   "show": "画像、動画、音声の参照を最大8つまで組み合わせて、音の付いた5秒から20秒の動画を作れます。",
+   "part": 2
+  },
+  {
+   "start": 50.676,
+   "end": 63.433,
+   "show": "3本目は、Latent Labsです。抗体を設計するモデル「Latent-X3」を発表しました。学習で見ていない24の標的すべてで、結合する抗体を確認できたそうです。",
+   "part": 3
+  },
+  {
+   "start": 63.683,
+   "end": 70.638,
+   "show": "数字は会社の発表で、第三者による検証は、まだありません。AbbVieとの提携も発表しました。",
+   "part": 3
+  },
+  {
+   "start": 71.688,
+   "end": 82.301,
+   "show": "4本目は、Googleです。AIの透かしを調べる「SynthID Detector」が、C2PAの来歴情報も確認できるようになりました。",
+   "part": 4
+  },
+  {
+   "start": 82.551,
+   "end": 90.519,
+   "show": "対象は、画像、動画、音声です。「Verify AI API」も、画像向けに一般提供になりました。",
+   "part": 4
+  },
+  {
+   "start": 91.569,
+   "end": 99.655,
+   "show": "最後は、NVIDIAの研究者の論文です。AIが書いた、GPU向けのプログラム「CUDAカーネル」を調べました。",
+   "part": 5
+  },
+  {
+   "start": 99.905,
+   "end": 108.673,
+   "show": "テストに通った2,876本のうち、170本（5.9%）に、メモリーの扱いなど、安全上の問題が見つかったそうです。",
+   "part": 5
+  },
+  {
+   "start": 109.723,
+   "end": 116.507,
+   "show": "今日の注目は、MidjourneyのV9。入力中に画像が現れる、ライブプレビューが付きました。",
+   "part": 6
+  },
+  {
+   "start": 116.757,
+   "end": 118.89,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.207
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.207,
+   "end": 33.216
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.216,
+   "end": 50.676
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.676,
+   "end": 71.688
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.688,
+   "end": 91.569
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 91.569,
+   "end": 109.723
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.723,
+   "end": 120.94
+  }
+ ],
+ "made_at": "2026-12-12T08:24:50"
+}
