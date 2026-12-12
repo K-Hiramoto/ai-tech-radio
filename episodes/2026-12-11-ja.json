@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-11",
+ "title": "Claude Duet、150か国以上で一般提供",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月十一日、金曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月11日、金曜日の朝です。"
+  },
+  {
+   "say": "今日は、待機リストがなくなった、クロード・デュエットなど、五本お届けします。",
+   "show": "今日は、待機リストがなくなった「Claude Duet」など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Anthropic、自分から仕事を進めるエージェント Claude Duet を150か国以上で待機リストなしに",
+   "points": [
+    "研究プレビューが終わり、待機リストなしで使えるように。150を超える国が対象",
+    "Pro、Max、Ultra、Team のプランで、iOS、Android、Mac、ウェブから",
+    "欧州経済領域、英国、スイスはまだ対象外。時期は示されていない"
+   ],
+   "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+   "lines": [
+    {
+     "say": "まずは、アンソロピックです。自分から仕事を進めるエージェント、クロード・デュエットが、待機リストなしで使えるようになりました。",
+     "show": "まずは、Anthropicです。自分から仕事を進めるエージェント「Claude Duet」が、待機リストなしで使えるようになりました。"
+    },
+    {
+     "say": "百五十を超える国の、プロ、マックス、ウルトラ、チームのプランが対象です。ヨーロッパ経済領域、イギリス、スイスは、まだ含まれていません。",
+     "show": "150を超える国の、Pro、Max、Ultra、Teamのプランが対象です。欧州経済領域、英国、スイスは、まだ含まれていません。"
+    }
+   ],
+   "details": [
+    "Claude Duet は、メール、カレンダー、チャットなど、つないだサービスを見て、自分から作業を始めるエージェントです。専用のクラウド上のコンピューターとブラウザーで動くので、利用者が離れているあいだも作業を続けます。朝には、優先すること、予定の重なり、これからの会話をまとめた短い知らせを送ります。The Decoder によると、10月の発表のときより自分で進められる手順が増え、メール、カレンダー、文書の作業で確認を求める回数は、およそ3分の1減りました。",
+    "既定のモデルは Claude Opus 5.5 です。利用の上限は、Claude や Claude Code と共有で、財務モデルを作るような重い作業は、ふつうのチャットよりかなり多く使います。Enterprise の利用者は、担当の窓口を通じて、非公開のベータを申し込めます。進行中・保存済み・完了した作業を見られる「Tasks」のタブが加わり、アプリから Claude Code のプロジェクトを始めて、まとめることもできます。",
+    "欧州経済領域、英国、スイスについて、Anthropic は「次に対応する」としていますが、時期は示していません。支払いや削除などのリスクのある手順の前には、はっきりした承認を求めます。計画した手順が利用者の依頼に合っているかは、別の分類器による安全の仕組みが確かめます。Anthropic は、安全とプライバシーの詳しい内容を、数日のうちに公開するとしています。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+    "site": "THE DECODER",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png"
+   }
+  },
+  {
+   "label": "Google、文字起こしのモデル Gemini Transcribe 1 と Transcribe Live 1 を公開",
+   "points": [
+    "Transcribe 1 は録音向け。最長8時間を1回で処理し、93の言語に対応",
+    "Transcribe Live 1 はリアルタイム向け。88の言語に対応",
+    "Gemini API と Google AI Studio で、今日から使える"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "lines": [
+    {
+     "say": "次は、グーグルです。文字起こしのモデル、ジェミニ・トランスクライブ・ワンと、リアルタイム向けの、トランスクライブ・ライブ・ワンを公開しました。",
+     "show": "次は、Googleです。文字起こしのモデル「Gemini Transcribe 1」と、リアルタイム向けの「Transcribe Live 1」を公開しました。"
+    },
+    {
+     "say": "トランスクライブ・ワンは、最長八時間の録音を、一度に処理できます。前のモデルより、およそ三割速いそうです。",
+     "show": "Transcribe 1は、最長8時間の録音を一度に処理できます。前のモデルより、およそ3割速いそうです。"
+    }
+   ],
+   "details": [
+    "Gemini Transcribe 1 は、録音ずみの音声をまとめて文字にするモデルです。Google によると、前の Gemini 3.5 Transcribe より約30%速く処理します。単語ごとの時刻が付き、15分より短い録音では、最大8人の話し手を分けられます。Artificial Analysis の測定では、単語の誤り率は2.2%で、前の2.6%から下がったとしています。",
+    "Gemini Transcribe Live 1 は、音声エージェントや通話のための、ストリーミングのモデルです。8kHz の電話の音声にも対応します。Artificial Analysis のストリーミングの誤り率は2.6%だそうです。どちらのモデルも、1回の依頼につき最大1,000語の用語を登録して、聞き取りを寄せることができます。Gemini Audio のモデルとして、新しい名前の付け方を使う最初のモデルです。",
+    "開発者は Gemini API と Google AI Studio で使えます。企業向けには、Gemini for business で一般提供です。Gemini アプリと、YouTube の自動字幕（Shorts を含む）でも使われていて、Chrome と Google Antigravity にも広げているところです。Pipecat、Agora、LiveKit、Stream が、Live 1 を組み込んでいます。Google のブログは12月10日付で、料金は書かれていません。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title": "Accurate, robust transcription for real-world audio",
+    "site": "Google",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
+   }
+  },
+  {
+   "label": "Grafana Labs、監視データを扱うモデル O11y-1 Flash の重みを Apache 2.0 で公開",
+   "points": [
+    "Qwen3.8-27B をもとにした、オブザーバビリティ向けのモデル。自社で動かせる",
+    "o11y-bench の64問のうち52問を解いた。もとのモデルは41問、Claude Opus 5.5 は60問",
+    "エージェントが仕事をやりとげたかを判定する Gavel-1 のモデル群も発表"
+   ],
+   "url": "https://thenewstack.io/grafana-observability-ai-models/",
+   "lines": [
+    {
+     "say": "三本目は、グラ・ファナ・ラボです。システムの監視データを扱うモデル、オー・イレブン・ワイ・ワン・フラッシュの重みを、アパッチ・ライセンスで公開しました。",
+     "show": "3本目は、Grafana Labsです。システムの監視データを扱うモデル「O11y-1 Flash」の重みを、Apache 2.0のライセンスで公開しました。"
+    },
+    {
+     "say": "あわせて、エージェントが、頼まれた仕事をやりとげたかを判定するモデル、ガベル・ワンも発表しています。",
+     "show": "あわせて、エージェントが頼まれた仕事をやりとげたかを判定するモデル「Gavel-1」も発表しています。"
+    }
+   ],
+   "details": [
+    "O11y-1 Flash は、Qwen3.8-27B を追加で学習させたモデルです。Grafana の MCP サーバーと組み合わせて、監視のデータを会社の外に出さずに、エージェントがダッシュボードやデータソースを扱えるようにするねらいです。学習には、Grafana Assistant が社内の評価の課題を合成データの上で進めたときの、11,976件の例を使いました。",
+    "o11y-bench 1.1 は64の課題からなり、3回の試行すべてで解けた数を数えます。O11y-1 Flash は52、もとの Qwen3.8-27B は41、Claude Opus 5.5 は60でした。The New Stack によると、Grafana の技術者は、パラメータが20〜100倍ある重み公開のモデルに並ぶものもあったと話しています。",
+    "Gavel-1 は、会話を読んで、エージェントが「失敗した」「一部できた」「できた」の確率を出すモデルです。人が見直す会話を選ぶために使います。いちばん大きい Gavel-1 は Grafana Cloud での非公開プレビューで、Gavel-1 Flash と Gavel-1 Nano は重みを公開しています。Grafana の社内テスト（538セッション）では、Gavel-1 が88点、Gavel-1 Flash が64点、Nano が38点で、Nano のモデルカードには、合否の判定には頼れないと書かれています。"
+   ],
+   "link": {
+    "url": "https://thenewstack.io/grafana-observability-ai-models/",
+    "title": "Grafana's new AI model is built to catch agents that quietly fail",
+    "site": "The New Stack",
+    "image": "https://cdn.thenewstack.io/media/2026/12/8c6ae365-igor-omilaev-hjfs6ufkhoy-unsplash-scaled.jpg"
+   }
+  },
+  {
+   "label": "NVIDIA、Nemotron の学習に使ったデータセット72個の公開をまとめて紹介",
+   "points": [
+    "Nemotron 3 と 3.5 の7つのモデルの学習に使った、72のデータセットが公開されている",
+    "Nano と Super は約25兆トークン、Ultra は約20兆トークンで事前学習",
+    "公開しているのは学習データの一部。これからも増やしていくとしている"
+   ],
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "lines": [
+    {
+     "say": "四本目は、エヌビディアです。ネモトロンの七つのモデルの学習に使った、七十二のデータセットを公開していると、ブログで紹介しました。",
+     "show": "4本目は、NVIDIAです。Nemotronの7つのモデルの学習に使った、72のデータセットを公開していると、ブログで紹介しました。"
+    },
+    {
+     "say": "公開されているのは、学習データの一部です。これからも、公開するデータを増やしていくとしています。",
+     "show": "公開されているのは、学習データの一部です。これからも、公開するデータを増やしていくとしています。"
+    }
+   ],
+   "details": [
+    "NVIDIA が12月10日に Hugging Face のブログで紹介しました。対象は、Nemotron 3 の Nano、Super、Ultra、Nemotron 3.5 の Super VL、Lightning、Bolt E4B などです。Nano、Super、Ultra、3.5 Super VL は、Artificial Analysis の Openness Index で100点中83点だとしています。Mozilla が2026年9月に行った16のオープンなモデルの調査では、学習データを公開していたのは Nemotron だけだったそうです。",
+    "Ultra の事前学習のうち、9.1兆トークンは、Common Crawl の英語のウェブの文章から作った Nemotron-CC です。ほかに、コード、数学、STEM の推論、科学のコーディング、法律のデータが公開されています。学習後の調整のデータは、多くが合成で、DeepSeek、GLM、gpt-oss、Kimi、Mistral、phi-4、Qwen、Nemotron などのモデルで作ったと書かれています。",
+    "ブログには、公開したデータセットは「学習に使ったデータの一部」だと書かれています。画像のデータは、注釈と、もとの画像の場所だけを公開しています。NVIDIA は、5年間で260億ドルを、おもにオープンなモデルの開発に投じる計画だとしています。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "title": "The Open Data Behind Nemotron Models",
+    "site": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
+   }
+  },
+  {
+   "label": "珍しい病気の診断を助けるAI「RaDaR」、無作為化試験で医師の正答率を上げる",
+   "points": [
+    "RaDaR を使った医師の正答率は49.4%。ネット検索だけの医師は28.0%",
+    "一方、間違えた答えのうち、自信が高かった割合は RaDaR の側で多かった",
+    "320億パラメータのオープンソースのモデル。論文は Nature Medicine に掲載"
+   ],
+   "url": "https://ai.info/news/radar-rare-disease-diagnosis-randomized-trial",
+   "lines": [
+    {
+     "say": "最後は、医療の研究です。珍しい病気の診断を助ける、オープンソースのモデル、レーダーの無作為化試験が、ネイチャー・メディシンに載りました。",
+     "show": "最後は、医療の研究です。珍しい病気の診断を助けるオープンソースのモデル「RaDaR」の無作為化試験が、Nature Medicineに載りました。"
+    },
+    {
+     "say": "モデルを使った医師の正答率は、ネット検索だけの医師より、二十一・四ポイント高くなりました。一方で、間違えたときに、自信が高いことも多かったそうです。",
+     "show": "モデルを使った医師の正答率は、ネット検索だけの医師より21.4ポイント高くなりました。一方で、間違えたときに自信が高いことも多かったそうです。"
+    }
+   ],
+   "details": [
+    "試験には、28の病院の、内科、小児科、神経内科の医師76人が参加しました。医師は、まず1人で答え、そのあと割り当てられた手段を使って答えます。RaDaR とネット検索を使った36人の正答率は49.4%、ネット検索だけの40人は28.0%でした。手段を使う前は、13.3%と11.5%でした。症例は、北京協和医院の実際の症例をもとに用意したもので、診察中の患者ではありません。",
+    "AI.info が i10X News の報道として伝えたところでは、間違えた答えのうち、自信が「高い」「とても高い」だった割合は、RaDaR の側が65.9%、検索だけの側が27.1%でした。試験が測ったのは診断の正しさで、検査の指示、紹介、患者の経過は測っていません。",
+    "RaDaR（Rare Disease Navigator）は、320億パラメータの、推論する言語モデルです。公開されている49,170件の症例と、合成した104,666件の症例で学習しました。重みと学習データは Hugging Face に、コードは GitHub にあります。過去の症例をさかのぼった分析では、61.1%で、医師が最初に疑いを記録するより前に、最終の診断がモデルの上位5つの候補に入っていました。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/radar-rare-disease-diagnosis-randomized-trial",
+    "title": "Rare-disease AI improved doctors' accuracy in a randomized trial",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F16fbd75d-f948-47d5-87ef-f0db5a6bafaf.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、クロード・デュエット。メールや予定などの作業で、確認を求める回数が、およそ三分の一、減ったそうです。",
+   "show": "今日の注目は、Claude Duet。メールや予定などの作業で、確認を求める回数が、およそ3分の1減ったそうです。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 121.53,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.691,
+   "show": "おはようございます、AIテックラジオです。12月11日、金曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.941,
+   "end": 12.103,
+   "show": "今日は、待機リストがなくなった「Claude Duet」など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.153,
+   "end": 21.367,
+   "show": "まずは、Anthropicです。自分から仕事を進めるエージェント「Claude Duet」が、待機リストなしで使えるようになりました。",
+   "part": 1
+  },
+  {
+   "start": 21.617,
+   "end": 32.443,
+   "show": "150を超える国の、Pro、Max、Ultra、Teamのプランが対象です。欧州経済領域、英国、スイスは、まだ含まれていません。",
+   "part": 1
+  },
+  {
+   "start": 33.493,
+   "end": 42.432,
+   "show": "次は、Googleです。文字起こしのモデル「Gemini Transcribe 1」と、リアルタイム向けの「Transcribe Live 1」を公開しました。",
+   "part": 2
+  },
+  {
+   "start": 42.682,
+   "end": 50.607,
+   "show": "Transcribe 1は、最長8時間の録音を一度に処理できます。前のモデルより、およそ3割速いそうです。",
+   "part": 2
+  },
+  {
+   "start": 51.657,
+   "end": 60.841,
+   "show": "3本目は、Grafana Labsです。システムの監視データを扱うモデル「O11y-1 Flash」の重みを、Apache 2.0のライセンスで公開しました。",
+   "part": 3
+  },
+  {
+   "start": 61.091,
+   "end": 67.843,
+   "show": "あわせて、エージェントが頼まれた仕事をやりとげたかを判定するモデル「Gavel-1」も発表しています。",
+   "part": 3
+  },
+  {
+   "start": 68.893,
+   "end": 78.195,
+   "show": "4本目は、NVIDIAです。Nemotronの7つのモデルの学習に使った、72のデータセットを公開していると、ブログで紹介しました。",
+   "part": 4
+  },
+  {
+   "start": 78.445,
+   "end": 85.111,
+   "show": "公開されているのは、学習データの一部です。これからも、公開するデータを増やしていくとしています。",
+   "part": 4
+  },
+  {
+   "start": 86.161,
+   "end": 95.985,
+   "show": "最後は、医療の研究です。珍しい病気の診断を助けるオープンソースのモデル「RaDaR」の無作為化試験が、Nature Medicineに載りました。",
+   "part": 5
+  },
+  {
+   "start": 96.235,
+   "end": 107.329,
+   "show": "モデルを使った医師の正答率は、ネット検索だけの医師より21.4ポイント高くなりました。一方で、間違えたときに自信が高いことも多かったそうです。",
+   "part": 5
+  },
+  {
+   "start": 108.379,
+   "end": 117.093,
+   "show": "今日の注目は、Claude Duet。メールや予定などの作業で、確認を求める回数が、およそ3分の1減ったそうです。",
+   "part": 6
+  },
+  {
+   "start": 117.343,
+   "end": 119.477,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.153
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.153,
+   "end": 33.493
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.493,
+   "end": 51.657
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 51.657,
+   "end": 68.893
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 68.893,
+   "end": 86.161
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 86.161,
+   "end": 108.379
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 108.379,
+   "end": 121.527
+  }
+ ],
+ "made_at": "2026-12-11T08:30:25"
+}
