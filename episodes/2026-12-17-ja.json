@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-17",
+ "title": "Google、防御向けの Gemini Titanium",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月十七日、木曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月17日、木曜日の朝です。"
+  },
+  {
+   "say": "今日は、グーグルが発表した、サイバー防御のための新しいモデルなど、五本お届けします。",
+   "show": "今日は、Googleが発表した、サイバー防御のための新しいモデルなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google、サイバー防御向けのモデル Gemini Titanium を発表。使えるのは審査を通った組織だけ",
+   "points": [
+    "12月16日に発表。脆弱性の発見、修正、マルウェアの解析など7つの作業に向けて学習させたモデル",
+    "審査を通った政府機関、重要インフラの事業者、セキュリティ企業に、新しい枠「Fairwind Beacon」で提供",
+    "Chromium で未知の脆弱性を140件発見したと Google は説明。料金は入力100万トークン6ドル、出力30ドル"
+   ],
+   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。サイバー攻撃から守るためのモデル、ジェミニ・チタニウムを発表しました。使えるのは、審査を通った政府機関や、セキュリティ企業などに限られます。",
+     "show": "まずは、Googleです。サイバー攻撃から守るためのモデル、Gemini Titaniumを発表しました。使えるのは、審査を通った政府機関や、セキュリティ企業などに限られます。"
+    },
+    {
+     "say": "クロミウムでは、未知の弱点を、百四十件見つけたと説明しています。",
+     "show": "Chromiumでは、未知の弱点を、140件見つけたと説明しています。"
+    }
+   ],
+   "details": [
+    "CyberScoop の12月16日付の記事によると、Google は同日、サイバー防御に合わせた先端モデル Gemini Titanium を発表しました。Google によると、脆弱性の発見、エクスプロイト、ペネトレーションテスト、修正、マルウェアのリバースエンジニアリング、セキュリティ運用、AI システムのレッドチーミングの7つの作業に向けて学習させています。",
+    "利用は制限されていて、審査を通った政府機関、重要インフラの事業者、セキュリティ企業が、Fairwind プログラムの新しい枠「Fairwind Beacon」を通じて使います。Google DeepMind の Raluca Ada Popa 氏は、攻撃者がエージェントで攻撃を自動化し始めると、ふつうの防御では足りなくなる、という趣旨を書いています。",
+    "Google の説明では、初期のパートナーとの試験で、Chromium の未知の脆弱性を140件見つけました。Google が選んだ評価では、SEC-bench Pro が92.2%、SRE-Bench が99.2%。料金は100万トークンあたり入力6ドル、出力30ドルです。記事は、同じ日に4つの州が、ハッキングへの備えが不十分だとして Google を含む AI 企業を提訴したことも伝えています。"
+   ],
+   "link": {
+    "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon",
+    "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+    "site": "CyberScoop",
+    "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Screenshot-2026-12-16-at-2.16.07-PM.png"
+   }
+  },
+  {
+   "label": "Anthropic、社内で同時に動くエージェントは約43,000。社員約5,300人の約8倍と報告",
+   "points": [
+    "Anthropic Institute が12月15日に報告書を公表。10月に同時に動いていたエージェントは約43,000（8月は約30,000）",
+    "10以上のチームで動くエージェントは、3月の1%から10月は72%に",
+    "メインのコードベースに取り込まれた変更の90%超を、エージェントが書いた"
+   ],
+   "url": "https://opentools.ai/news/anthropic-43000-claude-agents-5300-employees-scaling-agents-report-findings-explained",
+   "lines": [
+    {
+     "say": "続いて、アンソロピックです。社内でのエージェントの使われ方を、報告書にまとめました。十月に同時に動いていたエージェントは、およそ四万三千。社員はおよそ五千三百人で、一人あたり八つほどになります。",
+     "show": "続いて、Anthropicです。社内でのエージェントの使われ方を、報告書にまとめました。10月に同時に動いていたエージェントは、およそ43,000。社員はおよそ5,300人で、1人あたり8つほどになります。"
+    },
+    {
+     "say": "十以上のチームで動くものは、三月の一パーセントから、七十二パーセントに増えたそうです。",
+     "show": "10以上のチームで動くものは、3月の1%から、72%に増えたそうです。"
+    }
+   ],
+   "details": [
+    "OpenTools の12月15日付の記事によると、Anthropic Institute は同日、報告書「Evidence from scaling agents at Anthropic」を公表しました。同時に動いていたエージェントは、8月の約30,000から10月は約43,000に。社員は約5,300人で、1人あたり約8つです。研究職の社員が1日に同時に動かす数の中央値は、3月の約3から10月は約10になりました。",
+    "10以上のチームで動くエージェントの割合は、3月の1%から10月は72%に。人がやれば1週間以上かかる仕事が占める割合も、3月の4%から10月は約70%になりました。100のエージェントのチームは、10のチームに比べて、最終的な点数の95%に約10倍速く届き、出力トークンは約1.14倍だった、という実験も載っています。",
+    "メインのコードベースに取り込まれた変更の90%超は、エージェントが書きました。一方で、確認の負担も数字で示されています。10月には、エージェントの出力トークンの約3分の1が、仕事の確認に使われました。あるエージェントのチームは、1日に61,435回、許可を求めたそうです。"
+   ],
+   "link": {
+    "url": "https://opentools.ai/news/anthropic-43000-claude-agents-5300-employees-scaling-agents-report-findings-explained",
+    "title": "Anthropic runs about 43,000 Claude agents for 5,300 staff: what its scaling-agents report found",
+    "site": "OpenTools",
+    "image": "https://imagedelivery.net/FCiXvK7dG4mSm_W_033WNA/editorial-news-8ac9f4ee9910eef55be894e3ffd5f0dcba5672cf2dbc55e5a56cc52f0c3d2014/editorialhero"
+   }
+  },
+  {
+   "label": "NVIDIA、重みを公開した初の判断モデル Nemotron 3.5 Decision を公開。80億パラメータ",
+   "points": [
+    "12月15日に発表。80億パラメータで、重みは Hugging Face から無料で入手できる",
+    "自社のデータで追加の学習ができる。確率の低い判断は、大きなモデルや人に回せる",
+    "Amazon、Google、Microsoft のクラウドや OpenRouter などでも提供。CrowdStrike、SAP などが早期に利用"
+   ],
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "lines": [
+    {
+     "say": "三本目は、エヌビディアです。簡単な判断を、速く安くこなす、判断モデルで、重みを公開した、ネモトロン・さんてんご・ディシジョンを出しました。",
+     "show": "3本目は、NVIDIAです。簡単な判断を、速く安くこなす、判断モデルで、重みを公開した、Nemotron 3.5 Decisionを出しました。"
+    },
+    {
+     "say": "大きさは八十億パラメータで、ハギング・フェイスから無料で手に入ります。追加の学習もできるそうです。",
+     "show": "大きさは80億パラメータで、Hugging Faceから無料で手に入ります。追加の学習もできるそうです。"
+    }
+   ],
+   "details": [
+    "TechCrunch の12月15日付の記事によると、NVIDIA は同日、Nemotron 3.5 Decision を発表しました。重みを公開した、カスタマイズできる80億パラメータのモデルで、Hugging Face から無料で入手できます。同社にとって、重みを公開した初めての判断モデルです。",
+    "利用者は、自分のデータで追加の学習（ポストトレーニング）をして、速さと正確さを上げられます。NVIDIA は、エージェントが動く前のセキュリティの確認や、確率の低い判断を大きなモデルや人に渡す使い方を挙げています。応答の速さや評価の点数は、記事には載っていません。",
+    "Amazon、Google、Microsoft のクラウドのほか、OpenRouter、Baseten、Lambda などでも提供されます。NVIDIA によると、CrowdStrike、Docusign、Factory、Harvey、Plurai、SAP、ServiceNow、Thoughtworks、Writer が早期に利用しています。記事によると、判断モデルは、簡単な繰り返しの作業で LLM の代わりになる速くて安いモデルで、9月に公開された TypeSafe AI の Jev がこの分野を作りました。"
+   ],
+   "link": {
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model | TechCrunch",
+    "site": "TechCrunch",
+    "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
+   }
+  },
+  {
+   "label": "Claude Code、声で会話しながら作業を頼める機能をベータ提供。Web とデスクトップで",
+   "points": [
+    "Anthropic が12月16日に開始。話しかけると、動いている Claude Code のセッションに作業を渡し、声で答える",
+    "Pro、Max、Ultra、Team プランが対象。ブラウザーの claude.ai/code と、デスクトップアプリで使える",
+    "許可の確認や計画の承認は、これまでどおり画面で操作する"
+   ],
+   "url": "https://businessupturn.com/technology/anthropic-adds-voice-conversations-to-claude-code-with-approvals-still-made-on-screen/",
+   "lines": [
+    {
+     "say": "四本目は、プログラミングを手伝う、クロード・コードです。声で会話しながら、作業を頼める機能が、ベータ版として加わりました。",
+     "show": "4本目は、プログラミングを手伝う、Claude Codeです。声で会話しながら、作業を頼める機能が、ベータ版として加わりました。"
+    },
+    {
+     "say": "話しかけると、動いているセッションに作業を渡して、声で答えます。許可の確認などは、これまでどおり、画面で操作します。",
+     "show": "話しかけると、動いているセッションに作業を渡して、声で答えます。許可の確認などは、これまでどおり、画面で操作します。"
+    }
+   ],
+   "details": [
+    "Business Upturn の12月16日付の記事によると、Anthropic は同日、Claude Code に声での会話をベータ版として加えました。話しかけると、すでに動いている Claude Code のセッションに作業が渡され、返事は声で読み上げられます。セッションがクラウドで動いていても、手元のマシンで動いていても使えます。",
+    "対象は、Pro、Max、Ultra、Team の各プランです。ブラウザーの claude.ai/code と、いまの Claude デスクトップアプリで使えます。",
+    "許可を求める確認や、計画の承認は、これまでどおり画面に出て、手で答える必要があります。ターミナル、VS Code との連携、モバイルアプリに声の会話が来るかどうかは、Anthropic は明らかにしていません。"
+   ],
+   "link": {
+    "url": "https://businessupturn.com/technology/anthropic-adds-voice-conversations-to-claude-code-with-approvals-still-made-on-screen/",
+    "title": "Anthropic adds voice conversations to Claude Code, with approvals still made on screen",
+    "site": "Business Upturn",
+    "image": "https://businessupturn.com/uploads/media/1797427420543-x70bb8-cc-final.webp"
+   }
+  },
+  {
+   "label": "Google、Gemini 4 を科学の研究に使った事例を公表。よく使われるシミュレーションソフト10本のうち9本を高速化",
+   "points": [
+    "引用の多いオープンソースのシミュレーションソフト10本のうち9本を高速化。63件の変更が取り込まれた",
+    "量子メモリーの理論の証明を研究者と見つけ、Lean 4 で検証。論文は査読前",
+    "3つの反応で800を超える酵素を設計して試験。タンパク質の構造予測の精度も向上"
+   ],
+   "url": "https://officechai.com/ai/google-says-gemini-4-helped-prove-passive-3d-quantum-memory-is-possible-boosted-alphafold-accuracy-and-sped-up-9-of-the-10-most-cited-science-codes/",
+   "lines": [
+    {
+     "say": "最後も、グーグルです。ジェミニ・フォーを、科学の研究に使った事例を公表しました。よく使われるシミュレーションのソフト、十本のうち九本を、速くしたそうです。",
+     "show": "最後も、Googleです。Gemini 4を、科学の研究に使った事例を公表しました。よく使われるシミュレーションのソフト、10本のうち9本を、速くしたそうです。"
+    },
+    {
+     "say": "量子メモリーの理論では、研究者と一緒に証明を見つけました。論文は、まだ査読の前です。",
+     "show": "量子メモリーの理論では、研究者と一緒に証明を見つけました。論文は、まだ査読の前です。"
+    }
+   ],
+   "details": [
+    "OfficeChai の記事によると、Google は12月15日の投稿で、Gemini 4 を科学に使った事例を紹介しました。引用の多いオープンソースのシミュレーションエンジン10本のうち9本を高速化。これらは年に37,000本を超える論文で引用されています。8つのパッケージ群で63件のプルリクエストが取り込まれ、実行時間は平均で最大54%短くなったそうです。",
+    "量子メモリーでは、Google DeepMind の客員研究者 Patrick Hayden 氏が Gemini と一緒に3次元のモデルを見つけ、証明を Lean 4 で検証しました。プレプリント（arXiv 2611.21749）で、査読はまだです。",
+    "酵素では、3つの反応で800を超える酵素を設計して試験しました。Rubisco は約300の版を設計し、約3分の1で CO2 の変換が速くなり、最大で1.37倍でした。タンパク質の構造予測では、CASP17 の15の対象で、AlphaFold 3 の TM スコアの平均が0.66から0.84に上がったとしています。"
+   ],
+   "link": {
+    "url": "https://officechai.com/ai/google-says-gemini-4-helped-prove-passive-3d-quantum-memory-is-possible-boosted-alphafold-accuracy-and-sped-up-9-of-the-10-most-cited-science-codes/",
+    "title": "Google Says Gemini 4 Helped Prove Passive 3D Quantum Memory Is Possible, Boosted AlphaFold Accuracy And Sped Up 9 Of The 10 Most-Cited Science Codes",
+    "site": "OfficeChai"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、グーグルのジェミニ・チタニウム。守る側のためのモデルを、相手を限って提供します。",
+   "show": "今日の注目は、GoogleのGemini Titanium。守る側のためのモデルを、相手を限って提供します。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 120.97,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.669,
+   "show": "おはようございます、AIテックラジオです。12月17日、木曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.919,
+   "end": 13.17,
+   "show": "今日は、Googleが発表した、サイバー防御のための新しいモデルなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.22,
+   "end": 25.751,
+   "show": "まずは、Googleです。サイバー攻撃から守るためのモデル、Gemini Titaniumを発表しました。使えるのは、審査を通った政府機関や、セキュリティ企業などに限られます。",
+   "part": 1
+  },
+  {
+   "start": 26.001,
+   "end": 30.971,
+   "show": "Chromiumでは、未知の弱点を、140件見つけたと説明しています。",
+   "part": 1
+  },
+  {
+   "start": 32.021,
+   "end": 46.517,
+   "show": "続いて、Anthropicです。社内でのエージェントの使われ方を、報告書にまとめました。10月に同時に動いていたエージェントは、およそ43,000。社員はおよそ5,300人で、1人あたり8つほどになります。",
+   "part": 2
+  },
+  {
+   "start": 46.767,
+   "end": 52.773,
+   "show": "10以上のチームで動くものは、3月の1%から、72%に増えたそうです。",
+   "part": 2
+  },
+  {
+   "start": 53.823,
+   "end": 63.871,
+   "show": "3本目は、NVIDIAです。簡単な判断を、速く安くこなす、判断モデルで、重みを公開した、Nemotron 3.5 Decisionを出しました。",
+   "part": 3
+  },
+  {
+   "start": 64.121,
+   "end": 70.798,
+   "show": "大きさは80億パラメータで、Hugging Faceから無料で手に入ります。追加の学習もできるそうです。",
+   "part": 3
+  },
+  {
+   "start": 71.848,
+   "end": 80.829,
+   "show": "4本目は、プログラミングを手伝う、Claude Codeです。声で会話しながら、作業を頼める機能が、ベータ版として加わりました。",
+   "part": 4
+  },
+  {
+   "start": 81.079,
+   "end": 89.826,
+   "show": "話しかけると、動いているセッションに作業を渡して、声で答えます。許可の確認などは、これまでどおり、画面で操作します。",
+   "part": 4
+  },
+  {
+   "start": 90.876,
+   "end": 101.969,
+   "show": "最後も、Googleです。Gemini 4を、科学の研究に使った事例を公表しました。よく使われるシミュレーションのソフト、10本のうち9本を、速くしたそうです。",
+   "part": 5
+  },
+  {
+   "start": 102.219,
+   "end": 108.779,
+   "show": "量子メモリーの理論では、研究者と一緒に証明を見つけました。論文は、まだ査読の前です。",
+   "part": 5
+  },
+  {
+   "start": 109.829,
+   "end": 116.539,
+   "show": "今日の注目は、GoogleのGemini Titanium。守る側のためのモデルを、相手を限って提供します。",
+   "part": 6
+  },
+  {
+   "start": 116.789,
+   "end": 118.922,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.22
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.22,
+   "end": 32.021
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.021,
+   "end": 53.823
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 53.823,
+   "end": 71.848
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.848,
+   "end": 90.876
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 90.876,
+   "end": 109.829
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.829,
+   "end": 120.972
+  }
+ ],
+ "made_at": "2026-12-17T08:30:16"
+}

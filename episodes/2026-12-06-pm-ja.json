@@ -1,0 +1,312 @@
+{
+ "title": "OpenAIとAnthropic、暗号の弱点を確認",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月六日、日曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月6日、日曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、オープンエーアイとアンソロピックが、暗号の弱点について共同で声明を出した話など、五本お届けします。",
+   "show": "夕方は、OpenAI と Anthropic が、暗号の弱点について共同で声明を出した話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI と Anthropic、未公開のモデルが暗号の弱点を見つけたと共同声明",
+   "points": [
+    "未公開のモデルが、インターネットを守る暗号の一部に弱点を見つけたと説明",
+    "NIST の耐量子暗号の標準には影響せず、差し迫った脅威ではないとしている",
+    "両社は、自社のシステムの耐量子暗号への移行を2027年前半に前倒し"
+   ],
+   "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイとアンソロピックの共同声明です。未公開のモデルが、インターネットを守る暗号の一部に、弱点を見つけたと明らかにしました。",
+     "show": "まずは、OpenAI と Anthropic の共同声明です。未公開のモデルが、インターネットを守る暗号の一部に、弱点を見つけたと明らかにしました。"
+    },
+    {
+     "say": "耐量子暗号の標準には影響がなく、差し迫った脅威ではない、としています。両社は、新しい暗号への移行を、二千二十七年の前半に早めるそうです。",
+     "show": "耐量子暗号の標準には影響がなく、差し迫った脅威ではない、としています。両社は、新しい暗号への移行を、2027年の前半に早めるそうです。"
+    }
+   ],
+   "details": [
+    "Engadget の記事（12月5日）です。OpenAI と Anthropic は土曜日に共同声明を出し、両社の未公開のモデルが「インターネットを守る暗号の一部に弱点を見つけた」と明らかにしました。弱点は、もとになっている数学の中にあり、以前からずっと存在していたものだ、と説明しています。",
+    "声明は、この発見が NIST の耐量子暗号の標準には影響せず、一般の人への差し迫った脅威でもない、としています。Anthropic が先に公開した格子暗号の論文とは関係がない、とも述べています。両社は、発見の内容に触れられる人を絞り、最も能力の高いモデルのまわりの安全対策を強めていて、方法や、見つけた正確な時期は公表しません。",
+    "両社は、自社のシステムの耐量子暗号への移行を2027年の前半に早め、業界全体の移行を支えるために政府と協力している、としています。記事によると、声明の数日前に、米国の政府機関が、AI企業からデジタル基盤の安全を脅かしうる発見の報告があったと発表し、NSA も同じ日に勧告を出していました。"
+   ],
+   "link": {
+    "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+    "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption - Engadget",
+    "site": "Engadget",
+    "image": "https://www.engadget.com/img/gallery/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/l-intro-1796499255.jpg"
+   }
+  },
+  {
+   "label": "Google DeepMind、AIが Lean 4 で形式化した論文 約2万8,000本を公開",
+   "points": [
+    "GitHub の formal-papers に、数学や計算機科学の論文27,939本ぶんを収録",
+    "形式化はAIが自律的に生成。大半のメタデータに Gemini 4 の名前",
+    "「まちがいはある前提で」。元の論文と内容が一致するとは限らない"
+   ],
+   "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+   "lines": [
+    {
+     "say": "二本目は、グーグル・ディープマインドです。数学や計算機科学の論文、およそ二万八千本を、エーアイが証明支援ソフト、リーンの形に書き直したものを、ギットハブで公開しました。",
+     "show": "2本目は、Google DeepMind です。数学や計算機科学の論文、およそ2万8,000本を、AIが証明支援ソフト、Lean の形に書き直したものを、GitHub で公開しました。"
+    },
+    {
+     "say": "エーアイが自律的に作ったもので、まちがいはある前提で見てほしい、としています。",
+     "show": "AIが自律的に作ったもので、まちがいはある前提で見てほしい、としています。"
+    }
+   ],
+   "details": [
+    "i10X News の記事（12月5日）です。Google DeepMind は、GitHub のリポジトリ google-deepmind/formal-papers で、研究論文を Lean 4 で形式化したものを公開しました。ブログなどでの告知はなかったようです。同サイトが12月5日に数えたところ、年代別の42のリポジトリに27,939本ぶんがあり、共有のライブラリ PaperLib も付いています。取り込みは続いていて、数は増えるかもしれません。",
+    "README は、形式化が「AIシステムによって自律的に生成された」と説明しています。同サイトの集計では、メタデータにモデル名として Gemini 4 と書かれているものが27,286本。証明の穴を示す sorry は0件でした。対象は CC BY などのオープンなライセンスの論文だけで、94% が2020年以降に出たものです。",
+    "DeepMind は、まちがいがあることを前提にしてほしい、としています。Lean の検査を通っても、それは Lean で書いた主張が Lean の定義から導かれることを示すだけで、元の論文と一致することは保証しません。1,109本には、論文の結果を「反証」した項目がありますが、これも元の論文の誤りの指摘として読むべきではない、と README は断っています。"
+   ],
+   "link": {
+    "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+    "title": "DeepMind Formal Papers: Gemini 4 Put 27,939 Papers in Lean, 1,109 With Refutations",
+    "site": "i10X News",
+    "image": "https://i10x.ai/news/wp-content/uploads/2026/12/deepmind-formal-papers-title.webp"
+   }
+  },
+  {
+   "label": "MiniMax、金融の実務でAIを試す Finance Last Exam。最高でも38.3点",
+   "points": [
+    "金融の専門家 約40人と作った28の課題。検査項目は1,335、致命的な誤りの関門が89",
+    "短い指示では、8モデルの平均が27.6点。最高は Claude Opus 5.5 の38.3点",
+    "方法と順位表は公開。課題そのものは、学習への混入を防ぐため非公開"
+   ],
+   "url": "https://www.minimax.io/blog/finance-last-exam",
+   "lines": [
+    {
+     "say": "三本目は、ミニマックスの、金融の実務でエーアイを試すベンチマークです。専門家およそ四十人と、二十八の課題を作りました。",
+     "show": "3本目は、MiniMax の、金融の実務でAIを試すベンチマークです。専門家およそ40人と、28の課題を作りました。"
+    },
+    {
+     "say": "短い指示で任せた場合、八つのモデルの平均は百点満点で二十七点六。いちばん高いクロード・オーパス・ごーてんごでも、三十八点三だったそうです。",
+     "show": "短い指示で任せた場合、8つのモデルの平均は100点満点で27.6。いちばん高い Claude Opus 5.5 でも、38.3だったそうです。"
+    }
+   ],
+   "details": [
+    "MiniMax の金融リサーチのチームによる記事（12月5日）です。Finance Last Exam（FLE）v1.0 は、AIエージェントの成果物が、上司（MD）の最終チェックを通る水準かどうかを測ります。古い版の混じったファイルや、食いちがうデータの入った資料置き場から、Excel のモデルやメモ、スライドを作らせます。課題は、PE、戦略コンサルティング、資産運用、保険、投資銀行の5分野で28件です。",
+    "採点は、合否で判定する1,335の項目と、ひとつでも落とすとその審査員の点が0になる89の「越えてはいけない線」で行います。審査は Anthropic、OpenAI、Google のモデルが担当し、MiniMax のモデルは加わっていません。短い指示での点は、Claude Opus 5.5 が38.3、GPT-6.2 Astra が36.7、Gemini 4 Neon が34.9。8モデルの平均は27.6で、くわしい手引きを渡すと45.7に上がりました。",
+    "方法、採点の流れ、28の課題の概要、順位表は公開されています。課題の本体（指示、資料、項目ごとの採点基準）は、学習データへの混入や過剰な適応を防ぐため、非公開です。なお、ベンチマークを作った MiniMax 自身のモデル M4（社内プレビュー）も順位表に入っていて、短い指示で18.4点でした。"
+   ],
+   "link": {
+    "url": "https://www.minimax.io/blog/finance-last-exam",
+    "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off? - MiniMax Research",
+    "site": "MiniMax",
+    "image": "https://file.cdn.minimax.io/public/fle-fig1_framework-1-1796443505053.png?x-oss-process=image/format,webp"
+   }
+  },
+  {
+   "label": "OpenRouter に、作り手を明かさない無料のモデル「Tinsel Alpha」",
+   "points": [
+    "12月4日に公開。コーディングやツール呼び出しを大量にこなす、小さなモデル",
+    "文脈は約100万トークン。意見を集めるため、無料で提供",
+    "入力と出力は提供元が保存することがあるが、学習には使わないとしている"
+   ],
+   "url": "https://openrouter.ai/stealth/tinsel-alpha",
+   "lines": [
+    {
+     "say": "四本目は、オープンルーターに登場した、ティンセル・アルファです。作り手を明かさないステルスモデルで、無料で使えます。",
+     "show": "4本目は、OpenRouter に登場した、Tinsel Alpha です。作り手を明かさないステルスモデルで、無料で使えます。"
+    },
+    {
+     "say": "コーディングやツールの呼び出しに向けた小さなモデルで、およそ百万トークンの文脈を扱えます。",
+     "show": "コーディングやツールの呼び出しに向けた小さなモデルで、およそ100万トークンの文脈を扱えます。"
+    }
+   ],
+   "details": [
+    "OpenRouter のモデルのページです。Tinsel Alpha は12月4日に公開されました。大量のコーディングやツールを使う作業に向けた小さなモデルで、的をしぼったコードの編集、ツールの呼び出し、文書からの情報の抜き出しに向く、と説明されています。意見を集めるために無料で提供する「ステルスモデル」だとしています。",
+    "文脈の長さは約100万トークン（1,048,576）。入力も出力も、100万トークンあたり0ドルです。提供元は「Stealth」の1つだけで、ページの表示では、応答が始まるまでの時間の中央値が8.33秒、速さは毎秒28トークンでした。",
+    "ページによると、入力と出力は提供元が保存することがありますが、学習には使われません。OpenRouter は、リクエストを届けているだけで、このモデルの開発元でも、持ち主でも、提供元でもない、としています。"
+   ],
+   "link": {
+    "url": "https://openrouter.ai/stealth/tinsel-alpha",
+    "title": "Tinsel Alpha - API Pricing & Providers",
+    "site": "OpenRouter",
+    "image": "https://openrouter.ai/en-US/stealth/tinsel-alpha/opengraph-image-vc0va0?e64ee705e9bb9143"
+   }
+  },
+  {
+   "label": "Gemini 4 Neon、公開から2週間で100兆トークンを処理とピチャイ氏",
+   "points": [
+    "API で処理したトークンが、公開から2週間で100兆を超えたと伝えられた",
+    "Google AI Ultra の有料会員は、Gemini 4 の公開から2倍以上に",
+    "会社による数字。内訳や、会員の実数は公表されていない"
+   ],
+   "url": "https://emergent.sh/news/gemini-4-neon-hits-100-trillion-api-tokens",
+   "lines": [
+    {
+     "say": "最後は、グーグルのジェミニ・フォー・ネオンです。ピチャイ・シーイーオーによると、公開から二週間で、処理したトークンが、百兆を超えたそうです。",
+     "show": "最後は、Google の Gemini 4 Neon です。ピチャイ CEO によると、公開から2週間で、処理したトークンが、100兆を超えたそうです。"
+    },
+    {
+     "say": "有料プラン、グーグル・エーアイ・ウルトラの会員も、ジェミニ・フォーの公開から、二倍以上に増えたとのことです。",
+     "show": "有料プラン、Google AI Ultra の会員も、Gemini 4 の公開から、2倍以上に増えたとのことです。"
+    }
+   ],
+   "details": [
+    "Emergent の記事（12月5日）です。Google のスンダー・ピチャイ CEO の話として、Gemini 4 Neon が、公開から最初の2週間で「100兆を超える API トークン」を処理した、と伝えています。Gemini 4 Neon は、2026年11月に公開されたモデルです。",
+    "あわせて、Google AI Ultra の有料会員が、Gemini 4 の公開から2倍以上に増えた、とも伝えています。Google AI Ultra は、Google のいちばん上の有料プランです。",
+    "記事は、どちらも会社が出した数字で、第三者が確かめたものではない、と断っています。トークンの内訳（企業、スタートアップ、自社の製品など）や、Ultra の会員の実数は公表されていません。"
+   ],
+   "link": {
+    "url": "https://emergent.sh/news/gemini-4-neon-hits-100-trillion-api-tokens",
+    "title": "Gemini 4 Neon Hits 100 Trillion API Tokens in Two Weeks",
+    "site": "Emergent",
+    "image": "https://cdn.prod.website-files.com/6a0f028de6df6a6fd88c3f89/6b1369a6131960a21004cec7_6b1369a48884ec1cce6ca662_gemini-4-neon-hits-100-trillion-api-tokens-two-weeks.avif"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、オープンエーアイとアンソロピックの共同声明。エーアイが、暗号の弱点を見つけた、という話です。",
+   "show": "夕方の注目は、OpenAI と Anthropic の共同声明。AIが、暗号の弱点を見つけた、という話です。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-06",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 123.23,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.445,
+   "show": "おつかれさまです、AIテックラジオです。12月6日、日曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.695,
+   "end": 14.631,
+   "show": "夕方は、OpenAI と Anthropic が、暗号の弱点について共同で声明を出した話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.681,
+   "end": 25.612,
+   "show": "まずは、OpenAI と Anthropic の共同声明です。未公開のモデルが、インターネットを守る暗号の一部に、弱点を見つけたと明らかにしました。",
+   "part": 1
+  },
+  {
+   "start": 25.862,
+   "end": 36.827,
+   "show": "耐量子暗号の標準には影響がなく、差し迫った脅威ではない、としています。両社は、新しい暗号への移行を、2027年の前半に早めるそうです。",
+   "part": 1
+  },
+  {
+   "start": 37.877,
+   "end": 50.336,
+   "show": "2本目は、Google DeepMind です。数学や計算機科学の論文、およそ2万8,000本を、AIが証明支援ソフト、Lean の形に書き直したものを、GitHub で公開しました。",
+   "part": 2
+  },
+  {
+   "start": 50.586,
+   "end": 55.909,
+   "show": "AIが自律的に作ったもので、まちがいはある前提で見てほしい、としています。",
+   "part": 2
+  },
+  {
+   "start": 56.959,
+   "end": 66.175,
+   "show": "3本目は、MiniMax の、金融の実務でAIを試すベンチマークです。専門家およそ40人と、28の課題を作りました。",
+   "part": 3
+  },
+  {
+   "start": 66.425,
+   "end": 76.494,
+   "show": "短い指示で任せた場合、8つのモデルの平均は100点満点で27.6。いちばん高い Claude Opus 5.5 でも、38.3だったそうです。",
+   "part": 3
+  },
+  {
+   "start": 77.544,
+   "end": 85.341,
+   "show": "4本目は、OpenRouter に登場した、Tinsel Alpha です。作り手を明かさないステルスモデルで、無料で使えます。",
+   "part": 4
+  },
+  {
+   "start": 85.591,
+   "end": 91.426,
+   "show": "コーディングやツールの呼び出しに向けた小さなモデルで、およそ100万トークンの文脈を扱えます。",
+   "part": 4
+  },
+  {
+   "start": 92.476,
+   "end": 101.628,
+   "show": "最後は、Google の Gemini 4 Neon です。ピチャイ CEO によると、公開から2週間で、処理したトークンが、100兆を超えたそうです。",
+   "part": 5
+  },
+  {
+   "start": 101.878,
+   "end": 108.662,
+   "show": "有料プラン、Google AI Ultra の会員も、Gemini 4 の公開から、2倍以上に増えたとのことです。",
+   "part": 5
+  },
+  {
+   "start": 109.712,
+   "end": 118.053,
+   "show": "夕方の注目は、OpenAI と Anthropic の共同声明。AIが、暗号の弱点を見つけた、という話です。",
+   "part": 6
+  },
+  {
+   "start": 118.303,
+   "end": 121.183,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.681
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.681,
+   "end": 37.877
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 37.877,
+   "end": 56.959
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.959,
+   "end": 77.544
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 77.544,
+   "end": 92.476
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 92.476,
+   "end": 109.712
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.712,
+   "end": 123.233
+  }
+ ],
+ "made_at": "2026-12-06T16:30:31"
+}
