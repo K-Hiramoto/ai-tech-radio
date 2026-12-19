@@ -1,0 +1,312 @@
+{
+ "title": "OpenAI、見ながら話す GPT-Live-1.2",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十九日、土曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月19日、土曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、オープンエーアイの、映像を見ながら話せる音声モデル、ジーピーティー・ライブ・いってんに、など、五本お届けします。",
+   "show": "夕方は、OpenAI の、映像を見ながら話せる音声モデル GPT-Live-1.2 など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI、聞く・話す・見るを同時にこなす音声モデル GPT-Live-1.2 を公開。ChatGPT の有料プランで標準に",
+   "points": [
+    "GPT-Live-1 の、聞きながら話すしくみを映像に広げた。カメラや共有した画面を見ながら会話できる",
+    "ChatGPT の Plus・Pro・Business・Enterprise で標準の音声モデルに。映像と画面共有は iOS と Android で",
+    "API でも提供。ChatGPT には15の声を足し、11言語で計41に"
+   ],
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイです。新しい音声モデル、「ジーピーティー・ライブ・いってんに」を公開しました。聞く、話す、に加えて、カメラや画面の映像を、同時に見られます。",
+     "show": "まずは、OpenAI です。新しい音声モデル「GPT-Live-1.2」を公開しました。聞く、話す、に加えて、カメラや画面の映像を、同時に見られます。"
+    },
+    {
+     "say": "チャットジーピーティーの有料プランで、標準の音声モデルになります。",
+     "show": "ChatGPT の有料プランで、標準の音声モデルになります。"
+    }
+   ],
+   "details": [
+    "OpenAI の発表（12月18日付）によります。家具の組み立てを手順ごとに案内する、メニューや看板を訳す、ヨガの姿勢をその場で直す、といった使い方を挙げています。難しい推論は、裏で別のモデルに渡します。",
+    "Free と Go では、GPT-Live-1.2 Quip が標準になります。Codex の音声にも使われます。これまでの Advanced Voice は、今月すでに終了しています。",
+    "API には、応答の早さを調整する speech_eagerness という設定が加わりました。速い動きを見逃す、小さな文字を読み違える、飛ばした手順を「できた」と言うことがある、といった限界も挙げています。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "site": "OpenAI",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+   }
+  },
+  {
+   "label": "Meta、300億パラメータのモデル Muse Glimmer 1.5 の重みを Apache 2.0 で公開。手元の PC で動くコーディング・エージェント向け",
+   "points": [
+    "文字・画像・動画を入力できる300億パラメータのモデル。Muse Glimmer 1.0 と同じ構造",
+    "文脈は最大100万トークン。メモリー32GBの環境で100万トークンを保持できる",
+    "コーディングの指標 DeepSWE v1.1 は74.1。Glimmer 1.0 は4.4"
+   ],
+   "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+   "lines": [
+    {
+     "say": "続いて、メタです。三百億パラメータのモデル、「ミューズ・グリマー・いってんご」の重みを、アパッチ・にーてんぜろ・ライセンスで公開しました。",
+     "show": "続いて、Meta です。300億パラメータのモデル「Muse Glimmer 1.5」の重みを、Apache 2.0 ライセンスで公開しました。"
+    },
+    {
+     "say": "メモリー三十二ギガバイトのパソコンで、百万トークンの文脈を扱えるそうです。",
+     "show": "メモリー32GBの PC で、100万トークンの文脈を扱えるそうです。"
+    }
+   ],
+   "details": [
+    "TestingCatalog の記事（12月18日付）によります。推論の深さは low から xhigh まで選べます。重みは dev.meta.ai と Hugging Face にあり、Meta の API でも使えます。",
+    "量子化した版は2つ。INT4 は Apple シリコンや各社の GPU 向けで、重みと100万トークン分のキャッシュで約22.1GiB。NVFP4 は NVIDIA の Blackwell 世代向けで約21.8GiB。24GiB のカードでは51万2,000トークンまで入ります。",
+    "DeepSWE v1.1 の数字は、推論の深さが xhigh のとき。同じ指標で Qwen4-35B-A3B は63.0、Inkling 2 Mini は48.2とされています。量子化による精度の低下は、16の指標の平均で INT4 が約2.0%、NVFP4 が約1.3%です。"
+   ],
+   "link": {
+    "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+    "title": "Meta releases Muse Glimmer 1.5 for local coding and agents",
+    "site": "TestingCatalog",
+    "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/banner-49.webp"
+   }
+  },
+  {
+   "label": "Anthropic、プログラムの正しさを証明できる Rust 風の言語 Rattle を研究プレビューとして公開",
+   "points": [
+    "関数ごとに、前提の条件と結果の条件を書き、仕様どおりに動くことを数学的に証明する",
+    "例として、zlib 形式の圧縮と展開を3通りに実装。3つとも同じ仕様を満たすと証明した",
+    "セキュリティの監査はまだ。本番での利用や、信頼できないコードの検証には使わないよう求めている"
+   ],
+   "url": "https://xenospectrum.com/en/anthropic-rattle-verified-zlib/",
+   "lines": [
+    {
+     "say": "三本目は、アンソロピックです。ラストに似たプログラミング言語、「ラトル」を、研究プレビューとして公開しました。",
+     "show": "3本目は、Anthropic です。Rust に似たプログラミング言語「Rattle」を、研究プレビューとして公開しました。"
+    },
+    {
+     "say": "プログラムが仕様どおりに動くことを、数学的に証明できます。本番では使わないよう求めています。",
+     "show": "プログラムが仕様どおりに動くことを、数学的に証明できます。本番では使わないよう求めています。"
+    }
+   ],
+   "details": [
+    "XenoSpectrum の記事（12月18日付）によります。条件は requires と ensures で、証明支援系 AnTT を使って書きます。コードは github.com/anthropics/rattle にあります。",
+    "3通りは、既存の実装をもとにした版、速い版、手書きの AVX-512 を6か所に使ったアセンブリ版。同じ仕様を満たすので、入れ替えても呼び出す側の証明をやり直さずに済みます。予備的な計測では、ファイル全体の展開でアセンブリ版が libdeflate 1.26 の1.56倍でした。4KiB の小さなデータを毎回新しいプロセスで扱うと0.36倍です。",
+    "正しい動作を決める約500行の参照デコーダーが本物の zlib と同じかどうかは、証明ではなくテストで確かめています。実行時間やメモリーの使用量は、検証の対象外です。"
+   ],
+   "link": {
+    "url": "https://xenospectrum.com/en/anthropic-rattle-verified-zlib/",
+    "title": "Anthropic Releases Rattle, a Formally Verified Language Built for an Era of AI-Written Code",
+    "site": "XenoSpectrum",
+    "image": "https://media.xenospectrum.com/anthropic_rattle_formal_verification_1fbfa4aa0c.webp"
+   }
+  },
+  {
+   "label": "Thinking Machines、AIエージェントがモデルを微調整する力を測る TinkerBench を公開。首位は GPT-6.3 Astra の31.4",
+   "points": [
+    "エージェントが、元にするモデル選びからデータの準備、評価、学習までを1人で行う。課題は20、予算は1課題250ドル",
+    "できたモデルを、非公開の評価で性能と費用の両面から採点。首位は GPT-6.3 Astra の31.4",
+    "上位のエージェントは課題の性能を平均で約30%上げ、できたモデルの推論費用は先端モデルの約1%と同社"
+   ],
+   "url": "https://thinkingmachines.ai/news/tinkerbench/",
+   "lines": [
+    {
+     "say": "四本目は、シンキング・マシーンズです。エーアイ・エージェントが、モデルをびちょうせいする力を測るベンチマーク、「ティンカーベンチ」を公開しました。",
+     "show": "4本目は、Thinking Machines です。AIエージェントが、モデルを微調整する力を測るベンチマーク「TinkerBench」を公開しました。"
+    },
+    {
+     "say": "課題は二十あります。首位は、ジーピーティー・ろくてんさん・アストラで、スコアは、さんじゅういってんよんでした。",
+     "show": "課題は20あります。首位は GPT-6.3 Astra で、スコアは31.4でした。"
+    }
+   ],
+   "details": [
+    "Thinking Machines の発表（12月18日付）によります。微調整には同社のサービス Tinker を使い、実行中はインターネットにつなげません。課題は Proximal と作り、分類、知識の抽出、予測、サポート、画像から SVG を作り直すものなどがあります。",
+    "スコアは0〜100。2位は Fable 5.2 の28.7、3位は Opus 5.5 の26.9、続いて GPT-6.2 Astra が24.6、Gemini 4 Neon が24.2です。",
+    "微調整したモデルの推論は10〜218倍安く、最も良いクローズドなモデルに近い成績だったとしています。点の高いエージェントほど、評価とデータの作業に時間をかけていました。20課題のうち10は、GitHub などで公開されています。"
+   ],
+   "link": {
+    "url": "https://thinkingmachines.ai/news/tinkerbench/",
+    "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+    "site": "Thinking Machines Lab",
+    "image": "https://thinkingmachines.ai/news/tinkerbench/images/cover-social.png"
+   }
+  },
+  {
+   "label": "OpenAI、ChatGPT がパソコンを操作する Skydive を Windows でも提供開始。Plus などは1月2日まで週1時間まで無料",
+   "points": [
+    "今週 macOS で始まった Skydive が、Windows の ChatGPT デスクトップアプリでも使えるように",
+    "Plus と Business Standard は、Windows でも Mac でも、1月2日まで週に最大1時間を無料で使える",
+    "マウスを動かす、Esc を2回押す、画面の停止ボタンを選ぶ、のどれかで、いつでも止められる"
+   ],
+   "url": "https://www.digit.in/news/general/chatgpts-skydive-computer-control-now-available-on-windows-here-is-how-to-set-it-up.html",
+   "lines": [
+    {
+     "say": "最後は、オープンエーアイの「スカイダイブ」です。声や文字で頼むと、チャットジーピーティーがパソコンを操作する機能が、ウィンドウズでも使えるようになりました。",
+     "show": "最後は、OpenAI の「Skydive」です。声や文字で頼むと、ChatGPT がパソコンを操作する機能が、Windows でも使えるようになりました。"
+    },
+    {
+     "say": "プラスなどのプランでは、一月二日まで、週に一時間まで、無料で試せるそうです。",
+     "show": "Plus などのプランでは、1月2日まで、週に1時間まで、無料で試せるそうです。"
+    }
+   ],
+   "details": [
+    "Digit の記事（12月19日付）によります。OpenAI が12月18日に X への投稿で知らせました。Windows では、ChatGPT アプリのサイドバーのいちばん下にある Skydive を選び、画面の案内に従って設定します。",
+    "無料の枠は期間限定で、対象のプランの利用者に向けたものです。声で頼むときは、マイクの利用を許可します。",
+    "画面を見て、クリックや入力、アプリの切り替えを行い、どこを押すかを画面に示すこともできます。記事によると、まだすべての国で使えるわけではありません。"
+   ],
+   "link": {
+    "url": "https://www.digit.in/news/general/chatgpts-skydive-computer-control-now-available-on-windows-here-is-how-to-set-it-up.html",
+    "title": "ChatGPT’s Skydive computer control now available on Windows: Here is how to set it up",
+    "site": "Digit",
+    "image": "https://static.digit.in/OpenAI-Skydive-in-ChatGPT.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、オープンエーアイの、ジーピーティー・ライブ・いってんにでした。",
+   "show": "夕方の注目は、OpenAI の GPT-Live-1.2 でした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-19",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 115.84,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.584,
+   "show": "おつかれさまです、AIテックラジオです。12月19日、土曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.834,
+   "end": 15.314,
+   "show": "夕方は、OpenAI の、映像を見ながら話せる音声モデル GPT-Live-1.2 など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 16.364,
+   "end": 29.719,
+   "show": "まずは、OpenAI です。新しい音声モデル「GPT-Live-1.2」を公開しました。聞く、話す、に加えて、カメラや画面の映像を、同時に見られます。",
+   "part": 1
+  },
+  {
+   "start": 29.969,
+   "end": 34.278,
+   "show": "ChatGPT の有料プランで、標準の音声モデルになります。",
+   "part": 1
+  },
+  {
+   "start": 35.328,
+   "end": 46.304,
+   "show": "続いて、Meta です。300億パラメータのモデル「Muse Glimmer 1.5」の重みを、Apache 2.0 ライセンスで公開しました。",
+   "part": 2
+  },
+  {
+   "start": 46.554,
+   "end": 51.674,
+   "show": "メモリー32GBの PC で、100万トークンの文脈を扱えるそうです。",
+   "part": 2
+  },
+  {
+   "start": 52.724,
+   "end": 60.959,
+   "show": "3本目は、Anthropic です。Rust に似たプログラミング言語「Rattle」を、研究プレビューとして公開しました。",
+   "part": 3
+  },
+  {
+   "start": 61.209,
+   "end": 67.886,
+   "show": "プログラムが仕様どおりに動くことを、数学的に証明できます。本番では使わないよう求めています。",
+   "part": 3
+  },
+  {
+   "start": 68.936,
+   "end": 79.389,
+   "show": "4本目は、Thinking Machines です。AIエージェントが、モデルを微調整する力を測るベンチマーク「TinkerBench」を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 79.639,
+   "end": 86.925,
+   "show": "課題は20あります。首位は GPT-6.3 Astra で、スコアは31.4でした。",
+   "part": 4
+  },
+  {
+   "start": 87.975,
+   "end": 98.428,
+   "show": "最後は、OpenAI の「Skydive」です。声や文字で頼むと、ChatGPT がパソコンを操作する機能が、Windows でも使えるようになりました。",
+   "part": 5
+  },
+  {
+   "start": 98.678,
+   "end": 104.779,
+   "show": "Plus などのプランでは、1月2日まで、週に1時間まで、無料で試せるそうです。",
+   "part": 5
+  },
+  {
+   "start": 105.829,
+   "end": 110.661,
+   "show": "夕方の注目は、OpenAI の GPT-Live-1.2 でした。",
+   "part": 6
+  },
+  {
+   "start": 110.911,
+   "end": 113.791,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.364
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.364,
+   "end": 35.328
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.328,
+   "end": 52.724
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.724,
+   "end": 68.936
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 68.936,
+   "end": 87.975
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 87.975,
+   "end": 105.829
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 105.829,
+   "end": 115.841
+  }
+ ],
+ "made_at": "2026-12-19T16:25:41"
+}
