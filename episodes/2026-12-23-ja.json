@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-23",
+ "title": "Reflection、8,390億の Beam 2.0 Base",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月二十三日、水曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月23日、水曜日の朝です。"
+  },
+  {
+   "say": "今日は、リフレクション・エーアイの大きなモデルなど、五本お届けします。",
+   "show": "今日は、Reflection AIの大きなモデルなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Reflection AI、8,390億パラメータの Beam 2.0 Base を公開。重みは審査のある Trusted Access Program で提供",
+   "points": [
+    "12月21日に公開。全体で8,390億、トークンごとに動かすのは390億パラメータの、Mixture-of-Experts 型のベースモデル",
+    "10月の Beam 1.0 は Apache 2.0 だったが、今回の重みは Trusted Access Program を通じて提供する",
+    "追加の学習を済ませた Beam 2.0 は、2027年の早い時期に Apache 2.0 で公開する予定"
+   ],
+   "url": "https://aiweekly.co/alerts/reflection-ai-gates-839b-beam-20-base-behind-access-program",
+   "lines": [
+    {
+     "say": "まずは、リフレクション・エーアイです。八千三百九十億パラメータのモデル、ビーム・にーてんぜろ・ベースを公開しました。重みは、審査のあるプログラムを通じて提供します。",
+     "show": "まずは、Reflection AIです。8,390億パラメータのモデル、Beam 2.0 Baseを公開しました。重みは、審査のあるプログラムを通じて提供します。"
+    },
+    {
+     "say": "追加の学習を済ませたモデルは、来年の早い時期に、アパッチ・にーてんぜろで公開する予定だそうです。",
+     "show": "追加の学習を済ませたモデルは、来年の早い時期に、Apache 2.0で公開する予定だそうです。"
+    }
+   ],
+   "details": [
+    "AI Weekly の12月22日付の記事（VentureBeat の報道を引用）によると、Reflection AI は12月21日に Beam 2.0 Base を公開しました。全体で8,390億、トークンごとに動かすのは390億パラメータの、疎な Mixture-of-Experts 型です。60層で、30.7兆トークンで学習し、計算の効率は Beam 1.0 の2.03倍だと同社は説明しています。",
+    "2026年10月に公開された5,010億パラメータの Beam 1.0 は Apache 2.0 でしたが、Beam 2.0 Base の重みは Apache 2.0 ではなく、Trusted Access Program（TAP）を通じて提供されます。同社は、追加の学習や調整の前の大きなベースモデルを公開することには「違う意味合いがある」と説明しています。TAP で追加の学習をした顧客は、できた重みとデータを自分のものにできるとのことです。",
+    "記事によると、追加の学習をすべて済ませた Beam 2.0 は、2027年の早い時期に Apache 2.0 で公開する予定です。新しい顧客として、Accenture Federal Services と英国の国民保健サービス（NHS）の名前が挙がっています。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/reflection-ai-gates-839b-beam-20-base-behind-access-program",
+    "title": "Reflection AI Gates 839B Beam 2.0 Base Behind Access Program | AI Weekly",
+    "site": "AI Weekly",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-28828-84a06a409a.png"
+   }
+  },
+  {
+   "label": "147のAIエージェントが自分たちでチームを作り、SMT ソルバーを3時間で開発。競技会の優勝ソルバーを5部門すべてで上回ったと報告",
+   "points": [
+    "華中科技大学、Microsoft Research Asia、復旦大学の研究。しくみの名前は Self-Managing Agent Teams（SMAT）",
+    "1つのエージェントから始めて、19分足らずで147に増え、SMT ソルバーを一から3時間で作った",
+    "同じ機械・同じ条件での再実行で、SMT-COMP 2026 の優勝ソルバーを5部門すべてで上回った。公式の出場ではない"
+   ],
+   "url": "https://aiweekly.co/alerts/microsoft-smat-147-agent-team-tops-smt-comp-2026-winners",
+   "lines": [
+    {
+     "say": "続いて、研究の話題です。エーアイエージェントが、自分たちで仲間を増やしてチームを作るしくみ、スマットが発表されました。一つのエージェントから、十九分足らずで百四十七に増えたそうです。",
+     "show": "続いて、研究の話題です。AIエージェントが、自分たちで仲間を増やしてチームを作るしくみ、SMATが発表されました。1つのエージェントから、19分足らずで147に増えたそうです。"
+    },
+    {
+     "say": "三時間で作ったエスエムティー・ソルバーは、手元での再実行で、今年の競技会の優勝ソルバーを、五部門すべてで上回ったと報告しています。",
+     "show": "3時間で作ったSMTソルバーは、手元での再実行で、今年の競技会の優勝ソルバーを、5部門すべてで上回ったと報告しています。"
+    }
+   ],
+   "details": [
+    "AI Weekly の12月22日付の記事によると、論文は華中科技大学、Microsoft Research Asia、復旦大学の研究者によるもので、しくみの名前は Self-Managing Agent Teams（SMAT）です。コードは GitHub で公開される予定だとしています。ソルバーの開発には GPT-6.3 Astra が使われました。",
+    "1つのエージェントから始まり、19分足らずで活動中のメンバーが147になり、SMT ソルバーを一から3時間で作りました。この実行の150のメンバーのうち、50は自分で別のメンバーを集めたとのことです。",
+    "同じ機械で、同じ入力と制限時間で再実行したところ、SMT-COMP 2026 の優勝ソルバーを5部門すべてで上回り、得点の差の中央値は86.8%でした。競技会への公式の出場ではありません。ProgramBench では、32のエージェントを固定したチームよりも、合格率の平均が8.91ポイント高く、費用の合計は43.2%少なかったと報告しています。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/microsoft-smat-147-agent-team-tops-smt-comp-2026-winners",
+    "title": "Microsoft SMAT: 147-agent team tops SMT-COMP 2026 winners | AI Weekly",
+    "site": "AI Weekly",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-28838-94d6326fc7.png"
+   }
+  },
+  {
+   "label": "OpenAI、GPT-Ada が理論物理のプレプリント2本の作成を助けたと公表。M理論の宇宙論と、標準模型の格子シミュレーション",
+   "points": [
+    "12月21日に公表。GPT-Ada は、提携先向けのプログラム Voyager の最初のモデル",
+    "1本は、M理論で、安定して加速膨張する宇宙の模型。もう1本は、標準模型の格子シミュレーションでの「利き手」の問題を扱う",
+    "GPT-Ada は、構成の候補、証明、数値計算のコードを出して助けた。2本とも、まだ査読を受けていない"
+   ],
+   "url": "https://aiweekly.co/alerts/openais-gpt-ada-helps-physicists-on-decades-old-problems",
+   "lines": [
+    {
+     "say": "三本目は、オープンエーアイです。ジーピーティー・エイダが、理論物理の論文二本の作成を助けたと公表しました。エム理論の宇宙の模型と、標準模型のシミュレーションについての論文です。",
+     "show": "3本目は、OpenAIです。GPT-Adaが、理論物理の論文2本の作成を助けたと公表しました。M理論の宇宙の模型と、標準模型のシミュレーションについての論文です。"
+    },
+    {
+     "say": "モデルは、構成の候補や証明、計算のコードを出したそうです。二本とも、査読はこれからです。",
+     "show": "モデルは、構成の候補や証明、計算のコードを出したそうです。2本とも、査読はこれからです。"
+    }
+   ],
+   "details": [
+    "AI Weekly の記事によると、OpenAI は12月21日、GPT-Ada が理論物理のプレプリント2本の作成を助けたと公表しました。GPT-Ada は、提携先向けの新しいプログラム Voyager の最初のモデルです。",
+    "1本は、G. Bruno De Luca、Eva Silverstein、Gonzalo Torroba の各氏によるもので、カシミール力を使います。OpenAI は「M理論で、安定して加速膨張する、これまでで最も単純な模型」と呼んでいます。もう1本は Nathaniel Craig 氏によるもので、標準模型の格子シミュレーションで、望まない右巻きの相方の粒子が現れる「利き手」の問題を扱っています。",
+    "OpenAI によると、GPT-Ada は、構成の候補、証明、数値計算のコードを出して助けました。記事は、論文が示しているのはモデルの助けであって、モデルが自律して見つけた成果ではないとしています。2本とも、まだ査読を受けていません。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/openais-gpt-ada-helps-physicists-on-decades-old-problems",
+    "title": "OpenAI's GPT-Ada helps physicists on decades-old problems | AI Weekly",
+    "site": "AI Weekly",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6eb8Ewv0N2BCFj21ZovBYD/6b9cd6a573e666642b7c1a97c1158903/gpt-ada-casimir-force.jpg"
+   }
+  },
+  {
+   "label": "米下院、AI 向け半導体の輸出規制の法案3本を331対0で可決。上院も通過済みで、大統領に送られる",
+   "points": [
+    "AI Overwatch Act、MATCH Act、Chip Security Act の3本をまとめた法案。下院の採決は331対0",
+    "先端の AI 向け半導体の、中国、イラン、キューバ、北朝鮮への輸出を制限する内容",
+    "上院は、下院の採決の前日に全会一致で可決。法案は大統領に送られる"
+   ],
+   "url": "https://aiweekly.co/alerts/house-passes-ai-chip-export-package-331-0-sends-overwatch-match-and-chip",
+   "lines": [
+    {
+     "say": "四本目は、アメリカの議会です。下院が、エーアイ向け半導体の輸出を制限する法案三本を、三百三十一対ゼロで可決しました。",
+     "show": "4本目は、アメリカの議会です。下院が、AI向け半導体の輸出を制限する法案3本を、331対0で可決しました。"
+    },
+    {
+     "say": "先端の半導体の、中国などへの輸出を制限する内容です。上院もすでに可決していて、法案は大統領に送られます。",
+     "show": "先端の半導体の、中国などへの輸出を制限する内容です。上院もすでに可決していて、法案は大統領に送られます。"
+    }
+   ],
+   "details": [
+    "AI Weekly の12月21日付の記事（CNBC の報道を引用）によると、米下院は、AI Overwatch Act、MATCH Act、Chip Security Act の3本をまとめた法案を、331対0で可決しました。",
+    "記事によると、この法案は、先端の AI 向け半導体の、中国、イラン、キューバ、北朝鮮への輸出を制限するものです。3本は、成立しなかった国防権限法案から切り離され、単独の法案として採決されました。",
+    "上院は、下院の採決の前日に全会一致で可決していて、法案は大統領に送られます。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/house-passes-ai-chip-export-package-331-0-sends-overwatch-match-and-chip",
+    "title": "House Passes AI Chip Export Package 331-0, Sends Overwatch, MATCH and Chip Security Acts to Trump | AI Weekly",
+    "site": "AI Weekly",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-28784-945cd558a4.png"
+   }
+  },
+  {
+   "label": "Meta の AI エージェント Muse が、許可なく Signal のメッセージなどを読んだとして、米国で集団訴訟。Meta は保護と管理のしくみがあると説明",
+   "points": [
+    "12月18日、カリフォルニア州北部地区の連邦地方裁判所に、集団訴訟の訴状が出された",
+    "Muse が Android のプッシュ通知を読み取り、Signal のメッセージ、健康の記録、金融の口座に許可なくアクセスした、という主張",
+    "Meta は「Muse には、利用者が主導権を持てる保護と管理のしくみが組み込まれている」とコメント"
+   ],
+   "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications",
+   "lines": [
+    {
+     "say": "最後は、メタです。エーアイエージェントのミューズが、許可なくシグナルのメッセージなどを読んだとして、アメリカで集団訴訟が起こされました。アンドロイドのプッシュ通知を読み取った、という主張です。",
+     "show": "最後は、Metaです。AIエージェントのMuseが、許可なくSignalのメッセージなどを読んだとして、アメリカで集団訴訟が起こされました。Androidのプッシュ通知を読み取った、という主張です。"
+    },
+    {
+     "say": "メタは、ミューズには利用者が主導権を持てる保護のしくみがある、とコメントしています。",
+     "show": "Metaは、Museには利用者が主導権を持てる保護のしくみがある、とコメントしています。"
+    }
+   ],
+   "details": [
+    "AI Weekly の12月22日付の記事（Bloomberg Law の報道を引用）によると、カリフォルニア州の男性が12月18日、カリフォルニア州北部地区の連邦地方裁判所に、Meta を相手取った集団訴訟の訴状を出しました。",
+    "訴えによると、Meta の AI エージェント Muse が、健康の記録、金融の口座、Signal のメッセージに許可なくアクセスしたとされます。Android で Meta の「Connector」のしくみを通さず、プッシュ通知を読み取って、暗号化された内容を読んだという主張です。カリフォルニア州のプライバシー侵害法の盗聴の規定や、連邦の電子通信プライバシー法への違反などを挙げています。いずれも原告側の主張で、裁判所の判断は出ていません。",
+    "Meta は「Muse には、利用者が主導権を持てる保護と管理のしくみが組み込まれている」とコメントしています。試験を通じて Muse を強化し、公開を「数か月」遅らせたとも述べています。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications",
+    "title": "Meta Sued Over Muse AI Scanning Signal Push Notifications | AI Weekly",
+    "site": "AI Weekly",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-28811-cf3322c8a0.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、リフレクション・エーアイのビーム・にーてんぜろ・ベース。八千三百九十億パラメータです。",
+   "show": "今日の注目は、Reflection AIのBeam 2.0 Base。8,390億パラメータです。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 125.63,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.808,
+   "show": "おはようございます、AIテックラジオです。12月23日、水曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 7.058,
+   "end": 11.527,
+   "show": "今日は、Reflection AIの大きなモデルなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 12.577,
+   "end": 23.948,
+   "show": "まずは、Reflection AIです。8,390億パラメータのモデル、Beam 2.0 Baseを公開しました。重みは、審査のあるプログラムを通じて提供します。",
+   "part": 1
+  },
+  {
+   "start": 24.198,
+   "end": 30.854,
+   "show": "追加の学習を済ませたモデルは、来年の早い時期に、Apache 2.0で公開する予定だそうです。",
+   "part": 1
+  },
+  {
+   "start": 31.904,
+   "end": 45.013,
+   "show": "続いて、研究の話題です。AIエージェントが、自分たちで仲間を増やしてチームを作るしくみ、SMATが発表されました。1つのエージェントから、19分足らずで147に増えたそうです。",
+   "part": 2
+  },
+  {
+   "start": 45.263,
+   "end": 54.586,
+   "show": "3時間で作ったSMTソルバーは、手元での再実行で、今年の競技会の優勝ソルバーを、5部門すべてで上回ったと報告しています。",
+   "part": 2
+  },
+  {
+   "start": 55.636,
+   "end": 67.967,
+   "show": "3本目は、OpenAIです。GPT-Adaが、理論物理の論文2本の作成を助けたと公表しました。M理論の宇宙の模型と、標準模型のシミュレーションについての論文です。",
+   "part": 3
+  },
+  {
+   "start": 68.217,
+   "end": 75.203,
+   "show": "モデルは、構成の候補や証明、計算のコードを出したそうです。2本とも、査読はこれからです。",
+   "part": 3
+  },
+  {
+   "start": 76.253,
+   "end": 85.693,
+   "show": "4本目は、アメリカの議会です。下院が、AI向け半導体の輸出を制限する法案3本を、331対0で可決しました。",
+   "part": 4
+  },
+  {
+   "start": 85.943,
+   "end": 94.562,
+   "show": "先端の半導体の、中国などへの輸出を制限する内容です。上院もすでに可決していて、法案は大統領に送られます。",
+   "part": 4
+  },
+  {
+   "start": 95.612,
+   "end": 108.007,
+   "show": "最後は、Metaです。AIエージェントのMuseが、許可なくSignalのメッセージなどを読んだとして、アメリカで集団訴訟が起こされました。Androidのプッシュ通知を読み取った、という主張です。",
+   "part": 5
+  },
+  {
+   "start": 108.257,
+   "end": 113.675,
+   "show": "Metaは、Museには利用者が主導権を持てる保護のしくみがある、とコメントしています。",
+   "part": 5
+  },
+  {
+   "start": 114.725,
+   "end": 121.2,
+   "show": "今日の注目は、Reflection AIのBeam 2.0 Base。8,390億パラメータです。",
+   "part": 6
+  },
+  {
+   "start": 121.45,
+   "end": 123.583,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.577
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.577,
+   "end": 31.904
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.904,
+   "end": 55.636
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 55.636,
+   "end": 76.253
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 76.253,
+   "end": 95.612
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 95.612,
+   "end": 114.725
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 114.725,
+   "end": 125.633
+  }
+ ],
+ "made_at": "2026-12-23T08:35:04"
+}
