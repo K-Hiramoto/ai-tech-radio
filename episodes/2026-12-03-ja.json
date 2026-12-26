@@ -1,0 +1,306 @@
+{
+ "title": "OpenAI、dotsをPlusにも世界で提供",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月三日、木曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月3日、木曜日の朝です。"
+  },
+  {
+   "say": "今日は、オープンエーアイが、アシスタントのドッツを、プラスのプランにも広げた話など、五本お届けします。",
+   "show": "今日は、OpenAIが、アシスタントの「dots」を、Plusのプランにも広げた話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI、アシスタント「dots」を ChatGPT Plus でも世界で提供",
+   "points": [
+    "自分から動くアシスタント dots を、Plus・Pro・Business の各プランで世界に提供",
+    "欧州経済領域、イギリス、スイスにも拡大",
+    "スマホのアプリも更新。よく使う機能をタブバーに固定できる"
+   ],
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイです。自分から動く、エーアイのアシスタント、ドッツを、チャットジーピーティー・プラスでも、世界で使えるようにしました。",
+     "show": "まずは、OpenAIです。自分から動くAIのアシスタント「dots」を、ChatGPT Plusでも、世界で使えるようにしました。"
+    },
+    {
+     "say": "ヨーロッパ経済領域、イギリス、スイスにも広がりました。スマホのアプリも新しくなり、よく使う機能を、タブバーに固定できます。",
+     "show": "欧州経済領域、イギリス、スイスにも広がりました。スマホのアプリも新しくなり、よく使う機能を、タブバーに固定できます。"
+    }
+   ],
+   "details": [
+    "OpenAI が12月2日に発表しました。dots は、続けて任せておける仕事を引き受ける、自分から動くアシスタントで、最初の発表は9月でした。今回、Plus、Pro、Business Standard、Business Premium の各プランで世界に提供され、ChatGPT Enterprise では既定でオンになります。",
+    "欧州経済領域（EEA）、イギリス、スイスでも使えるようになりました。Plus、Pro、Business では、利用量を一時的に広げた形で含まれます。Enterprise は2027年1月13日まで追加の料金なしで試せて、1月14日から課金が始まります。Codex や ChatGPT Work で動かした作業は、これまでどおりプランの利用量に数えられます。",
+    "更新されたモバイルアプリでは、よく使う機能をタブバーに固定でき、「More」タブが加わりました。dot は、1Password や ChatGPT のパスワードマネージャーでログインを入力でき、ChatGPT Wallet で買い物もできます（Wallet は米国の Plus と Pro のみ。購入のたびに本人が承認）。dot 専用のメールアドレスは「まもなく」とされています。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "title": "Bringing dots to more people in ChatGPT",
+    "site": "OpenAI"
+   }
+  },
+  {
+   "label": "AWS と Anthropic、Claude を企業のデータセンターで動かせるように",
+   "points": [
+    "AWS AI Factories が、Amazon Bedrock を通じて Claude をオンプレミスで提供",
+    "推論が顧客のデータセンターの中で動くのは初めて",
+    "Claude Managed Agents for Amazon Bedrock もプレビューで提供開始"
+   ],
+   "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+   "lines": [
+    {
+     "say": "続いて、エーダブリューエスと、アンソロピックです。クロードを、企業が自分のデータセンターの中で、動かせるようになります。",
+     "show": "続いて、AWSとAnthropicです。Claudeを、企業が自分のデータセンターの中で、動かせるようになります。"
+    },
+    {
+     "say": "エーダブリューエスが、顧客のデータセンターに設備を置いて運用する、エーアイ・ファクトリーズを通じた提供です。推論がそこで動くのは、初めてだそうです。",
+     "show": "AWSが、顧客のデータセンターに設備を置いて運用する「AI Factories」を通じた提供です。推論がそこで動くのは、初めてだそうです。"
+    }
+   ],
+   "details": [
+    "Amazon が12月2日に発表しました。AWS AI Factories は、AWS が顧客のデータセンターの中に専用の設備を置いて運用するもので、顧客は場所と電力を用意します。設備には AWS の Trainium や NVIDIA の GPU が含まれ、AWS と同じ Amazon Bedrock の API を使えます。Bedrock を通じて使えるのは、Claude Opus、Sonnet、Haiku、Fable です。",
+    "プロンプトと応答は、顧客のセキュリティの境界の中で処理されます。発表によると、モデルの提供元は顧客のコンテンツにアクセスせず、AWS もモデルの提供元も、顧客のコンテンツをモデルの学習に使いません。Claude Code や Claude Cowork も、AI Factory の中の推論を使うように設定できます。一般提供の時期や価格は示されていません。",
+    "あわせて、Anthropic のエージェントの仕組みを AWS がサービスとして運用する「Claude Managed Agents for Amazon Bedrock」が、プレビューで使えるようになりました。トルコの Akbank、ブラジルの Forlex と Petrobras が、AI Factories の導入を検討している顧客として紹介されています。"
+   ],
+   "link": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+    "title": "AWS and Anthropic bring Claude on-premises via AI Factories",
+    "site": "About Amazon"
+   }
+  },
+  {
+   "label": "NVIDIA、エージェント向けのオープンなモデル Nemotron 4 を発表",
+   "points": [
+    "長いコーディングや知識労働をこなすエージェント向けの、マルチモーダルなモデル群",
+    "最初は Nemotron 4 Super。2027年の初めに登場",
+    "処理量は最大5倍としているが、比べる相手は示さず"
+   ],
+   "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+   "lines": [
+    {
+     "say": "三本目は、エヌビディアです。エーアイエージェント向けの、オープンなモデル、ネモトロン・フォーを発表しました。",
+     "show": "3本目は、NVIDIAです。AIエージェント向けのオープンなモデル「Nemotron 4」を発表しました。"
+    },
+    {
+     "say": "最初のネモトロン・フォー・スーパーは、二千二十七年の初めの予定です。処理の量が最大五倍になるとしていますが、比べる相手は示していません。",
+     "show": "最初の Nemotron 4 Super は、2027年の初めの予定です。処理の量が最大5倍になるとしていますが、比べる相手は示していません。"
+    }
+   ],
+   "details": [
+    "The Decoder が12月1日に伝えました。NVIDIA が、ワシントンで開いた GTC で発表したものです。Nemotron 4 は、長いコーディングや知識労働の作業をこなすAIエージェント向けの、マルチモーダルなモデル群です。コンテキストが長くなってもエージェントを速く保ち、GPU 1つあたりで多くの利用者に応えるための、新しい設計だそうです。",
+    "最初に出るのは Nemotron 4 Super で、2027年の初め。Ultra と Lightning が続きます。パラメータの数はまだ示されていません。NVIDIA は、Super がコーディング、数学、多言語のベンチマークで最大5倍の処理量を出すとしていますが、記事によると、比べる相手も、具体的なスコアも示されていません。",
+    "学習用のデータなどは、Mistral や Perplexity が加わる Nemotron Coalition の各社が提供し、Cognition、Inferact、RadixArk も加わります。サイバーセキュリティの分野では、ReversingLabs と Veracode がデータを出します。あわせて、選択肢ごとの確率を出力する約85億パラメータの Nemotron 3.5 Decision が、早ければ12月の半ばに出る予定です。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+    "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+    "site": "The Decoder"
+   }
+  },
+  {
+   "label": "バークレー、論文のコードを作り直させるベンチマーク FrontierCS 2",
+   "points": [
+    "論文のかなめのコードを消し、エージェントが作り直して著者の版を上回れるかを測る",
+    "13分野・48問。1回の実行は最長5時間",
+    "最多は Claude Opus 5.5（Claude Code）の28問。16問はどのエージェントも通らず"
+   ],
+   "url": "https://explainx.ai/blog/frontiercs-2-berkeley-agents-benchmark-delete-paper-pass-rate-december-2026",
+   "lines": [
+    {
+     "say": "四本目は、研究です。バークレーの研究所が、エーアイエージェントの力を測る、フロンティア・シーエス・ツーを公開しました。",
+     "show": "4本目は、研究です。バークレーの研究所が、AIエージェントの力を測る「FrontierCS 2」を公開しました。"
+    },
+    {
+     "say": "論文のかなめのコードを消して、エージェントに作り直させます。四十八問のうち、最多は、クロード・オーパス・ごーてんごの、二十八問でした。",
+     "show": "論文のかなめのコードを消して、エージェントに作り直させます。48問のうち、最多は、Claude Opus 5.5 の28問でした。"
+    }
+   ],
+   "details": [
+    "ExplainX が12月2日に伝えました。FrontierCS 2 は、Berkeley AI Research（BAIR）が12月2日にブログで紹介したベンチマークです。公開された論文とそのコードから、論文の貢献にあたる部分のコードを消し、まわりのコードは残します。エージェントはそれを作り直し、伏せてあるテスト用の課題で、著者の版を上回ることを目指します。",
+    "公開されているのは、コンピュータサイエンスの13分野の48問。1回の実行は最長5時間です。合格するには、すべての指標と、すべての伏せられた課題で、人の書いた版を上回る必要があります。記事によると、Claude Opus 5.5 は、ある課題で総合のスコアが人の版を上回りましたが、24件のうち2件で精度が届かず、不合格になりました。",
+    "通った数は、Claude Opus 5.5（Claude Code）が28問（58%）、Gemini 4 Carbon と Gemini 4 Argon が26問、Claude Sonnet 5.5 が24問、GPT-6 Astra が22問。論文での12のエージェントの評価では、48問のうち16問を、どのエージェントも通れませんでした。上位のスコアの差は誤差の範囲で、公開された課題が学習データに入るおそれもあるため、著者は100問を超える非公開の課題を予定しているそうです。"
+   ],
+   "link": {
+    "url": "https://explainx.ai/blog/frontiercs-2-berkeley-agents-benchmark-delete-paper-pass-rate-december-2026",
+    "title": "FrontierCS 2: Opus 5.5 Passes 28 of 48 Paper Tasks",
+    "site": "ExplainX"
+   }
+  },
+  {
+   "label": "Serve Robotics、人と同じ場所を走る配達ロボット向けのAIモデル",
+   "points": [
+    "歩道や廊下での数百万の経験から学んだ「Shared-Space Foundation Model」",
+    "人が手助けする回数は3分の1減ったと発表",
+    "混んだ場所でのロボットの速さは50%以上、上がった"
+   ],
+   "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+   "lines": [
+    {
+     "say": "最後は、ロボットです。配達ロボットのサーブ・ロボティクスが、人と同じ場所を走るための、エーアイモデルを発表しました。",
+     "show": "最後は、ロボットです。配達ロボットのServe Roboticsが、人と同じ場所を走るためのAIモデルを発表しました。"
+    },
+    {
+     "say": "歩道などでの、数百万の経験から学びました。会社によると、人の手助けは三分の一減り、混んだ場所での速さは、五十パーセント以上、上がったそうです。",
+     "show": "歩道などでの、数百万の経験から学びました。会社によると、人の手助けは3分の1減り、混んだ場所での速さは、50%以上、上がったそうです。"
+    }
+   ],
+   "details": [
+    "Serve Robotics が12月2日に発表しました。「Serve Shared-Space Foundation Model」は、人と同じ空間を走るロボットのための、エンドツーエンドのAIモデルです。人が書いたルールに頼らず、歩道や廊下での数百万の実際の経験から学んでいます。LiDAR とカメラで、まわりの人のしぐさを読み取り、何をしようとしているかを推し量って、進む道をその場で変えます。",
+    "数字は、導入の初期の結果として会社が示したものです。監督する人の手助けは全体で3分の1減り、難しく混んだ環境では、ロボットの速さが50%以上、上がったとしています。このモデルは、Serve のロボット全体で動かす予定ですが、時期や地域の順番は示されていません。",
+    "Serve は、これまでに2,000台を超えるロボットを配備し、配達のサービスは4,000を超えるレストランに対応しているそうです。CEO の Ali Kashani 氏は、「歩道は、ただの経路の問題ではなく、社会的な問題です」と述べています。"
+   ],
+   "link": {
+    "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+    "title": "Serve Robotics Launches Shared-Space Foundation Model, Bringing End-to-End Autonomy to Sidewalks",
+    "site": "Serve Robotics"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、オープンエーアイのドッツ。プラスでも、世界で使えるようになりました。",
+   "show": "今日の注目は、OpenAIのdots。Plusでも、世界で使えるようになりました。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-03",
+ "lang": "ja",
+ "seconds": 121.59,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.307,
+   "show": "おはようございます、AIテックラジオです。12月3日、木曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.557,
+   "end": 13.693,
+   "show": "今日は、OpenAIが、アシスタントの「dots」を、Plusのプランにも広げた話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.743,
+   "end": 24.129,
+   "show": "まずは、OpenAIです。自分から動くAIのアシスタント「dots」を、ChatGPT Plusでも、世界で使えるようにしました。",
+   "part": 1
+  },
+  {
+   "start": 24.379,
+   "end": 33.542,
+   "show": "欧州経済領域、イギリス、スイスにも広がりました。スマホのアプリも新しくなり、よく使う機能を、タブバーに固定できます。",
+   "part": 1
+  },
+  {
+   "start": 34.592,
+   "end": 42.891,
+   "show": "続いて、AWSとAnthropicです。Claudeを、企業が自分のデータセンターの中で、動かせるようになります。",
+   "part": 2
+  },
+  {
+   "start": 43.141,
+   "end": 52.901,
+   "show": "AWSが、顧客のデータセンターに設備を置いて運用する「AI Factories」を通じた提供です。推論がそこで動くのは、初めてだそうです。",
+   "part": 2
+  },
+  {
+   "start": 53.951,
+   "end": 60.916,
+   "show": "3本目は、NVIDIAです。AIエージェント向けのオープンなモデル「Nemotron 4」を発表しました。",
+   "part": 3
+  },
+  {
+   "start": 61.166,
+   "end": 70.499,
+   "show": "最初の Nemotron 4 Super は、2027年の初めの予定です。処理の量が最大5倍になるとしていますが、比べる相手は示していません。",
+   "part": 3
+  },
+  {
+   "start": 71.549,
+   "end": 80.104,
+   "show": "4本目は、研究です。バークレーの研究所が、AIエージェントの力を測る「FrontierCS 2」を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 80.354,
+   "end": 89.901,
+   "show": "論文のかなめのコードを消して、エージェントに作り直させます。48問のうち、最多は、Claude Opus 5.5 の28問でした。",
+   "part": 4
+  },
+  {
+   "start": 90.951,
+   "end": 99.089,
+   "show": "最後は、ロボットです。配達ロボットのServe Roboticsが、人と同じ場所を走るためのAIモデルを発表しました。",
+   "part": 5
+  },
+  {
+   "start": 99.339,
+   "end": 110.411,
+   "show": "歩道などでの、数百万の経験から学びました。会社によると、人の手助けは3分の1減り、混んだ場所での速さは、50%以上、上がったそうです。",
+   "part": 5
+  },
+  {
+   "start": 111.461,
+   "end": 117.157,
+   "show": "今日の注目は、OpenAIのdots。Plusでも、世界で使えるようになりました。",
+   "part": 6
+  },
+  {
+   "start": 117.407,
+   "end": 119.541,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.743
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.743,
+   "end": 34.592
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.592,
+   "end": 53.951
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 53.951,
+   "end": 71.549
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.549,
+   "end": 90.951
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 90.951,
+   "end": 111.461
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 111.461,
+   "end": 121.591
+  }
+ ],
+ "made_at": "2026-12-03T08:31:09"
+}

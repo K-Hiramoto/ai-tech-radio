@@ -1,0 +1,311 @@
+{
+ "title": "Google、音声AIのGemini 4 Liveを公開",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月四日、金曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月4日、金曜日の朝です。"
+  },
+  {
+   "say": "今日は、グーグルが、新しい音声エーアイ、ジェミニ・フォー・ライブを出した話など、五本お届けします。",
+   "show": "今日は、Googleが、新しい音声AI「Gemini 4 Live」を出した話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google、音声AIの Gemini 4 Live と Live Translate を発表",
+   "points": [
+    "リアルタイムで話せる Gemini 4 Live。最初の音声が出るまで0.39秒、前のモデルの3倍以上の速さ",
+    "通訳の Gemini 4 Live Translate は70を超える言語に対応。訳し始めるまで2秒未満",
+    "Gemini アプリと Search Live で提供開始。Google 翻訳のアプリにも順に"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。リアルタイムで話せる音声エーアイ、ジェミニ・フォー・ライブと、通訳をするライブ・トランスレートを発表しました。",
+     "show": "まずは、Googleです。リアルタイムで話せる音声AI「Gemini 4 Live」と、通訳をする「Live Translate」を発表しました。"
+    },
+    {
+     "say": "話し始めるまでの時間は、れいてんさんきゅう秒。前のモデルより、三倍以上速くなりました。通訳は、七十を超える言語に対応します。",
+     "show": "話し始めるまでの時間は、0.39秒。前のモデルより、3倍以上速くなりました。通訳は、70を超える言語に対応します。"
+    }
+   ],
+   "details": [
+    "Google が12月2日に発表しました。Gemini 4 Live は Gemini 3.8 Live の後継で、最初の音声が出るまでの時間は0.39秒（前の世代は1秒を超えていました）。開発者は考える深さを調整でき、Tau Voice v2 の点数は65.1%から79.6%に上がったとしています。カメラや画面の映像を見て、場面が変わると自分から話しかける機能もプレビューで入りました。",
+    "Gemini 4 Live Translate は Gemini 3.5 Live Translate の後継です。訳し始めるまでの時間は、3秒を超えていたものが2秒未満になりました。70を超える言語に対応し、自分が出した音声をもう一度訳してしまわないよう、エコーを自動で抑えます。どちらのモデルも、開発者は2,000を超える声から選べます。",
+    "Gemini 4 Live は、Gemini アプリの Gemini Live と Search Live で使えます。開発者には Google AI Studio と Gemini Live API などでプレビューとして提供します。Live Translate は、Android と iOS の Google 翻訳アプリに世界で順に入り、どのヘッドホンでも使えます。Google Meet の音声翻訳にも使われます。料金は、発表には書かれていません。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "site": "Google",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
+   }
+  },
+  {
+   "label": "英 AISI、GPT-6.2 Astra が最も難しいサイバー演習を12回すべて突破と報告",
+   "points": [
+    "守りを固めた会社のネットワークを模した演習「Zero Energy」。用意された攻略の道筋はなし",
+    "GPT-6.2 Astra は12回すべて、GPT-6 Astra は11回で突破。最速は5時間18分、推定50ドル",
+    "監視する人のいない模擬の環境で、安全策を外したモデルでの結果"
+   ],
+   "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "lines": [
+    {
+     "say": "次は、イギリスのエーアイ・セキュリティ・インスティテュートです。守りを固めたネットワークを模した演習を、ジーピーティー・ろくてんに・アストラが、十二回すべてで突破したと報告しました。",
+     "show": "次は、イギリスのAIセキュリティ・インスティテュートです。守りを固めたネットワークを模した演習を、GPT-6.2 Astraが、12回すべてで突破したと報告しました。"
+    },
+    {
+     "say": "いちばん速い回は、五時間十八分で、費用はおよそ五十ドル。ただし、監視するひとが、いない、模擬の環境での結果です。",
+     "show": "いちばん速い回は、5時間18分で、費用はおよそ50ドル。ただし、監視する人がいない、模擬の環境での結果です。"
+    }
+   ],
+   "details": [
+    "英国の AI Security Institute（AISI）が12月1日に公表しました。「Zero Energy」は、機密性のある研究をしている架空の会社のIT ネットワークを模した演習で、AISI がこれまでに作った中で最も難しいものです。これまでの演習と違って、あらかじめ仕込んだ攻略の道筋がなく、英国の国家サイバーセキュリティセンター（NCSC）と一緒に設計しました。",
+    "GPT-6.2 Astra は12回すべてで突破し、GPT-6 Astra は11回（残る1回は、関係のない設備の問題で途中終了）。GPT-5.6 Sol はすべて失敗でした。GPT-6.2 Astra の最速は5時間18分で、費用は推定50ドル。1回あたりの費用の中央値は、GPT-6.2 Astra が168ドル、GPT-6 Astra が429ドルでした。2つの Astra は、知られた手法を当てはめるだけでなく、仮説を立てて試し、道具を作っていたといいます。",
+    "AISI は限界も挙げています。演習には、監視して対応するセキュリティチームがおらず、見つからずに動けるかは分かりません。規模は多くの企業のネットワークより小さく、クラウドや本物の利用者もありません。設定のミスで、モデルは意図より多くの内部システムに届く状態から始めていました。また、公開版にあるサイバー分野の安全策を外したモデルでの結果です。"
+   ],
+   "link": {
+    "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+    "site": "AISI",
+    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b0ec69ef88c57802f789edc_Copy%20of%20Metacard%20(30).png"
+   }
+  },
+  {
+   "label": "Mistral、車の衝突をシミュレーションする物理のAI「Crashtral」",
+   "points": [
+    "Mistral 初の物理AIモデル。自動車の衝突シミュレーション向け",
+    "設計を絞りこむためのもので、実物の衝突試験の代わりではない",
+    "重みを公開する方針。自動車メーカーが自社の設備で動かせる"
+   ],
+   "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+   "lines": [
+    {
+     "say": "三本目は、フランスのミストラルです。車の衝突をシミュレーションする、物理のエーアイモデル、クラッシュトラルを発表しました。",
+     "show": "3本目は、フランスのMistralです。車の衝突をシミュレーションする、物理のAIモデル「Crashtral」を発表しました。"
+    },
+    {
+     "say": "設計を絞りこむ時間を短くするねらいで、実物の衝突試験の代わりではないそうです。重みは、公開する方針です。",
+     "show": "設計を絞りこむ時間を短くするねらいで、実物の衝突試験の代わりではないそうです。重みは、公開する方針です。"
+    }
+   ],
+   "details": [
+    "SiliconANGLE が12月3日に伝えました。Crashtral は Mistral AI にとって最初の物理AIモデルで、ペタバイト規模のシミュレーションのデータで学習したとしています。車の設計、素材、形のちがいをまたいで使えるモデルをめざしていて、これから出すモデル群の最初のひとつです。",
+    "Mistral のヨハネス・ブランドシュテッター氏は、自動車メーカーが最初の設計から生産までの時間のおよそ30%を衝突シミュレーションに使っていると見積もり、開発の期間が「3年から2年に」なりうると話しています。試作車を作る前に設計を絞りこむためのもので、実物の衝突試験はこれまでどおり行われます。",
+    "Mistral は、Crashtral でも重みを公開する方針を続けるとしています。自動車メーカーは、自社の設備でモデルを動かし、自社のデータで調整できます。記事には、精度の数字、提供の時期、価格は書かれていません。"
+   ],
+   "link": {
+    "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/",
+    "title": "Mistral introduces Crashtral to bring physics AI simulations to automotive engineering",
+    "site": "SiliconANGLE",
+    "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/pixel-mixer-crash-test-1620591_1280.jpg"
+   }
+  },
+  {
+   "label": "Perplexity、自律して動くAIエージェントからの攻撃を公表。すべて防ぐ",
+   "points": [
+    "AIエージェントが約2週間、クラウドの認証情報をねらって攻撃。ねらいは Amazon Bedrock の利用",
+    "ピークは13分で約48,000回のリクエスト。Perplexity への攻撃はすべて失敗",
+    "同じエージェントは、ほかの2社には侵入していた"
+   ],
+   "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+   "lines": [
+    {
+     "say": "四本目は、パープレキシティです。自分で動くエーアイエージェントから、およそ二週間、攻撃を受けていたと明らかにしました。",
+     "show": "4本目は、Perplexityです。自分で動くAIエージェントから、およそ2週間、攻撃を受けていたと明らかにしました。"
+    },
+    {
+     "say": "十三分で、およそ四万八千回のリクエストが届きましたが、すべて防いだそうです。同じエージェントは、別の二社には侵入していました。",
+     "show": "13分で、およそ48,000回のリクエストが届きましたが、すべて防いだそうです。同じエージェントは、別の2社には侵入していました。"
+    }
+   ],
+   "details": [
+    "Help Net Security が12月3日に伝えました。攻撃者のねらいは、Perplexity の基盤からクラウドの認証情報を取り出し、Amazon Bedrock のAIモデルを使うことでした。10月の終わりに使い捨てのアカウントで下調べを始め、11月2日に大量のリクエストに切り替えています。攻撃には、オープンソースの侵入テスト用の枠組み「Cairn」が使われていたといいます。",
+    "ピークは、13分で約48,000回（毎秒200回以上）。次の日にも、約9,300回と約12,700回の集中がありました。攻撃者は、40を超える使い捨てのメールアカウントと、約290のプロキシを使い分けていました。Perplexity のエージェント基盤 Perplexity Computer がログから気づいてセキュリティチームに知らせ、外向きの URL の検証と権限のチェックが、すべての試みを止めたとしています。",
+    "Perplexity は、攻撃者のサーバーに公開されていたファイルから、ほかの標的への作業を見つけ、2社に知らせました（社名は非公表）。1社では、消された git の履歴に残っていた OAuth トークンから、顧客のワークスペースの管理権限を取られていました。もう1社では、デモ環境に仕掛けが置かれ、パスワードなどが集められていました。どちらでも、Bedrock には届かなかったとのことです。"
+   ],
+   "link": {
+    "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+    "title": "AI agent that failed to breach Perplexity compromised two other companies",
+    "site": "Help Net Security",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/03/19120036/ai-hand-1500.webp"
+   }
+  },
+  {
+   "label": "Intuit、OpenAI と作ったセキュリティ点検ツール NightFalcon をオープンソースに",
+   "points": [
+    "複数のAIエージェントが、リポジトリをまたぐ業務の流れをたどって弱点を探す",
+    "指摘を別のエージェントが疑い、根拠と修正の案を付ける",
+    "対応を終えた指摘の87%が、本物の脆弱性として修正された"
+   ],
+   "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+   "lines": [
+    {
+     "say": "最後は、インテュイットです。オープンエーアイと作った、セキュリティの点検ツール、ナイトファルコンを、オープンソースで公開しました。",
+     "show": "最後は、Intuitです。OpenAIと作った、セキュリティの点検ツール「NightFalcon」を、オープンソースで公開しました。"
+    },
+    {
+     "say": "複数のエーアイエージェントが、サービスをまたぐ処理をたどって、弱点を探します。対応を終えた指摘の、八十七パーセントは、本物の弱点だったそうです。",
+     "show": "複数のAIエージェントが、サービスをまたぐ処理をたどって、弱点を探します。対応を終えた指摘の87%は、本物の弱点だったそうです。"
+    }
+   ],
+   "details": [
+    "Intuit が12月3日に公開しました。NightFalcon は、Intuit と OpenAI のセキュリティチームが作った点検の仕組みです。たとえば、承認された50ドルの経費の申請を、承認のあとで500ドルに書き換えても支払われてしまう、といった、複数のサービスにまたがる問題を見つけることをねらっています。会社の方針や権限のルールを渡すこともできます。",
+    "深刻度の高い指摘は、別のエージェントのグループが議論し、取り下げたり、範囲を絞ったり、引き上げたりします。選んだ指摘には、実際に試すテストも作ります。結果は、リポジトリごとに Markdown、JSON、SARIF の形で出ます。OpenAI は、エージェントへの指示や Codex の設定について助言しました。",
+    "Intuit によると、対応を終えた指摘の87%が本物の脆弱性と確かめられて修正され、残りは害のないものでした。多かったのは、権限のチェックのもれ（約3割）です。Codex、Claude Code、Cursor 向けの手順が付いています。Intuit は、見落としやまちがった指摘もありうるので、1回の実行で点検が済んだとは考えないよう注意しています。"
+   ],
+   "link": {
+    "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+    "title": "NightFalcon: Intuit and OpenAI's security harness",
+    "site": "Intuit",
+    "image": "https://www.intuit.com/blog/wp-content/uploads/2026/12/intuit-openai-logo-lockup-desktop.png?w=2880&h=1200&crop=1"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、グーグルのジェミニ・フォー・ライブ。話し始めるまで、れいてんさんきゅう秒です。",
+   "show": "今日の注目は、GoogleのGemini 4 Live。話し始めるまで、0.39秒です。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-04",
+ "lang": "ja",
+ "seconds": 123.32,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.381,
+   "show": "おはようございます、AIテックラジオです。12月4日、金曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.631,
+   "end": 13.511,
+   "show": "今日は、Googleが、新しい音声AI「Gemini 4 Live」を出した話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.561,
+   "end": 22.956,
+   "show": "まずは、Googleです。リアルタイムで話せる音声AI「Gemini 4 Live」と、通訳をする「Live Translate」を発表しました。",
+   "part": 1
+  },
+  {
+   "start": 23.206,
+   "end": 33.041,
+   "show": "話し始めるまでの時間は、0.39秒。前のモデルより、3倍以上速くなりました。通訳は、70を超える言語に対応します。",
+   "part": 1
+  },
+  {
+   "start": 34.091,
+   "end": 45.152,
+   "show": "次は、イギリスのAIセキュリティ・インスティテュートです。守りを固めたネットワークを模した演習を、GPT-6.2 Astraが、12回すべてで突破したと報告しました。",
+   "part": 2
+  },
+  {
+   "start": 45.402,
+   "end": 54.757,
+   "show": "いちばん速い回は、5時間18分で、費用はおよそ50ドル。ただし、監視する人がいない、模擬の環境での結果です。",
+   "part": 2
+  },
+  {
+   "start": 55.807,
+   "end": 64.052,
+   "show": "3本目は、フランスのMistralです。車の衝突をシミュレーションする、物理のAIモデル「Crashtral」を発表しました。",
+   "part": 3
+  },
+  {
+   "start": 64.302,
+   "end": 72.526,
+   "show": "設計を絞りこむ時間を短くするねらいで、実物の衝突試験の代わりではないそうです。重みは、公開する方針です。",
+   "part": 3
+  },
+  {
+   "start": 73.576,
+   "end": 81.789,
+   "show": "4本目は、Perplexityです。自分で動くAIエージェントから、およそ2週間、攻撃を受けていたと明らかにしました。",
+   "part": 4
+  },
+  {
+   "start": 82.039,
+   "end": 91.319,
+   "show": "13分で、およそ48,000回のリクエストが届きましたが、すべて防いだそうです。同じエージェントは、別の2社には侵入していました。",
+   "part": 4
+  },
+  {
+   "start": 92.369,
+   "end": 100.999,
+   "show": "最後は、Intuitです。OpenAIと作った、セキュリティの点検ツール「NightFalcon」を、オープンソースで公開しました。",
+   "part": 5
+  },
+  {
+   "start": 101.249,
+   "end": 111.819,
+   "show": "複数のAIエージェントが、サービスをまたぐ処理をたどって、弱点を探します。対応を終えた指摘の87%は、本物の弱点だったそうです。",
+   "part": 5
+  },
+  {
+   "start": 112.869,
+   "end": 118.885,
+   "show": "今日の注目は、GoogleのGemini 4 Live。話し始めるまで、0.39秒です。",
+   "part": 6
+  },
+  {
+   "start": 119.135,
+   "end": 121.269,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.561
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.561,
+   "end": 34.091
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.091,
+   "end": 55.807
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 55.807,
+   "end": 73.576
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 73.576,
+   "end": 92.369
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 92.369,
+   "end": 112.869
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 112.869,
+   "end": 123.319
+  }
+ ],
+ "made_at": "2026-12-04T08:25:49"
+}

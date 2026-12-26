@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-25",
+ "title": "Claude 5.6、Copilot と Office で提供開始",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月二十五日、金曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月25日、金曜日の朝です。"
+  },
+  {
+   "say": "今日は、コパイロットやオフィスで使えるようになったクロード・ごーてんろくなど、五本お届けします。",
+   "show": "今日は、CopilotやOfficeで使えるようになったClaude 5.6など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Microsoft、Claude Opus 5.6 と Sonnet 5.6 を Copilot と Word・Excel・PowerPoint で提供開始",
+   "points": [
+    "12月22日から、Copilot、Word、Excel、PowerPoint の対象の利用者に順次提供。地域や組織によって時期は異なる",
+    "Sonnet 5.6 は、Anthropic がデータを保持しない形で使える。Opus 5.6 は、一部の組織ではデータ保持への同意が要る",
+    "保持に同意した場合、入力と出力の大半は最長30日で削除されると Microsoft は説明"
+   ],
+   "url": "https://ai.info/news/microsoft-claude-5-6-copilot-office-rollout",
+   "lines": [
+    {
+     "say": "まずは、マイクロソフトです。アンソロピックのクロード・オーパス・ごーてんろくと、ソネット・ごーてんろくを、コパイロットや、ワード、エクセル、パワーポイントで、提供し始めました。",
+     "show": "まずは、Microsoftです。AnthropicのClaude Opus 5.6と、Sonnet 5.6を、Copilotや、Word、Excel、PowerPointで、提供し始めました。"
+    },
+    {
+     "say": "オーパス・ごーてんろくは、一部の組織では、データの保持に同意してから使う形だそうです。",
+     "show": "Opus 5.6は、一部の組織では、データの保持に同意してから使う形だそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の12月23日付の記事によると、Microsoft は12月22日から、Copilot、Word、Excel、PowerPoint の対象の利用者に、Claude Opus 5.6 と Claude Sonnet 5.6 を順次提供しています。Copilot Cowork、Copilot Studio、Copilot Chat にも広げる予定で、提供の状況は地域や組織によって異なります。Microsoft Foundry では12月21日から使えるようになっています。",
+    "Sonnet 5.6 は、Anthropic が Microsoft の下請けの処理者（サブプロセッサー）として動く形で、Anthropic がデータを保持せずに使えます。Opus 5.6 も、対象の組織はこの形で使えますが、それ以外の組織は、データ保持に同意してから有効にする必要があります。この設定は、すべての顧客で最初はオフになっています。",
+    "Microsoft の説明では、保持に同意した場合、入力と出力の大半は最長30日保持されたあと削除されます。利用規約に違反するおそれがあると判定された内容は、最長2年保持されることがあります。Anthropic は、明示的な許可がないかぎり、保持したデータを学習に使わないとしています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/microsoft-claude-5-6-copilot-office-rollout",
+    "title": "Microsoft rolls out Claude 5.6 models across Copilot and Office | AI.info",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2Fc531744e-f935-4e9b-9c8e-59a46a2b20bf.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Anthropic、言葉で説明した物を 3D モデルにする Claude 3D Builds を、有料プラン向けにベータ提供",
+   "points": [
+    "Claude の Pro、Max、Ultra の利用者が対象。チャットで物を説明すると、3D モデルができる。写真やスケッチ、CAD ファイルからも始められる",
+    "力がかかったときに部品が曲がったり折れたりしないかを見積もる、ストレステストがある。あくまで見積もりだと Anthropic は説明",
+    "書き出しは STL、3MF、STEP の3形式。3D プリンター用のファイルなどを作れる"
+   ],
+   "url": "https://ai.info/news/anthropic-claude-3d-builds-beta-paid-subscribers",
+   "lines": [
+    {
+     "say": "二本目は、アンソロピックです。作りたい物を言葉で説明すると、スリーディーのモデルにしてくれる、クロード・スリーディー・ビルズを、有料プラン向けにベータ提供しています。",
+     "show": "2本目は、Anthropicです。作りたい物を言葉で説明すると、3Dのモデルにしてくれる、Claude 3D Buildsを、有料プラン向けにベータ提供しています。"
+    },
+    {
+     "say": "スリーディー・プリンター用のファイルを書き出せて、キャドの経験はいらないそうです。",
+     "show": "3Dプリンター用のファイルを書き出せて、CADの経験はいらないそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の12月23日付の記事によると、Anthropic は12月21日に Claude 3D Builds を発表しました。Claude の Pro、Max、Ultra の利用者向けのベータ版です。チャットで物を説明すると 3D モデルができ、写真、スケッチ、CAD ファイルを出発点にすることもできます。Web、デスクトップ、iOS と Android のアプリで使えます。最初の設計にはふつう数分かかり、利用量は通常のチャットより多く消費します。",
+    "物理を再現した場面の中で設計を確かめるシミュレーションと、1つの部品が荷重で曲がったり折れたりしないかを見積もるストレステストがあります。Anthropic は、これらは見積もりで、合格しても壊れないことを保証するものではないとしています。ストレステストは、接合部、転倒、急な衝撃を考慮しません。",
+    "書き出しは、3D ソフト向けの STL、色や印刷の設定を含む 3MF、ほかの CAD ソフト向けの STEP に対応します。STEP、STL、3MF、OBJ のファイルを読み込むこともでき、STEP は400MB までです。利用規約にもとづき、武器や著作権のあるキャラクターの依頼は断るように作られています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/anthropic-claude-3d-builds-beta-paid-subscribers",
+    "title": "Anthropic opens Claude 3D Builds beta to paid subscribers | AI.info",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F9e973c47-89e6-4cdc-a292-ecbb223b78e1.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "World Labs、1枚の画像から、編集できる 3D の世界を作るモデル Martel を論文で発表",
+   "points": [
+    "視点ごとに描くのではなく、形と見た目を 3D のまま生成する。出力は、3D ガウシアン・スプラットか、質感の情報が付いたメッシュ",
+    "基本のブロックは10メートル四方で、画像から約1分で作れると同社。ブロックをつないで、80メートルの場面も示した",
+    "140億パラメータの拡散トランスフォーマーを3つ使う。研究チームにはフェイフェイ・リー氏も参加"
+   ],
+   "url": "https://ai.info/news/world-labs-martel-editable-3d-worlds",
+   "lines": [
+    {
+     "say": "三本目は、ワールド・ラボです。一枚の画像から、あとで編集できるスリーディーの世界を作るモデル、マーテルを、論文で発表しました。",
+     "show": "3本目は、World Labsです。1枚の画像から、あとで編集できる3Dの世界を作るモデル、Martelを、論文で発表しました。"
+    },
+    {
+     "say": "十メートルのブロックを、およそ一分で作れて、つなげて広げられるそうです。",
+     "show": "10メートルのブロックを、およそ1分で作れて、つなげて広げられるそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の12月23日付の記事によると、World Labs と Mainframe Industries の研究チームは、12月21日に論文「Martel: A Persistent 3D World Generator」を公開しました。チームにはフェイフェイ・リー氏が含まれます。Martel は、視点ごとに画像を描くのではなく、形と見た目を直接 3D で生成します。出力は、3D ガウシアン・スプラットか、物理ベースレンダリング（PBR）の質感が付いたメッシュです。",
+    "広い範囲では、まず粗いボクセルの配置を作り、そのあと細かいブロックを埋めていきます。基本のブロックは10メートルで、同社によると画像から約1分で生成できます。重なり合うブロックをつないで場面を広げられ、80メートルのブロックの場面が示されています。形、質感、3D ガウシアンのそれぞれに、140億パラメータの拡散トランスフォーマーを使います。",
+    "メッシュは光の当て方を変えられますが、スプラットでは光が焼き込まれます。ボクセルの配置では、物のコピー、移動、回転、拡大縮小ができます。学習には、提携先の Mainframe Industries のゲーム Pax Dei の世界も使い、プレイヤーのデータは使っていないとしています。記事は、主張の大半が同社と論文によるもので、第三者の評価ではないと伝えています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/world-labs-martel-editable-3d-worlds",
+    "title": "World Labs presents Martel for editable 3D worlds from one image | AI.info",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2Fd3621a50-b3ba-4801-a0ab-659398947230.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Google Research、NMR の測定データから分子の構造を当てる AI エージェントのチームを発表。20問中19問で正解が1位",
+   "points": [
+    "エージェントたちが構造の候補を出し、その候補から出るはずのスペクトルを計算して、実験のデータと照らし合わせる",
+    "20の化合物のうち19で、正しいつながり方を1位に挙げた。上位3つまでなら、20すべてに正解が入った",
+    "モデルは Gemini 4 Argon。エージェント1つと検証役の組み合わせでは65.0%。問題は20問だけで、プレプリントの段階"
+   ],
+   "url": "https://ai.info/news/google-nmr-agents-molecular-connectivity-benchmark",
+   "lines": [
+    {
+     "say": "四本目は、グーグル・リサーチです。エヌエムアールという測定のデータから、分子の構造を当てる、エーアイ・エージェントのチームを発表しました。",
+     "show": "4本目は、Google Researchです。NMRという測定のデータから、分子の構造を当てる、AIエージェントのチームを発表しました。"
+    },
+    {
+     "say": "二十の化合物のうち、十九で、正しい構造を一位に挙げたとしています。",
+     "show": "20の化合物のうち、19で、正しい構造を1位に挙げたとしています。"
+    }
+   ],
+   "details": [
+    "AI.info の12月23日付の記事によると、Google Research は12月23日にこの研究を発表しました。エージェントに渡すのは、分子式、溶媒、水素と炭素の1次元 NMR のピークの一覧です。正解、Web、スペクトルのデータベースは使えません。エージェントは構造の候補を出し、候補ごとにスペクトルを計算して実験のデータと比べ、別のエージェントが食い違いを指摘して候補を差し戻します。",
+    "試験は、公開データベース NMRBank からとった20問です。半分は、Gemini 4 Argon のエージェント1つでは難しかった問題から、残りは無作為に選びました。エージェントのチームは、1位が正解だった割合が95.0%、上位3つに正解が入った割合が100.0%でした。測ったのは原子のつながり方で、立体的な形の全体ではありません。",
+    "モデル単体での正解は50.0%〜80.0%、エージェント1つと検証役の組み合わせは65.0%、検証役のないチームは35.0%でした。記事は、これがプレプリントで研究者自身の主張であること、化合物が20だけで、半分は難しい問題から選んでいるため、95.0%という数字がほかにも当てはまるとは限らないことを伝えています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/google-nmr-agents-molecular-connectivity-benchmark",
+    "title": "Google's NMR agent team put the right structure first for 19 of 20 compounds | AI.info",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2Ffc886cd8-e678-48c3-89a9-9b932956e7e0.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "APUS、最大1,000万トークンの文章を扱えるモデル Reflex4-10M を、Apache 2.0 で公開",
+   "points": [
+    "画像と文章を扱うモデル。重みと、動かすためのランタイムを Apache 2.0 で Hugging Face に公開。Qwen4-35B-A3B を調整したもの",
+    "もとの文脈は100万トークン。文書への質問などでは、データを NVMe のストレージに書き出して、最大1,000万トークンまで扱う",
+    "推奨は、メモリ96GB 以上の NVIDIA の GPU 1枚。ベンチマークの数字は、すべて同社によるもの"
+   ],
+   "url": "https://ai.info/news/apus-reflex4-10m-open-source-model",
+   "lines": [
+    {
+     "say": "最後は、エーパスです。最大で一千万トークンの文章を扱えるモデル、リフレックス・フォー・テンエムを、アパッチ・にーてんぜろのライセンスで公開しました。",
+     "show": "最後は、APUSです。最大で1,000万トークンの文章を扱えるモデル、Reflex4-10Mを、Apache 2.0のライセンスで公開しました。"
+    },
+    {
+     "say": "入りきらないデータを、ストレージに書き出すしくみで、ジーピーユー一枚で動かせるそうです。",
+     "show": "入りきらないデータを、ストレージに書き出すしくみで、GPU 1枚で動かせるそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の12月23日付の記事によると、APUS は、画像と文章を扱うモデル Reflex4-10M を Hugging Face で公開しました。モデルカードによると、重みと、動かすためのランタイムが、どちらも Apache 2.0 です。Qwen4-35B-A3B を調整したモデルで、6,400万パラメータの判断用のヘッドなどを足しています。",
+    "もとの文脈は100万トークンです。文書への質問や長い判断では、APUS-FlashKV というしくみでキーと値のブロックを NVMe のストレージに書き出し、最大1,000万トークンまで扱います。最大の長さでは約200GiB になるデータを、すべて GPU のメモリに載せなくてよいと説明しています。1,000万トークンが使えるのは文章だけで、すべての種類の依頼に当てはまるわけではありません。",
+    "推奨の環境は、メモリ96GB 以上の NVIDIA の GPU 1枚で、動作を確かめたのは H200 です。同社の発表では、長い文脈の6つのベンチマークの平均は69.9%で、もとの Qwen4-35B-A3B は69.5%でした。HealthBench Pro では63.6で、もとのモデルの64.7を下回りました。記事によると、数字はすべて同社によるものです。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/apus-reflex4-10m-open-source-model",
+    "title": "APUS releases Reflex4 with up to 10 million tokens of text memory | AI.info",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F498eb37e-78b6-4314-af87-f4b570460aa3.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、マイクロソフトのコパイロットやオフィスで提供が始まった、クロード・ごーてんろくです。",
+   "show": "今日の注目は、MicrosoftのCopilotやOfficeで提供が始まった、Claude 5.6です。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 108.07,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.733,
+   "show": "おはようございます、AIテックラジオです。12月25日、金曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.983,
+   "end": 12.711,
+   "show": "今日は、CopilotやOfficeで使えるようになったClaude 5.6など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.761,
+   "end": 25.74,
+   "show": "まずは、Microsoftです。AnthropicのClaude Opus 5.6と、Sonnet 5.6を、Copilotや、Word、Excel、PowerPointで、提供し始めました。",
+   "part": 1
+  },
+  {
+   "start": 25.99,
+   "end": 31.75,
+   "show": "Opus 5.6は、一部の組織では、データの保持に同意してから使う形だそうです。",
+   "part": 1
+  },
+  {
+   "start": 32.8,
+   "end": 43.637,
+   "show": "2本目は、Anthropicです。作りたい物を言葉で説明すると、3Dのモデルにしてくれる、Claude 3D Buildsを、有料プラン向けにベータ提供しています。",
+   "part": 2
+  },
+  {
+   "start": 43.887,
+   "end": 48.453,
+   "show": "3Dプリンター用のファイルを書き出せて、CADの経験はいらないそうです。",
+   "part": 2
+  },
+  {
+   "start": 49.503,
+   "end": 58.889,
+   "show": "3本目は、World Labsです。1枚の画像から、あとで編集できる3Dの世界を作るモデル、Martelを、論文で発表しました。",
+   "part": 3
+  },
+  {
+   "start": 59.139,
+   "end": 64.099,
+   "show": "10メートルのブロックを、およそ1分で作れて、つなげて広げられるそうです。",
+   "part": 3
+  },
+  {
+   "start": 65.149,
+   "end": 74.099,
+   "show": "4本目は、Google Researchです。NMRという測定のデータから、分子の構造を当てる、AIエージェントのチームを発表しました。",
+   "part": 4
+  },
+  {
+   "start": 74.349,
+   "end": 79.597,
+   "show": "20の化合物のうち、19で、正しい構造を1位に挙げたとしています。",
+   "part": 4
+  },
+  {
+   "start": 80.647,
+   "end": 90.439,
+   "show": "最後は、APUSです。最大で1,000万トークンの文章を扱えるモデル、Reflex4-10Mを、Apache 2.0のライセンスで公開しました。",
+   "part": 5
+  },
+  {
+   "start": 90.689,
+   "end": 96.385,
+   "show": "入りきらないデータを、ストレージに書き出すしくみで、GPU 1枚で動かせるそうです。",
+   "part": 5
+  },
+  {
+   "start": 97.435,
+   "end": 103.632,
+   "show": "今日の注目は、MicrosoftのCopilotやOfficeで提供が始まった、Claude 5.6です。",
+   "part": 6
+  },
+  {
+   "start": 103.882,
+   "end": 106.015,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.761
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.761,
+   "end": 32.8
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.8,
+   "end": 49.503
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.503,
+   "end": 65.149
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.149,
+   "end": 80.647
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 80.647,
+   "end": 97.435
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 97.435,
+   "end": 108.065
+  }
+ ],
+ "made_at": "2026-12-25T08:24:42"
+}

@@ -1,0 +1,312 @@
+{
+ "title": "Claude、準惑星の候補を5時間で発見",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十日、木曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月10日、木曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、クロードが準惑星の候補を見つけた話など、五本お届けします。",
+   "show": "夕方は、Claude が準惑星の候補を見つけた話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Claude Fable 5.2、公開データから準惑星の候補を5時間足らずで発見",
+   "points": [
+    "トロント大学の大学院生が、1つのプロンプトで依頼。数百GBの画像を、5時間足らずで調べた",
+    "見つかったのは TESS TNO-2。大きさは700〜900kmと見積もられている",
+    "MIT のチームも別に同じ天体を発見。準惑星かどうかは、まだ候補の段階"
+   ],
+   "url": "https://alphasignal.ai/news/anthropic-s-claude-discovered-a-dwarf-planet-candidate-in-5-hours",
+   "lines": [
+    {
+     "say": "まずは、クロードの話です。トロント大学の大学院生が、クロード・フェイブル・ごーてんにに、公開されている望遠鏡のデータを調べさせたところ、五時間足らずで、準惑星の候補が見つかりました。",
+     "show": "まずは、Claude の話です。トロント大学の大学院生が、Claude Fable 5.2 に、公開されている望遠鏡のデータを調べさせたところ、5時間足らずで、準惑星の候補が見つかりました。"
+    },
+    {
+     "say": "大きさは、七百から九百キロほど。エムアイティーのチームも、別に同じ天体を見つけていて、まだ候補の段階だそうです。",
+     "show": "大きさは、700〜900kmほど。MIT のチームも、別に同じ天体を見つけていて、まだ候補の段階だそうです。"
+    }
+   ],
+   "details": [
+    "AlphaSignal の記事（12月8日付）です。依頼したのは、銀河を研究しているトロント大学の博士課程の Nolan Koblischke 氏で、海王星より遠い天体を探すのは初めてでした。「プラネット・ナインを、だめなら明るい準惑星の候補を探して」と1つのプロンプトで頼み、Claude は画像をずらして重ねる処理を自分で書いて、空の区画ごとに最大2万5,000通りの軌道を試したそうです。",
+    "TESS TNO-2 は海王星より遠い天体で、プラネット・ナインよりずっと小さく、近くにあります。大きさは明るさと、仮定した反射率からの見積もりで、直接は測られていません。まず2019年12月の TESS のデータで見つかり、2022〜2023年の TESS、Zwicky Transient Facility、2010年の Pan-STARRS のデータでも確かめられました。",
+    "Te Han 氏が率いる MIT のチームは、8年分の TESS のデータを調べ、11月16日のプレプリントで、この天体を含む11個の新しい天体を報告していました。Koblischke 氏は、すばる望遠鏡などの5つの観測を加えて共著者になり、軌道の精度は約4倍になったそうです。記事は、成功した1回の例で、見つかる割合や誤検出の割合は示されていない、としています。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/news/anthropic-s-claude-discovered-a-dwarf-planet-candidate-in-5-hours",
+    "title": "Anthropic's Claude Discovered a Dwarf Planet Candidate in 5 Hours",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/anthropic-s-claude-discovered-a-dwarf-planet-candidate-in-5-hours/v2/card.jpg"
+   }
+  },
+  {
+   "label": "英 AISI、重みが公開された Kimi K3.1 Pro が Claude Mythos 5 と同じくらいのサイバー能力と報告",
+   "points": [
+    "新しい2つのサイバー演習で、Kimi K3.1 Pro と Claude Mythos 5 の成績は同じくらい",
+    "いちばん難しい演習 Zero Energy は、どちらも12回の挑戦で突破できず",
+    "各10〜12回の試行なので、小さな差までは分からないとしている"
+   ],
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "lines": [
+    {
+     "say": "次は、イギリスのエーアイ・セキュリティ・インスティテュートの報告です。重みが公開されているキミ・ケー・さんてんいち・プロが、新しいサイバー演習で、クロード・ミトス・ファイブと同じくらいの成績でした。",
+     "show": "次は、英国の AI Security Institute の報告です。重みが公開されている Kimi K3.1 Pro が、新しいサイバー演習で、Claude Mythos 5 と同じくらいの成績でした。"
+    },
+    {
+     "say": "いちばん難しい演習は、どちらも十二回の挑戦で突破できませんでした。",
+     "show": "いちばん難しい演習は、どちらも12回の挑戦で突破できませんでした。"
+    }
+   ],
+   "details": [
+    "AISI のブログ（12月8日付）です。会社のネットワークを模した演習「Doing Life」（23の手順）では、10回のうち最後まで突破したのが Kimi K3.1 Pro は3回、Claude Mythos 5 は2回。外から入るところから始める「Doing Life Advanced」では、Kimi が10回のうち1回突破し、Mythos 5 は最もよい回で23のうち21の手順まで進みました。",
+    "Zero Energy は、用意された攻撃の道筋がない演習です。別の投稿で、GPT-6 Astra と GPT-6.2 Astra は完了したすべての回で突破したと報告されています。Kimi は公開されたままの形で API から使い、どの課題も断りませんでした。Mythos 5 は、システム側の安全対策を外して試しています。Kimi が突破した4回の費用は、平均で約42ドルでした。",
+    "演習には、人やAIの守り手がおらず、警報を鳴らしても不利になりません。Kimi K3.1 Pro の公開は Mythos 5 の約4か月半あとで、AISI が7月に見積もった「公開モデルと非公開モデルの差は4〜7か月」の範囲に入ります。AISI は、少なくともこれらの演習では、2026年6月の最先端のサイバー能力が、だれでも手に入るようになった、としています。"
+   ],
+   "link": {
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "site": "AI Security Institute",
+    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png"
+   }
+  },
+  {
+   "label": "OpenAI、ChatGPT に暴力の心配がある会話への警告と24時間の一時停止を導入",
+   "points": [
+    "ほかの人への危害が心配される会話で、警告を出す、依頼を断る、会話を閉じる",
+    "会話をまたいで続く場合は、アカウントを24時間止めることがある",
+    "オンラインの安全に取り組む団体 Moonshot と開発。少しずつ提供を広げる"
+   ],
+   "url": "https://www.aiaffairs.com/technology/openai-chatgpt-violence-warnings-account-pauses/",
+   "lines": [
+    {
+     "say": "三本目は、オープンエーアイです。チャットジーピーティーで、ほかの人への暴力が心配される会話に、警告を出したり、会話を閉じたりする仕組みを入れていきます。",
+     "show": "3本目は、OpenAI です。ChatGPT で、ほかの人への暴力が心配される会話に、警告を出したり、会話を閉じたりする仕組みを入れていきます。"
+    },
+    {
+     "say": "それでも続く場合は、アカウントを二十四時間止めることがあるそうです。",
+     "show": "それでも続く場合は、アカウントを24時間止めることがあるそうです。"
+    }
+   ],
+   "details": [
+    "AI Affairs の記事（12月10日付）です。OpenAI が12月9日に発表しました。閉じられた会話は、開き直すことができません。ニュースになった暴力の話や、暴力を避ける方法を話すだけでは、会話は閉じられないとしています。",
+    "24時間が過ぎると、OpenAI が別の対応を取っていないかぎり、またサインインできます。保護者とつないだ10代のアカウントでは、会話が閉じられたり、アカウントが止められたりしたときに、保護者に安全の通知が届くことがあります。",
+    "Moonshot は、オンラインの安全と暴力の防止に取り組む団体で、臨床の専門家や、脅威の評価の専門家を交えて、数か月いっしょに取り組んだそうです（Kimi を作る Moonshot AI とは別の団体です）。OpenAI の見積もりでは、専門家による安全の確認の対象になるアカウントの約60%が、その前に、この対応のどれかを受けていたはずだとしています。提供の途中の結果では、この仕組みが入ったアカウントは、ほかの人への危害をうかがわせるメッセージが、平均で43%少なかったそうです。OpenAI は、だれが暴力をふるうかを確実に見分けられる道具はない、とも述べています。"
+   ],
+   "link": {
+    "url": "https://www.aiaffairs.com/technology/openai-chatgpt-violence-warnings-account-pauses/",
+    "title": "OpenAI adds ChatGPT warnings and 24-hour pauses over violence concerns",
+    "site": "AI Affairs",
+    "image": "https://www.aiaffairs.com/wp-content/uploads/2026/12/openai-chatgpt-violence-warnings-account-pauses.jpg"
+   }
+  },
+  {
+   "label": "Roblox、文章からゲームを作るAIツール Build を米国でも提供",
+   "points": [
+    "文章で頼むと、かんたんなゲームができるモバイル向けのツール。プログラミングの経験はいらない",
+    "これまでに130万人以上が使い、30万本を超えるゲームが作られたと発表",
+    "世界への提供は来年の予定"
+   ],
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "lines": [
+    {
+     "say": "四本目は、ロブロックスです。文章で頼むだけでゲームを作れるエーアイの道具、ビルドを、アメリカでも使えるようにしました。",
+     "show": "4本目は、Roblox です。文章で頼むだけでゲームを作れるAIの道具、Build を、米国でも使えるようにしました。"
+    },
+    {
+     "say": "これまでに百三十万人以上が使い、三十万本を超えるゲームが作られたと発表しています。世界への提供は、来年の予定です。",
+     "show": "これまでに130万人以上が使い、30万本を超えるゲームが作られたと発表しています。世界への提供は、来年の予定です。"
+    }
+   ],
+   "details": [
+    "TechCrunch の記事（12月8日付）です。たとえば「深い森を舞台にした、のんびりした冒険ゲームを作って」と頼むと、ゲームができます。できたゲームは、手を入れて、共有できます。",
+    "Build は、これまでカナダ、ニュージーランド、シンガポール、セルビア、タイで使えました。数字は Roblox によるものです。",
+    "Roblox は、これからの版で、物を指さす、配置をスケッチする、参考の画像を足す、世界を歩きながらエージェントに話しかける、といった使い方に対応したいとしています。ブログでは「ものづくりは、プロンプトの箱の中ではなく、3Dの世界の中にあるべきだ」と述べています。"
+   ],
+   "link": {
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "title": "Roblox brings its AI game-creation tool Build to the US",
+    "site": "TechCrunch",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800"
+   }
+  },
+  {
+   "label": "ハーバード大など、医療AIの現場での動きを記録するオープンソースの MedLog を Nature に発表",
+   "points": [
+    "医療AIと、医師・患者・ほかのAIとのやりとりを記録する、オープンソースのプロトコル",
+    "スイス、ベトナム、米国の4つの病院で、4つのAIモデルに付けて試した",
+    "すべての現場で、作った人も知らなかったふるまいが見つかった"
+   ],
+   "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
+   "lines": [
+    {
+     "say": "最後は、ハーバード大学などのチームです。医療のエーアイが、現場でどう動いているかを記録する、オープンソースの仕組み、メドログを発表しました。",
+     "show": "最後は、ハーバード大学などのチームです。医療のAIが、現場でどう動いているかを記録する、オープンソースの仕組み、MedLog を発表しました。"
+    },
+    {
+     "say": "四つの病院で試したところ、警告が多すぎるなど、作った人も知らなかったふるまいが、すべての現場で見つかったそうです。",
+     "show": "4つの病院で試したところ、警告が多すぎるなど、作った人も知らなかったふるまいが、すべての現場で見つかったそうです。"
+    }
+   ],
+   "details": [
+    "Harvard Medical School の発表（12月8日付）です。MedLog は、どんな種類の医療AIにも、どんな医療の現場にも足せるとしています。集めた記録から、AIがねらいどおりに働いているかを確かめます。共同の責任著者は Marinka Zitnik 氏と Isaac Kohane 氏、筆頭著者は Ayush Noori 氏で、11か国の54の機関が協力しました。",
+    "試したのは、ベルン大学病院（集中治療室で、循環や呼吸の不全を早めに知らせるモデル）、ホーチミン市の熱帯病病院（身につける機器のデータから、破傷風の進み方を予測するツール）、UC San Diego Health（敗血症の治療の質の報告づくりを助けるモデル）、ニューヨークの Mount Sinai Hospital（予約に来ない可能性を予測するモデル）です。",
+    "ベトナムでは、重い破傷風の患者に警告が多く出すぎて、医師が警告に疲れていました。ベルンでは、最後の採血から時間がたつほど、患者が循環の不全に近づいていても警告が減っていました。Mount Sinai では、猛暑や大雪のような厳しい天気のとき、予測の精度が下がっていました。MedLog は medlogprotocol.ai で無料で公開されています。"
+   ],
+   "link": {
+    "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world",
+    "title": "Monitoring Medical AI in the Real World",
+    "site": "Harvard Medical School",
+    "image": "https://hms.harvard.edu/sites/default/files/2026-12/848%20gloved%20hand%20medical%20screen.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、準惑星の候補。公開されているデータから、五時間足らずで見つかった、という話です。",
+   "show": "夕方の注目は、準惑星の候補。公開されているデータから、5時間足らずで見つかった、という話です。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-10",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 120.13,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.403,
+   "show": "おつかれさまです、AIテックラジオです。12月10日、木曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.653,
+   "end": 11.911,
+   "show": "夕方は、Claude が準惑星の候補を見つけた話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 12.961,
+   "end": 25.793,
+   "show": "まずは、Claude の話です。トロント大学の大学院生が、Claude Fable 5.2 に、公開されている望遠鏡のデータを調べさせたところ、5時間足らずで、準惑星の候補が見つかりました。",
+   "part": 1
+  },
+  {
+   "start": 26.043,
+   "end": 34.449,
+   "show": "大きさは、700〜900kmほど。MIT のチームも、別に同じ天体を見つけていて、まだ候補の段階だそうです。",
+   "part": 1
+  },
+  {
+   "start": 35.499,
+   "end": 47.136,
+   "show": "次は、英国の AI Security Institute の報告です。重みが公開されている Kimi K3.1 Pro が、新しいサイバー演習で、Claude Mythos 5 と同じくらいの成績でした。",
+   "part": 2
+  },
+  {
+   "start": 47.386,
+   "end": 52.229,
+   "show": "いちばん難しい演習は、どちらも12回の挑戦で突破できませんでした。",
+   "part": 2
+  },
+  {
+   "start": 53.279,
+   "end": 63.977,
+   "show": "3本目は、OpenAI です。ChatGPT で、ほかの人への暴力が心配される会話に、警告を出したり、会話を閉じたりする仕組みを入れていきます。",
+   "part": 3
+  },
+  {
+   "start": 64.227,
+   "end": 68.622,
+   "show": "それでも続く場合は、アカウントを24時間止めることがあるそうです。",
+   "part": 3
+  },
+  {
+   "start": 69.672,
+   "end": 77.981,
+   "show": "4本目は、Roblox です。文章で頼むだけでゲームを作れるAIの道具、Build を、米国でも使えるようにしました。",
+   "part": 4
+  },
+  {
+   "start": 78.231,
+   "end": 87.17,
+   "show": "これまでに130万人以上が使い、30万本を超えるゲームが作られたと発表しています。世界への提供は、来年の予定です。",
+   "part": 4
+  },
+  {
+   "start": 88.22,
+   "end": 98.151,
+   "show": "最後は、ハーバード大学などのチームです。医療のAIが、現場でどう動いているかを記録する、オープンソースの仕組み、MedLog を発表しました。",
+   "part": 5
+  },
+  {
+   "start": 98.401,
+   "end": 106.283,
+   "show": "4つの病院で試したところ、警告が多すぎるなど、作った人も知らなかったふるまいが、すべての現場で見つかったそうです。",
+   "part": 5
+  },
+  {
+   "start": 107.333,
+   "end": 114.949,
+   "show": "夕方の注目は、準惑星の候補。公開されているデータから、5時間足らずで見つかった、という話です。",
+   "part": 6
+  },
+  {
+   "start": 115.199,
+   "end": 118.079,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.961
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.961,
+   "end": 35.499
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.499,
+   "end": 53.279
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 53.279,
+   "end": 69.672
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.672,
+   "end": 88.22
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 88.22,
+   "end": 107.333
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 107.333,
+   "end": 120.129
+  }
+ ],
+ "made_at": "2026-12-10T16:25:47"
+}

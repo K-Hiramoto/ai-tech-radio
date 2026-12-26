@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-08",
+ "title": "ARC Prize 2026、グランプリが決まる",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月八日、火曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月8日、火曜日の朝です。"
+  },
+  {
+   "say": "今日は、エーアイのコンテスト、アーク・プライズの今年の結果など、五本お届けします。",
+   "show": "今日は、AIのコンテスト「ARC Prize」の今年の結果など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ARC Prize 2026 の結果発表。ARC-AGI-2 のグランプリは Yi-Chia Chen 氏に",
+   "points": [
+    "ARC-AGI-2 の非公開のテストで、4チームが85%を超えた",
+    "首位は Yi-Chia Chen 氏（Fields Model）の91.25%。グランプリ27万5,000ドルを受賞",
+    "ARC-AGI-3 の首位は Tufa Labs の72.56%。グランプリ70万ドルは受賞者なし"
+   ],
+   "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+   "lines": [
+    {
+     "say": "まずは、アーク・プライズ、二〇二六の結果です。アーク・エージーアイ・ツーの非公開のテストで、八十五パーセントを超えたチームが、四つ出ました。",
+     "show": "まずは、ARC Prize 2026の結果です。ARC-AGI-2の非公開のテストで、85%を超えたチームが、4つ出ました。"
+    },
+    {
+     "say": "首位は、イーチア・チェンさんの、きゅうじゅういってんにーごパーセント。賞金、二十七万五千ドルのグランプリを受賞しました。",
+     "show": "首位は、Yi-Chia Chenさんの91.25%。賞金27万5,000ドルのグランプリを受賞しました。"
+    }
+   ],
+   "details": [
+    "ARC Prize が12月4日に発表しました。グランプリの条件は、ARC-AGI-2 の非公開の評価で85%を取り、解き方をオープンソースにして、だれでも動かせるようにすること。評価は、Kaggle の計算量の制限のもと、インターネットにつながない状態で行われました。85%を超えた4チームは、15万ドルのボーナスを分け合います。",
+    "ARC-AGI-2 の2位は Tufa Labs の90.00%、3位は87.22%、4位は85.56%でした。参加は ARC-AGI-2 が3,543チーム、ARC-AGI-3 が4,923チームで、提出は合わせて9万8,208件。賞金は全体で100万ドル近くになり、そのうち約45万ドルが Yi-Chia Chen 氏に渡ったとのことです。",
+    "ARC-AGI-3 は、人と比べてどれだけ効率よく面を進められるかで点が決まります。2位は Yi-Chia Chen 氏の71.16%でした。次の ARC-AGI-4 は開発中で、2027年の1〜3月の公開を目指しているそうです。Kaggle での ARC-AGI-1 と 2 の形式のコンテストは、今年で終わります。"
+   ],
+   "link": {
+    "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "title": "ARC Prize 2026 Results and Analysis | ARC Prize",
+    "site": "ARC Prize",
+    "image": "https://arcprize.org/media/images/og-image-default.jpg"
+   }
+  },
+  {
+   "label": "Cohere、文字起こしのモデル Transcribe 2 と小型の Nano を Apache 2.0 で公開",
+   "points": [
+    "20億パラメータの Transcribe 2 と、4億5,000万パラメータの Nano",
+    "日本語を含む14の言語に対応。単語ごとの時刻も出せる",
+    "英語の評価で、単語の誤り率は4.39%（Nano は5.22%）と発表"
+   ],
+   "url": "https://ai.info/news/cohere-transcribe-2-nano-speech-recognition",
+   "lines": [
+    {
+     "say": "続いて、コヒアです。音声を文字に起こすモデル、トランスクライブ・ツーと、小型のナノを公開しました。日本語を含む、十四の言語に対応します。",
+     "show": "続いて、Cohereです。音声を文字に起こすモデル「Transcribe 2」と、小型の「Nano」を公開しました。日本語を含む、14の言語に対応します。"
+    },
+    {
+     "say": "英語の評価で、単語の誤り率は、ヨンテンサンキュウ・パーセントと発表しています。ライセンスは、アパッチ・にーてんぜろです。",
+     "show": "英語の評価で、単語の誤り率は4.39%と発表しています。ライセンスは、Apache 2.0です。"
+    }
+   ],
+   "details": [
+    "AI.info が12月7日に伝えました。どちらも重みが Hugging Face で公開されています。Cohere は、Nano が、最初の Transcribe の4分の1の大きさで、同じ精度に並ぶとしています。Cohere の API からも使え、試すための無料の枠があります。OpenRouter での提供は「近日中」とのことです。",
+    "対応する言語は、英語、フランス語、ドイツ語、イタリア語、スペイン語、ポルトガル語、ギリシャ語、オランダ語、ポーランド語、中国語、日本語、韓国語、ベトナム語、アラビア語。言語は自動で判別でき、「えー」などの言いよどみを取りのぞいた書き起こしも選べます。Nano は、すでにある書き起こしを音声に合わせることもできます。",
+    "4.39%は、7つの英語のデータセットを使う Open ASR Leaderboard での数字です。離れたマイクで録った会話の CHiME-6 では、Transcribe 2 が13.26%、Nano が14.92%。数字はどれも Cohere の発表によるもので、記事には、速さの数字はありません。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/cohere-transcribe-2-nano-speech-recognition",
+    "title": "Cohere releases Transcribe 2 and a smaller Nano speech model",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F8c5917b9-4c50-4213-9d23-a6a09d053bfd.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Meta FAIR、AIの研究開発をAIに任せるベンチマーク Mini-Frontier-Lab を公開",
+   "points": [
+    "言語モデルの学習など29の課題。1つに GPU 8枚で3〜14時間",
+    "Claude Code の Fable 5.2 が目標に届いたのは、58回のうち2回（3.4%）",
+    "Meta FAIR と4つの大学が作成。MIT ライセンス"
+   ],
+   "url": "https://emergent.sh/news/meta-fair-mini-frontier-lab-top-agent-clears",
+   "lines": [
+    {
+     "say": "三本目は、メタです。エーアイの研究開発を、エーアイのエージェントに任せられるかを測るベンチマーク、ミニ・フロンティア・ラボを公開しました。",
+     "show": "3本目は、Metaです。AIの研究開発を、AIのエージェントに任せられるかを測るベンチマーク「Mini-Frontier-Lab」を公開しました。"
+    },
+    {
+     "say": "課題は二十九。いちばん多く目標に届いた組み合わせでも、五十八回のうち二回でした。",
+     "show": "課題は29。いちばん多く目標に届いた組み合わせでも、58回のうち2回でした。"
+    }
+   ],
+   "details": [
+    "Emergent が12月7日に伝えました。課題は、事前学習、その後の追加の学習、強化学習、エージェント、アラインメントとサービングの分野にわたります。どの課題も、H100 か H200 の GPU 8枚で動かし、3〜14時間かかります。",
+    "8つのエージェントの組み合わせが、29の課題を2回ずつ行い、試行は合わせて464回。Claude Code で動かした Fable 5.2 は、目標に届いた割合が3.4%（58回のうち2回）でした。Codex で動かした GPT-6.2 Astra は、届いたのが58回のうち1回です。記事にあるのは、この2つの結果です。",
+    "別の実験では、7つのエージェントに、GPU 8枚で54時間を与え、何もないところから会話のできるモデルを作らせました。5つが、9億7,000万〜21億4,000万パラメータの動くモデルを作りましたが、できたモデルは、端末を使う課題 2,055回の挑戦を1つも解けなかったとのことです。"
+   ],
+   "link": {
+    "url": "https://emergent.sh/news/meta-fair-mini-frontier-lab-top-agent-clears",
+    "title": "Meta FAIR Mini-Frontier-Lab: Top Agent Clears Just 3.4%",
+    "site": "Emergent",
+    "image": "https://cdn.prod.website-files.com/6a0f028de6df6a6fd88c3f89/6b166e9af5e2af1eb4c3029a_6b166e98197846a6cd626d7c_meta-fair-mini-frontier-lab-top-agent-clears-just-3-4.avif"
+   }
+  },
+  {
+   "label": "Spirit AI、ロボットの基盤モデル Spirit v1.8 を重みとともに公開",
+   "points": [
+    "500時間の事前学習データで、5,000時間を使った前の v1.5 より誤差が小さいと発表",
+    "初めての課題の成功率は40.4%（970回の試行、追加の学習なし）",
+    "家庭での6つの作業でも検証。コーヒーをいれる、冷蔵庫から物を取るなど"
+   ],
+   "url": "https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8",
+   "lines": [
+    {
+     "say": "四本目は、ロボットです。スピリット・エーアイが、ロボットを動かす基盤モデル、スピリット・ブイ・イッテンハチを、重みとともに公開しました。",
+     "show": "4本目は、ロボットです。Spirit AIが、ロボットを動かす基盤モデル「Spirit v1.8」を、重みとともに公開しました。"
+    },
+    {
+     "say": "初めての課題を、追加の学習なしで試す評価で、成功率は、よんじゅってんよんパーセントだったと発表しています。",
+     "show": "初めての課題を、追加の学習なしで試す評価で、成功率は40.4%だったと発表しています。"
+    }
+   ],
+   "details": [
+    "Interesting Engineering が12月7日に伝えました。Spirit AI は2024年にできた会社です。同じだけ誤差を減らすのに、前の v1.5 はデータを18倍にする必要がありましたが、v1.8 は10倍で済むとしています。データを10万時間まで増やしても、誤差は下がり続けたそうです。記事には、ライセンスの名前は書かれていません。",
+    "評価は、Moz1 というロボットで、新しい66の場面、194の指示を5回ずつ試したものです。同じ評価で、Xiaomi-Robotics-1 は16%、π0.5 は12%でした。課題の種類ごとに20回の手本を見せると、成功率は62.2%になったとのことです。数字はどれも、同社の発表によるものです。",
+    "家庭での検証は、コーヒーをいれる、冷蔵庫から物を取る、ノートパソコンを充電する、サラダを作る、テーブルをふく、ソファのネコの毛を取る、の6つで、それぞれ100回の手本を使いました。片腕のロボット Franka でも、24の課題で66.2%だったとしています。"
+   ],
+   "link": {
+    "url": "https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8",
+    "title": "Spirit AI open-sources Spirit v1.8 to make robot training data go further",
+    "site": "Interesting Engineering",
+    "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Spirit-AI-new-model.jpg"
+   }
+  },
+  {
+   "label": "OpenEuroLLM、データもコードも公開した90億パラメータの Prelude 9B",
+   "points": [
+    "35の言語、約10兆トークンで学習。スーパーコンピューター Leonardo の GPU 1,024枚を使用",
+    "重み、途中のチェックポイント、学習データ、コード、学習の記録を Apache 2.0 で公開",
+    "文の続きを予測するベースのモデル。会話用の版は、数週間のうちに出す予定"
+   ],
+   "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/",
+   "lines": [
+    {
+     "say": "最後は、ヨーロッパです。オープン・ユーロ・エルエルエムが、九十億パラメータのモデル、プレリュード・ナインビーを公開しました。",
+     "show": "最後は、ヨーロッパです。OpenEuroLLMが、90億パラメータのモデル「Prelude 9B」を公開しました。"
+    },
+    {
+     "say": "三十五の言語のデータで学習し、重みも、データも、コードも公開しています。ただし、会話用ではない、ベースのモデルです。",
+     "show": "35の言語のデータで学習し、重みも、データも、コードも公開しています。ただし、会話用ではない、ベースのモデルです。"
+    }
+   ],
+   "details": [
+    "Techzine が12月4日に伝えました。Prelude 9B は、新しいモデルの系列の最初の1つで、文字だけを扱います。36層で、設計は Qwen 3 に近いとのこと。学習データの約80%は英語と数学とコードで、残りの約20%がほかの言語です。文脈の長さは、4,000トークンから始めて、25万6,000トークンまで広げました。",
+    "公開されたのは、ベースのモデル、学習の途中のチェックポイント、学習データ、設定とコード、学習の記録、評価の結果です。OpenEuroLLM は、多言語のベンチマークで、試したオープンなモデルの中で上位に入るとしています。ドイツ語、ノルウェー語、フィンランド語では、くわしい評価も出しています。",
+    "ベースのモデルは、次のトークンを予測するだけで、会話はできません。OpenEuroLLM は、追加の学習や安全の対策なしに、チャットボットとして使わないよう呼びかけています。知識は2025年の終わりまで。追加の学習をした版は、数週間のうちに出る見込みです。"
+   ],
+   "link": {
+    "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/",
+    "title": "OpenEuroLLM launches fully open Prelude 9B model",
+    "site": "Techzine Global",
+    "image": "https://www.techzine.eu/wp-content/uploads/2024/09/LLM.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、アーク・プライズ。アーク・エージーアイ・スリーのグランプリ、七十万ドルは、まだ受賞者が出ていません。",
+   "show": "今日の注目は、ARC Prize。ARC-AGI-3のグランプリ70万ドルは、まだ受賞者が出ていません。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 118.35,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.179,
+   "show": "おはようございます、AIテックラジオです。12月8日、火曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.429,
+   "end": 12.093,
+   "show": "今日は、AIのコンテスト「ARC Prize」の今年の結果など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.143,
+   "end": 23.948,
+   "show": "まずは、ARC Prize 2026の結果です。ARC-AGI-2の非公開のテストで、85%を超えたチームが、4つ出ました。",
+   "part": 1
+  },
+  {
+   "start": 24.198,
+   "end": 32.187,
+   "show": "首位は、Yi-Chia Chenさんの91.25%。賞金27万5,000ドルのグランプリを受賞しました。",
+   "part": 1
+  },
+  {
+   "start": 33.237,
+   "end": 43.499,
+   "show": "続いて、Cohereです。音声を文字に起こすモデル「Transcribe 2」と、小型の「Nano」を公開しました。日本語を含む、14の言語に対応します。",
+   "part": 2
+  },
+  {
+   "start": 43.749,
+   "end": 51.877,
+   "show": "英語の評価で、単語の誤り率は4.39%と発表しています。ライセンスは、Apache 2.0です。",
+   "part": 2
+  },
+  {
+   "start": 52.927,
+   "end": 62.025,
+   "show": "3本目は、Metaです。AIの研究開発を、AIのエージェントに任せられるかを測るベンチマーク「Mini-Frontier-Lab」を公開しました。",
+   "part": 3
+  },
+  {
+   "start": 62.275,
+   "end": 68.366,
+   "show": "課題は29。いちばん多く目標に届いた組み合わせでも、58回のうち2回でした。",
+   "part": 3
+  },
+  {
+   "start": 69.416,
+   "end": 78.493,
+   "show": "4本目は、ロボットです。Spirit AIが、ロボットを動かす基盤モデル「Spirit v1.8」を、重みとともに公開しました。",
+   "part": 4
+  },
+  {
+   "start": 78.743,
+   "end": 86.562,
+   "show": "初めての課題を、追加の学習なしで試す評価で、成功率は40.4%だったと発表しています。",
+   "part": 4
+  },
+  {
+   "start": 87.612,
+   "end": 95.591,
+   "show": "最後は、ヨーロッパです。OpenEuroLLMが、90億パラメータのモデル「Prelude 9B」を公開しました。",
+   "part": 5
+  },
+  {
+   "start": 95.841,
+   "end": 105.206,
+   "show": "35の言語のデータで学習し、重みも、データも、コードも公開しています。ただし、会話用ではない、ベースのモデルです。",
+   "part": 5
+  },
+  {
+   "start": 106.256,
+   "end": 113.915,
+   "show": "今日の注目は、ARC Prize。ARC-AGI-3のグランプリ70万ドルは、まだ受賞者が出ていません。",
+   "part": 6
+  },
+  {
+   "start": 114.165,
+   "end": 116.298,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.143
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.143,
+   "end": 33.237
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.237,
+   "end": 52.927
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.927,
+   "end": 69.416
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.416,
+   "end": 87.612
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 87.612,
+   "end": 106.256
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 106.256,
+   "end": 118.348
+  }
+ ],
+ "made_at": "2026-12-08T08:30:32"
+}

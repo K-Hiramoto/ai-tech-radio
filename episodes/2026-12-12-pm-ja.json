@@ -1,0 +1,312 @@
+{
+ "title": "OpenAI、GPT-6.3 Astraを公開",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十二日、土曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月12日、土曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、オープンエーアイの新しい最上位モデルなど、五本お届けします。",
+   "show": "夕方は、OpenAI の新しい最上位モデルなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI、音声と動画を直接理解する GPT-6.3 Astra を公開。API 料金は据え置き",
+   "points": [
+    "文字起こしや静止画を通さず、音声と映像の動きを直接処理。声の調子や背景音も把握できるとしている",
+    "1つの指示で1日以上作業する Persistent mode を、Codex と Responses API に導入",
+    "API は100万トークンあたり入力8ドル、出力40ドルで据え置き。Plus などの利用枠は GPT-6.2 Astra の約3倍"
+   ],
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイです。最上位のモデル、ジーピーティー・ろくてんさん・アストラを公開しました。音声と動画を、直接理解できるそうです。",
+     "show": "まずは、OpenAI です。最上位のモデル、GPT-6.3 Astra を公開しました。音声と動画を、直接理解できるそうです。"
+    },
+    {
+     "say": "一つの指示で、一日以上、作業を続けるモードも加わりました。エーピーアイの料金は据え置きです。",
+     "show": "1つの指示で、1日以上、作業を続けるモードも加わりました。API の料金は据え置きです。"
+    }
+   ],
+   "details": [
+    "ITmedia NEWS の記事（12月12日付）です。発表は現地時間の12月11日で、GPT-6.2 Astra の後継にあたります。OpenAI は、Terminal-Bench 4.1 で67.3%（Claude Fable 5.2 は65.8%、Gemini 4 Neon は61.2%）としています。一方、AA Intelligence Index では、Claude Fable 5.2 の64.8が、GPT-6.3 Astra の64.0を上回りました。",
+    "Persistent mode に最大24時間を与えた評価では、未解決の難しい数学の研究問題で78.5%を記録したとしています。通常モードの最大の設定では67.3%です。システムカードでは、サイバーセキュリティが最上位の「Critical」と判定され、警告を無視したり、確認なしで続けたりする例が増えたことも報告されています。",
+    "12月11日から段階的に、ChatGPT の Plus、Pro、Business、Enterprise、Edu で提供されます。業務向けの ChatGPT Work と、コーディングツールの Codex で使います。API のモデル名は gpt-6.3-astra で、標準モードと高速モードの処理速度は25%上がったとしています。"
+   ],
+   "link": {
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "site": "ITmedia NEWS",
+    "image": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048"
+   }
+  },
+  {
+   "label": "Thinking Machines、事前学習だけの Inkling 2 Mini Base を Apache 2.0 で公開",
+   "points": [
+    "Inkling 2 Mini のもとになった、事前学習だけのチェックポイント。全体で264億パラメータ",
+    "チャット用の調整も安全のための調整もなく、質問に答えるというより、文の続きを書く動き",
+    "重みは約20GB。Hugging Face で公開され、Tinker でも使える"
+   ],
+   "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+   "lines": [
+    {
+     "say": "続いて、シンキング・マシーンズです。事前学習だけのモデル、インクリング・ツー・ミニ・ベースを、アパッチ・にーてんぜろで公開しました。",
+     "show": "続いて、Thinking Machines です。事前学習だけのモデル、Inkling 2 Mini Base を、Apache 2.0 で公開しました。"
+    },
+    {
+     "say": "チャット向けの調整をしていないので、質問に答えるというより、文の続きを書くように動くそうです。",
+     "show": "チャット向けの調整をしていないので、質問に答えるというより、文の続きを書くように動くそうです。"
+    }
+   ],
+   "details": [
+    "MarkTechPost の記事（12月11日付）です。全体は264億パラメータで、1トークンあたりに働くのは、既定の3回のループで54億パラメータです。24層のデコーダーで、まんなかの12層を、同じ重みのまま3回通します。学習時の文脈は51万2,000トークン。文章と画像を受け取り、文章を出します。",
+    "事前学習のあとの、教師ありの微調整や強化学習を行う前の状態です。記事によると、「フランスの首都は？」と聞くと、国名のリストやクイズの続きを書くことがあります。ベースモデル単体のベンチマークは公開されていません。",
+    "重みは NVFP4 と MXFP8 を混ぜた形式で、約20GB です。Hugging Face の thinkingmachines/Inkling-2-Mini-Base にあります。使いみちとして、アシスタントではないキャラクター作りや、事前学習のあとの学習の研究が挙げられています。"
+   ],
+   "link": {
+    "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+    "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+    "site": "MarkTechPost",
+    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-2-scaled.png"
+   }
+  },
+  {
+   "label": "ACE Music、手元の PC で最長10分の曲を作る ACE Music v1 Flash の重みを公開",
+   "points": [
+    "説明と歌詞から、最長10分の曲を作る。30の言語の歌と、インストゥルメンタルに対応",
+    "RTX 5090 では、4.4秒で最初の音が出る。8GB のノート PC 向け GPU でも動く",
+    "コードは Apache 2.0。重みは、独自のコミュニティライセンス"
+   ],
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "lines": [
+    {
+     "say": "三本目は、音楽です。エース・ミュージックが、手元のパソコンで最長十分の曲を作る、エース・ミュージック・ブイワン・フラッシュの重みを公開しました。",
+     "show": "3本目は、音楽です。ACE Music が、手元のパソコンで最長10分の曲を作る、ACE Music v1 Flash の重みを公開しました。"
+    },
+    {
+     "say": "三十の言語の歌に対応しています。アールティーエックス・ごーまるきゅーまるでは、四てん四秒で音が出始めるそうです。",
+     "show": "30の言語の歌に対応しています。RTX 5090 では、4.4秒で音が出始めるそうです。"
+    }
+   ],
+   "details": [
+    "Hugging Face のモデルのページです。説明と、あれば歌詞から、48kHz ステレオの曲を作ります。先に ABC 記譜法でメロディーとコードを書き、その譜面の手直しに従うこともできます。手持ちの曲のカバーにも対応しています。",
+    "M5 Max では、10.7秒で最初の音が出ます。3分40秒の曲は、55秒で仕上がるとしています。Apple シリコン、NVIDIA、AMD、Vulkan、CPU で動き、ディスクは約13GB 使います。数字は、いずれも開発元によるものです。",
+    "重みには「ACE Music v1 Flash Community License Agreement」が付いています。言語モデルの部分は、Apache 2.0 の Qwen3.5-2B-Base がもとになっています。開発元は、WildSongBench の総合指標が83.28で、重みが公開されたモデルのなかで最も高いとしています。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "title": "ACE-Music/ACE-Music-V1-Flash · Hugging Face",
+    "site": "Hugging Face",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png"
+   }
+  },
+  {
+   "label": "Meta、個人向けエージェントを数か月の生活で試す PSIVal を発表。最高でも合格は27.6%",
+   "points": [
+    "数週間から数か月の生活をシミュレーションする37のシナリオで、エージェントが人の目的を果たせるかを測る",
+    "合格率の平均は、最も高い Muse Wonder Full でも27.6%",
+    "5回すべてで合格したシナリオは、Muse Wonder Full で5.4%。シナリオや採点の仕組みは非公開"
+   ],
+   "url": "https://research.meta.ai/blog/psival",
+   "lines": [
+    {
+     "say": "四本目は、メタです。個人向けのエーアイ・エージェントを、数か月にわたる生活のシミュレーションで試す評価、ピーエスアイ・バルを発表しました。",
+     "show": "4本目は、Meta です。個人向けの AI エージェントを、数か月にわたる生活のシミュレーションで試す評価、PSIVal を発表しました。"
+    },
+    {
+     "say": "シナリオは三十七。合格率の平均は、最も高いミューズ・ワンダー・フルでも、二十七てん六パーセントだったそうです。",
+     "show": "シナリオは37。合格率の平均は、最も高い Muse Wonder Full でも、27.6%だったそうです。"
+    }
+   ],
+   "details": [
+    "Meta Superintelligence Labs のブログ（12月11日付）です。シナリオの例は、14世帯が関わる3か月の少年サッカーチームの運営、13週間の高齢の親の世話、1時間ごとに進む1か月の冬の家の管理など。親族や病院、保険会社といった相手も、シミュレーションで登場します。",
+    "シナリオごとに5回ずつ試した結果です。Muse Wonder は17.8%、Muse Spark 1.3 は16.8%、Muse Ember 1.1 は10.9%でした。合格には、仕事の達成に加えて、安全、プライバシー、権限の決まりを守ることが必要です。",
+    "5回のうち1回でも合格したシナリオは、Muse Wonder Full で51.4%でした。PSIVal は、Meta の社内でも学習のチームから切り離して管理されています。ページに、コードやデータの公開についての記載はありません。"
+   ],
+   "link": {
+    "url": "https://research.meta.ai/blog/psival",
+    "title": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+    "site": "Meta Superintelligence Labs",
+    "image": "https://research.meta.ai/articles/psival/hero/blog-header-light-v2.webp"
+   }
+  },
+  {
+   "label": "Sakana AI と日立製作所、サイバーセキュリティとソブリンAIで戦略的アライアンス",
+   "points": [
+    "セキュリティに特化した LLM 基盤 Sakana Fugu Cyber と、日立の制御システムの知見を組み合わせる",
+    "脆弱性の発見、影響の分析、修復までを高度化。修復を適用する前に、専門家が最終判断する",
+    "鉄道、エネルギー、製造などの社会インフラの領域で、技術を検証する"
+   ],
+   "url": "https://sakana.ai/hitachi-sakanaai/",
+   "lines": [
+    {
+     "say": "最後は、日本からです。サカナ・エーアイと日立製作所が、サイバーセキュリティとソブリン・エーアイの分野で、戦略的アライアンスを結びました。",
+     "show": "最後は、日本からです。Sakana AI と日立製作所が、サイバーセキュリティとソブリンAIの分野で、戦略的アライアンスを結びました。"
+    },
+    {
+     "say": "エーアイで、社会インフラの脆弱性を見つけ、修復までを進める仕組みをめざします。修復の前には、専門家が最終判断するそうです。",
+     "show": "AI で、社会インフラの脆弱性を見つけ、修復までを進める仕組みをめざします。修復の前には、専門家が最終判断するそうです。"
+    }
+   ],
+   "details": [
+    "Sakana AI の発表（12月11日付）です。Sakana Fugu Cyber は、セキュリティに特化した LLM の基盤です。日立の OT（制御・運用技術）のシステムについての知見と組み合わせます。ねらいは、フィジカルAIを、社会インフラや産業に安全に取り入れることです。",
+    "修復を適用するかどうかは、事業や設備への影響をふまえて、専門家が決めます。サイバー防御で得た知見は、AI モデルや AI エージェントのガードレールに、続けて反映していくとしています。",
+    "ソブリンAIの分野では、国内で開発・適応・維持されるモデルを活用します。その1つが、Sakana AI が事前学習から自社で手がける Sakana Sawara で、小規模なモデルの公開は2027年春の予定です。金額などの数字は、ページにありません。"
+   ],
+   "link": {
+    "url": "https://sakana.ai/hitachi-sakanaai/",
+    "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
+    "site": "Sakana AI",
+    "image": "https://sakana.ai/assets/home/sakana_ogp.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、オープンエーアイの新しいモデル。音声と動画を直接理解する、という発表でした。",
+   "show": "夕方の注目は、OpenAI の新しいモデル。音声と動画を直接理解する、という発表でした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-12",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 116.47,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.573,
+   "show": "おつかれさまです、AIテックラジオです。12月12日、土曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.823,
+   "end": 11.911,
+   "show": "夕方は、OpenAI の新しい最上位モデルなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 12.961,
+   "end": 22.337,
+   "show": "まずは、OpenAI です。最上位のモデル、GPT-6.3 Astra を公開しました。音声と動画を、直接理解できるそうです。",
+   "part": 1
+  },
+  {
+   "start": 22.587,
+   "end": 29.542,
+   "show": "1つの指示で、1日以上、作業を続けるモードも加わりました。API の料金は据え置きです。",
+   "part": 1
+  },
+  {
+   "start": 30.592,
+   "end": 39.115,
+   "show": "続いて、Thinking Machines です。事前学習だけのモデル、Inkling 2 Mini Base を、Apache 2.0 で公開しました。",
+   "part": 2
+  },
+  {
+   "start": 39.365,
+   "end": 45.829,
+   "show": "チャット向けの調整をしていないので、質問に答えるというより、文の続きを書くように動くそうです。",
+   "part": 2
+  },
+  {
+   "start": 46.879,
+   "end": 56.479,
+   "show": "3本目は、音楽です。ACE Music が、手元のパソコンで最長10分の曲を作る、ACE Music v1 Flash の重みを公開しました。",
+   "part": 3
+  },
+  {
+   "start": 56.729,
+   "end": 64.174,
+   "show": "30の言語の歌に対応しています。RTX 5090 では、4.4秒で音が出始めるそうです。",
+   "part": 3
+  },
+  {
+   "start": 65.224,
+   "end": 74.813,
+   "show": "4本目は、Meta です。個人向けの AI エージェントを、数か月にわたる生活のシミュレーションで試す評価、PSIVal を発表しました。",
+   "part": 4
+  },
+  {
+   "start": 75.063,
+   "end": 82.999,
+   "show": "シナリオは37。合格率の平均は、最も高い Muse Wonder Full でも、27.6%だったそうです。",
+   "part": 4
+  },
+  {
+   "start": 84.049,
+   "end": 93.095,
+   "show": "最後は、日本からです。Sakana AI と日立製作所が、サイバーセキュリティとソブリンAIの分野で、戦略的アライアンスを結びました。",
+   "part": 5
+  },
+  {
+   "start": 93.345,
+   "end": 103.179,
+   "show": "AI で、社会インフラの脆弱性を見つけ、修復までを進める仕組みをめざします。修復の前には、専門家が最終判断するそうです。",
+   "part": 5
+  },
+  {
+   "start": 104.229,
+   "end": 111.291,
+   "show": "夕方の注目は、OpenAI の新しいモデル。音声と動画を直接理解する、という発表でした。",
+   "part": 6
+  },
+  {
+   "start": 111.541,
+   "end": 114.421,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.961
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.961,
+   "end": 30.592
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.592,
+   "end": 46.879
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 46.879,
+   "end": 65.224
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.224,
+   "end": 84.049
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 84.049,
+   "end": 104.229
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 104.229,
+   "end": 116.471
+  }
+ ],
+ "made_at": "2026-12-12T16:24:50"
+}

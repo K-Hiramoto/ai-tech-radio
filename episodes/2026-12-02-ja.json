@@ -1,0 +1,311 @@
+{
+ "title": "Amazon、重みを公開したAIモデルErgo",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月二日、水曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月2日、水曜日の朝です。"
+  },
+  {
+   "say": "今日は、アマゾンが、重みを公開したエーアイモデル、アーゴを発表した話など、五本お届けします。",
+   "show": "今日は、Amazonが、重みを公開したAIモデル「Ergo」を発表した話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Amazon、重みを公開したAIモデル「Ergo」を発表",
+   "points": [
+    "コーディングエージェントなどに向けた、オープンウェイトのモデル",
+    "重みは Hugging Face に。Bedrock では100万トークンあたり入力1ドル・出力3ドル",
+    "新しいチップ Trainium3SR と組み合わせると、毎秒2,200トークンまで"
+   ],
+   "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+   "lines": [
+    {
+     "say": "まずは、アマゾンです。重みを公開したエーアイモデル、アーゴを発表しました。コーディングエージェントなどに向けたモデルです。",
+     "show": "まずは、Amazonです。重みを公開したAIモデル「Ergo」を発表しました。コーディングエージェントなどに向けたモデルです。"
+    },
+    {
+     "say": "重みは、ハギング・フェイスで公開。ベッドロックでの料金は、百万トークンあたり、入力一ドル、出力三ドルです。新しいチップと組むと、毎秒、二千二百トークンまで出せるそうです。",
+     "show": "重みは、Hugging Faceで公開。Bedrockでの料金は、100万トークンあたり、入力1ドル、出力3ドルです。新しいチップと組むと、毎秒2,200トークンまで出せるそうです。"
+    }
+   ],
+   "details": [
+    "GeekWire が12月1日に伝えました。Ergo は、だれでもダウンロードして、手を加え、商用の製品にも使えるモデルで、Amazon が11か月前に始めた開発の流れから出た最初のモデルだそうです。Amazon の発表では、公表した7つのコーディングのベンチマークすべてで、米国のオープンウェイトのモデルのなかで1位。社内の評価では、OpenAI と Anthropic のひとつ前の世代のモデルを上回りましたが、両社の最新のモデルには届いていません。",
+    "重みは Hugging Face にあり、vLLM と SGLang 向けのコンテナも用意されています。Amazon SageMaker でのカスタマイズとホスティング、Amazon Bedrock での利用もできます。Bedrock の料金について、Amazon の Peter DeSantis 氏は、導入時だけの価格ではないと話しています。Amazon は、Moonshot AI の Kimi K3.1 Pro に比べて、作業を50%速く、10%安く終えたとしています。",
+    "速さは、Trainium3 だけで毎秒400トークン以上、新しい Trainium3SR を組み合わせた「Ergo Turbo」で最大毎秒2,200トークンです。Trainium3SR は、モデルをチップの上の SRAM に置く新しいチップを Trainium3 と組み合わせたもので、Amazon は、いまの Trainium3 の約5倍の速さで Ergo を動かせるとしています。提供は、限定プレビューから始まります。"
+   ],
+   "link": {
+    "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+    "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system",
+    "site": "GeekWire",
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/desantis-ergo-keynote-wide.jpg"
+   }
+  },
+  {
+   "label": "Anthropic、格子の問題を解く量子アルゴリズムの論文4本を公開",
+   "points": [
+    "耐量子暗号の土台、格子の問題を解く量子アルゴリズム。論文4本と Lean 4 の証明",
+    "見つけたのは、社内の研究用の Claude",
+    "いま使われている暗号への、実用上の脅威はない"
+   ],
+   "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+   "lines": [
+    {
+     "say": "続いて、アンソロピックです。耐量子暗号の土台になっている、格子の問題を、量子コンピューターで解くアルゴリズムの論文、四本を公開しました。社内の研究用のクロードが見つけたものです。",
+     "show": "続いて、Anthropicです。耐量子暗号の土台になっている格子の問題を、量子コンピューターで解くアルゴリズムの論文、4本を公開しました。社内の研究用のClaudeが見つけたものです。"
+    },
+    {
+     "say": "ただ、いま使われている暗号への、実用上の脅威はないそうです。外部の暗号学者のグループも、同じ見方です。",
+     "show": "ただ、いま使われている暗号への、実用上の脅威はないそうです。外部の暗号学者のグループも、同じ見方です。"
+    }
+   ],
+   "details": [
+    "Quantum Computing Report が伝えました。Anthropic が公開したのは、4本の理論の論文と、機械で検証した Lean 4 による形式化です。中心の論文は283ページで、ほかの3本は114ページ、95ページ、49ページ。4本あわせて、主な定理が132、途中の命題が190あります。構造のある格子の問題を、誤り耐性のある量子コンピューターの上で、準多項式時間で解くアルゴリズムで、米国の標準の ML-KEM と ML-DSA が、理論のうえでの対象になります。",
+    "記事によると、このアルゴリズムは、社内の研究用の Claude モデルが見つけました。モデルの版の名前は、記事には書かれていません。",
+    "Anthropic は、このアルゴリズムは漸近的な結果で、標準化されているどの大きさでも、すでに知られている攻撃よりずっと遅いと説明しています。暗号学者のグループ CIRG も、使われている暗号への実用上の脅威はないと確かめました。RSA や ECDSA などの従来の暗号には影響しません。ドイツの BSI は、RSA-2048 が破られたとのうわさには裏づけがないとしています。Anthropic と CIRG は、耐量子暗号への移行を続けるよう勧めています。"
+   ],
+   "link": {
+    "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+    "title": "Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices",
+    "site": "Quantum Computing Report",
+    "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-228.png"
+   }
+  },
+  {
+   "label": "OpenAI、超知能の能力に上限を設けるよう各社に提案",
+   "points": [
+    "アルトマン氏とブロックマン氏が、超知能が人をどこまで上回ってよいかの上限を提案",
+    "上限は、安全の手法が進むにつれてゆるめる。超えるには安全策の実証が要る",
+    "最初の上限の位置や、守られているかを誰が確かめるかは示さず"
+   ],
+   "url": "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman",
+   "lines": [
+    {
+     "say": "三本目は、オープンエーアイです。サム・アルトマン氏とグレッグ・ブロックマン氏が、超知能が人よりどこまで賢くなってよいか、開発する各社で上限に合意しようと提案しました。",
+     "show": "3本目は、OpenAIです。サム・アルトマン氏とグレッグ・ブロックマン氏が、超知能が人よりどこまで賢くなってよいか、開発する各社で上限に合意しようと提案しました。"
+    },
+    {
+     "say": "上限は、安全の手法が進むにつれて、ゆるめられるとしています。最初の上限の位置は、示していません。",
+     "show": "上限は、安全の手法が進むにつれて、ゆるめられるとしています。最初の上限の位置は、示していません。"
+    }
+   ],
+   "details": [
+    "The Next Web が11月30日に伝えました。CEO の Sam Altman 氏と社長の Greg Brockman 氏が、同じ日に OpenAI のサイトに文章を公開しました。両氏は、人類が未来を自分で決める力を手放すような形で超知能を作るくらいなら、作らないほうがよいと書き、最先端のAIを開発するすべての会社が同じ約束をするべきだとしています。",
+    "文章が示す原則は2つです。人と比べた超知能の能力の上限は、安全の手法が良くなり、人の力が伸びるにつれてゆるめられること。そして、能力の段階をひとつ超えるたびに、十分な安全策があると示す必要があること。能力を測る指標には、モデルが文章をどれだけうまく予測するかを表すパープレキシティを推しています。最初の段階は、人がモデルのしていることを監視し続けられるかどうかで決めるべきだとしています。",
+    "記事によると、最初の上限をどこに置くか、各社が守っているかを誰が確かめるか、守らなかったときにどうなるかは、書かれていません。OpenAI は、慎重な会社が取り残されないように、共通の決まりが必要だとしています。"
+   ],
+   "link": {
+    "url": "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman",
+    "title": "OpenAI wants limits on how much smarter than people AI can get",
+    "site": "The Next Web",
+    "image": "https://media.thenextweb.com/2026/10/sam-altman-grey-sweater-stage-openai-logo-devday-2026.jpg"
+   }
+  },
+  {
+   "label": "Google、検索の履歴を残したままAIの学習から外せる設定",
+   "points": [
+    "履歴をオンにしたまま、今後の利用を生成AIの学習に使わせない設定",
+    "対象は、Google 検索・マップ・ショッピング",
+    "これから数か月かけて、世界で順に提供"
+   ],
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "lines": [
+    {
+     "say": "四本目は、グーグルです。検索の履歴を残したまま、これからの利用を、生成エーアイの学習に使わせない設定を、新しく用意します。",
+     "show": "4本目は、Googleです。検索の履歴を残したまま、これからの利用を、生成AIの学習に使わせない設定を、新しく用意します。"
+    },
+    {
+     "say": "対象は、検索、マップ、ショッピングの三つ。これから数か月かけて、世界で順に使えるようになります。",
+     "show": "対象は、検索、マップ、ショッピングの3つ。これから数か月かけて、世界で順に使えるようになります。"
+    }
+   ],
+   "details": [
+    "Google が11月30日に公式ブログで発表しました。「検索サービスの履歴」をオンにしたまま、検索サービスでのこれからの利用を、生成AIのモデルの学習に使わないよう選べる設定です。Google は、データをより細かく管理できる新しい設定だと説明しています。",
+    "Google は、Google 検索、Google マップ、Google ショッピングをまとめて「検索サービス」と呼んでいます。設定は、検索サービスの履歴のページで管理します。",
+    "世界での提供は「これから数か月かけて」とされていて、始まる日や終わる日は示されていません。"
+   ],
+   "link": {
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "title": "Opt out of AI training for Google Search history",
+    "site": "Google",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png"
+   }
+  },
+  {
+   "label": "Claude Security のプラグイン、GitHub Actions で動くように",
+   "points": [
+    "Claude Code 向けの Claude Security プラグインが、GitHub Actions に対応",
+    "プルリクエストの変更を調べ、結果をコメント。修正の案も出せる",
+    "必須のチェックにすれば、重大な指摘でマージを止められる"
+   ],
+   "url": "https://blog.gridinsoft.com/claude-security-github-pull-requests/",
+   "lines": [
+    {
+     "say": "最後も、アンソロピックです。コードの脆弱性を探す、クロード・セキュリティのプラグインが、ギットハブ・アクションズで動くようになりました。",
+     "show": "最後も、Anthropicです。コードの脆弱性を探すClaude Securityのプラグインが、GitHub Actionsで動くようになりました。"
+    },
+    {
+     "say": "プルリクエストの変更を調べて、結果をコメントで知らせます。設定によっては、重大な問題が見つかると、マージを止められます。",
+     "show": "プルリクエストの変更を調べて、結果をコメントで知らせます。設定によっては、重大な問題が見つかると、マージを止められます。"
+    }
+   ],
+   "details": [
+    "セキュリティ企業 Gridinsoft のブログが12月1日に伝えました。Anthropic は11月30日、Claude Code 向けの Claude Security プラグインを、GitHub Actions で使えるようにしました。GitHub.com の、GitHub がホストする Linux のランナーが必要で、モデルの利用料は、Anthropic の API などの提供元のアカウントに請求されます。Claude のサブスクリプションのサインインだけでは、ジョブを認証できません。",
+    "調べるのは、プルリクエストで提案された変更です。結果はプルリクエストにコメントとして投稿され、修正の案も出せます。Anthropic の手引きでは、小さなプルリクエストの場合、修正の案は最初のレビューの約9〜13分後に届きます。修正を取り入れるかどうかは、開発者が決めます。",
+    "スキャンを必須のチェックにすると、指摘が設定した基準に達したときにジョブが失敗し、GitHub がマージを止めます。Anthropic の既定の基準は、重大度が「高」と「緊急」の指摘です。フォークからのプルリクエストでは、既定でジョブが失敗します。Anthropic は、プッシュの権限を持つ全員を信頼できる場所でだけ使うよう勧めています。"
+   ],
+   "link": {
+    "url": "https://blog.gridinsoft.com/claude-security-github-pull-requests/",
+    "title": "Claude Security Scans GitHub Pull Requests Before Merge",
+    "site": "Gridinsoft Blogs",
+    "image": "https://blog.gridinsoft.com/wp-content/uploads/2026/12/claude-security-github-pull-requests.webp"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、アマゾンのアーゴ。重みを公開した、エーアイモデルです。",
+   "show": "今日の注目は、AmazonのErgo。重みを公開した、AIモデルです。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-02",
+ "lang": "ja",
+ "seconds": 126.8,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.285,
+   "show": "おはようございます、AIテックラジオです。12月2日、水曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.535,
+   "end": 13.522,
+   "show": "今日は、Amazonが、重みを公開したAIモデル「Ergo」を発表した話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.572,
+   "end": 22.487,
+   "show": "まずは、Amazonです。重みを公開したAIモデル「Ergo」を発表しました。コーディングエージェントなどに向けたモデルです。",
+   "part": 1
+  },
+  {
+   "start": 22.737,
+   "end": 36.369,
+   "show": "重みは、Hugging Faceで公開。Bedrockでの料金は、100万トークンあたり、入力1ドル、出力3ドルです。新しいチップと組むと、毎秒2,200トークンまで出せるそうです。",
+   "part": 1
+  },
+  {
+   "start": 37.419,
+   "end": 50.485,
+   "show": "続いて、Anthropicです。耐量子暗号の土台になっている格子の問題を、量子コンピューターで解くアルゴリズムの論文、4本を公開しました。社内の研究用のClaudeが見つけたものです。",
+   "part": 2
+  },
+  {
+   "start": 50.735,
+   "end": 58.671,
+   "show": "ただ、いま使われている暗号への、実用上の脅威はないそうです。外部の暗号学者のグループも、同じ見方です。",
+   "part": 2
+  },
+  {
+   "start": 59.721,
+   "end": 70.996,
+   "show": "3本目は、OpenAIです。サム・アルトマン氏とグレッグ・ブロックマン氏が、超知能が人よりどこまで賢くなってよいか、開発する各社で上限に合意しようと提案しました。",
+   "part": 3
+  },
+  {
+   "start": 71.246,
+   "end": 78.777,
+   "show": "上限は、安全の手法が進むにつれて、ゆるめられるとしています。最初の上限の位置は、示していません。",
+   "part": 3
+  },
+  {
+   "start": 79.827,
+   "end": 89.523,
+   "show": "4本目は、Googleです。検索の履歴を残したまま、これからの利用を、生成AIの学習に使わせない設定を、新しく用意します。",
+   "part": 4
+  },
+  {
+   "start": 89.773,
+   "end": 97.709,
+   "show": "対象は、検索、マップ、ショッピングの3つ。これから数か月かけて、世界で順に使えるようになります。",
+   "part": 4
+  },
+  {
+   "start": 98.759,
+   "end": 107.356,
+   "show": "最後も、Anthropicです。コードの脆弱性を探すClaude Securityのプラグインが、GitHub Actionsで動くようになりました。",
+   "part": 5
+  },
+  {
+   "start": 107.606,
+   "end": 116.278,
+   "show": "プルリクエストの変更を調べて、結果をコメントで知らせます。設定によっては、重大な問題が見つかると、マージを止められます。",
+   "part": 5
+  },
+  {
+   "start": 117.328,
+   "end": 122.363,
+   "show": "今日の注目は、AmazonのErgo。重みを公開した、AIモデルです。",
+   "part": 6
+  },
+  {
+   "start": 122.613,
+   "end": 124.746,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.572
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.572,
+   "end": 37.419
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 37.419,
+   "end": 59.721
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 59.721,
+   "end": 79.827
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 79.827,
+   "end": 98.759
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 98.759,
+   "end": 117.328
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 117.328,
+   "end": 126.796
+  }
+ ],
+ "made_at": "2026-12-02T08:25:15"
+}

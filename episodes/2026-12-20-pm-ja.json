@@ -1,0 +1,311 @@
+{
+ "title": "Google、Gemini で数学の新しい証明",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月二十日、日曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月20日、日曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、グーグルが、ジェミニを使って見つけたという、数学の新しい証明など、五本お届けします。",
+   "show": "夕方は、Google が Gemini を使って見つけたという、数学の新しい証明など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google Research、Gemini を使う複数エージェントのしくみ Cogentic で、数論やゲーム理論の新しい証明を得たと発表",
+   "points": [
+    "Cogentic は、役割の違うエージェントが、証明を見つけ、試し、直し、形式化するしくみ。Gemini 4 の Argon・Carbon・Neon を使う",
+    "2人ゲームで、1/5 近似のナッシュ均衡を多項式時間で求めるアルゴリズム。これまでの保証は 1/3、最近で約 0.31",
+    "どの結果も、専門家が確かめたか、Lean 4 で機械的に検証したと Google は説明"
+   ],
+   "url": "https://mlq.ai/news/google-details-cogentic-the-gemini-agent-behind-a-run-of-new-math-proofs/",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。ジェミニを使う、複数エージェントのしくみ、「コージェンティック」で、すうろんやゲーム理論などの、新しい証明を得たと発表しました。",
+     "show": "まずは、Google です。Gemini を使う複数エージェントのしくみ「Cogentic」で、数論やゲーム理論などの新しい証明を得たと発表しました。"
+    },
+    {
+     "say": "どの結果も、専門家が確かめたか、証明支援の言語、リーン・フォーで、機械的に検証したそうです。",
+     "show": "どの結果も、専門家が確かめたか、証明支援の言語 Lean 4 で機械的に検証したそうです。"
+    }
+   ],
+   "details": [
+    "MLQ.ai の記事（12月18日付）によります。Google Research のブログ記事の内容として伝えています。手法の論文は arXiv に出ています。",
+    "ほかに、5ねじれに関するコーエン＝レンストラの平均がちょうど2になることを示し、Google は1971年以来の新しい厳密な例としています。証明つきの素因数分解のアルゴリズムも挙げていますが、実用では今ある方法よりずっと遅いとのことです。",
+    "学習理論では、サンプル圧縮の大きさを O(d² log² d) に抑え、フロイドとウォームスの予想の多項式版を解決したとしています。記事は、どの結果が査読を通ったかは示されていない、と書いています。"
+   ],
+   "link": {
+    "url": "https://mlq.ai/news/google-details-cogentic-the-gemini-agent-behind-a-run-of-new-math-proofs/",
+    "title": "Google details Cogentic, the Gemini agent behind a run of new math proofs",
+    "site": "MLQ.ai",
+    "image": "https://mlq.ai/media/news_images/google-details-cogentic-the-gemini-agent-behind-a-run-of-new-math-proofs.jpg"
+   }
+  },
+  {
+   "label": "NVIDIA、コーディング・エージェント向けのモデル Nemotron-Labs Cascade-3 の重みを公開。全体300億、動かすのは30億パラメータ",
+   "points": [
+    "全体で300億、1回に動かすのは30億パラメータの、Mixture-of-Experts 型のオープンなモデル",
+    "学習用に、約100万の環境と課題を用意。ソフト開発、ターミナル操作、フロントエンド、サイバーセキュリティ、3D 制作",
+    "重みは Hugging Face で公開。技術報告は近く公開の予定"
+   ],
+   "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+   "lines": [
+    {
+     "say": "続いて、エヌビディアです。コーディング・エージェント向けのモデル、「ネモトロン・ラボズ・カスケード・スリー」の重みを公開しました。",
+     "show": "続いて、NVIDIA です。コーディング・エージェント向けのモデル「Nemotron-Labs Cascade-3」の重みを公開しました。"
+    },
+    {
+     "say": "全体は三百億パラメータで、一度に動かすのは三十億。学習のために、およそ百万の環境と課題を用意したそうです。",
+     "show": "全体は300億パラメータで、一度に動かすのは30億。学習のために、およそ100万の環境と課題を用意したそうです。"
+    }
+   ],
+   "details": [
+    "NVIDIA のページ（12月18日付）によります。これまでの Nemotron-Cascade と Cascade-2 の上に作られています。",
+    "学習の方法は、Cascade RL と、複数の分野にまたがるオンポリシー蒸留（MOPD）です。",
+    "重みは Hugging Face の nvidia/Nemotron-Labs-Cascade-3-30B-A3B にあります。成績のくわしい数字は、モデルカードに載せているとのことです。"
+   ],
+   "link": {
+    "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "title": "Nemotron-Labs Cascade-3",
+    "site": "NVIDIA Nemotron"
+   }
+  },
+  {
+   "label": "Prime Intellect、2,840億パラメータのモデル INTELLECT-4 を公開。文脈は100万トークン、重みは Hugging Face に",
+   "points": [
+    "全体で2,840億、1回に動かすのは130億パラメータ。文脈は100万トークン",
+    "DeepSeek-V4-Flash を元に、Prime Intellect が追加の学習をすべて行った",
+    "強化学習は、B200 GPU 456基で9.5日。ロールアウトは500万回超"
+   ],
+   "url": "https://www.primeintellect.ai/blog/intellect-4",
+   "lines": [
+    {
+     "say": "三本目は、プライム・インテレクトです。二千八百四十億パラメータのモデル、「インテレクト・フォー」を公開しました。",
+     "show": "3本目は、Prime Intellect です。2,840億パラメータのモデル「INTELLECT-4」を公開しました。"
+    },
+    {
+     "say": "ディープシークのモデルを元に、追加の学習をしたもので、文脈は百万トークン。重みも公開しています。",
+     "show": "DeepSeek のモデルを元に追加の学習をしたもので、文脈は100万トークン。重みも公開しています。"
+    }
+   ],
+   "details": [
+    "Prime Intellect の発表（12月18日付）によります。重みは Hugging Face にあり、学習に使った prime-rl、verifiers、Prime Agent もオープンソースで公開しています。",
+    "学習用のデータは、教師あり学習の系列が約520万、強化学習の課題が約21,400。ロールアウトは、同時に2万件以上を走らせたそうです。",
+    "同社の表では、AutomationBench v1.0.6 が74.5で、比べた6モデルの中で最高。DeepSWE 1.1 は58.0で、Inkling 2 Small の72.1、GLM-5.3 Flash の63.7を下回っています。"
+   ],
+   "link": {
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "title": "INTELLECT-4",
+    "site": "Prime Intellect",
+    "image": "https://www.primeintellect.ai/blog/intellect-4/cover.jpg?v=5bf0eea08ff0"
+   }
+  },
+  {
+   "label": "Google、Gemini Notebook に、音楽や効果音を入れられる「Immersive Audio Overviews」をベータ提供",
+   "points": [
+    "音声の解説に、音楽、効果音、複数の話し手、言語、アクセントを足して作り込める新しい形式",
+    "資料に合わせた形式の提案を受けることも、自分で作ることもできる。これまでの Deep Dive と Brief も残る",
+    "18歳以上の個人・Workspace・Education のアカウントに、数週間かけて Web とモバイルで提供"
+   ],
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "lines": [
+    {
+     "say": "四本目は、グーグルの、ジェミニ・ノートブックです。資料を音声で解説する機能に、音楽や効果音、複数の話し手を入れられる、新しい形式が、ベータ版で加わります。",
+     "show": "4本目は、Google の Gemini Notebook です。資料を音声で解説する機能に、音楽や効果音、複数の話し手を入れられる新しい形式が、ベータ版で加わります。"
+    },
+    {
+     "say": "十八歳以上の利用者に、数週間かけて届くそうです。",
+     "show": "18歳以上の利用者に、数週間かけて届くそうです。"
+    }
+   ],
+   "details": [
+    "Google の発表（12月16日付）によります。例として、単語のメモを語学のレッスンに、難しい報告書を短い解説に、授業のノートをドキュメンタリー風の音声にする、といった使い方を挙げています。",
+    "形式は、Notebook が資料をもとに提案します。自分で一から作ることもできます。",
+    "Google によると、これまでに作られた Audio Overviews は2億5,000万件を超えています。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+    "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook",
+    "site": "Google",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-1440x810.png"
+   }
+  },
+  {
+   "label": "英気象庁、AIの天気予報モデル FastNet v2 を公開。雨量も予報し、運用中の全球モデルより誤差が約13%小さいと説明",
+   "points": [
+    "アラン・チューリング研究所と開発。格子の間隔は約31km で、全球の予報を1つ出す決定論的なモデル",
+    "学習の目標にウェーブレットを使い、雨の帯や前線などの形を、大きさと場所ごとに評価。総降水量も予報に加わった",
+    "重要な変数の一部で、運用中の10km の全球モデルより RMSE が全体で約13%良い。Hugging Face で公開"
+   ],
+   "url": "https://www.metoffice.gov.uk/blog/2026/preserving-weather-patterns-across-scales-with-fastnet-v2",
+   "lines": [
+    {
+     "say": "最後は、イギリスの気象庁です。エーアイで天気を予報するモデル、「ファストネット・ブイツー」を公開しました。新しく、雨の量も予報できます。",
+     "show": "最後は、イギリスの気象庁です。AIで天気を予報するモデル「FastNet v2」を公開しました。新しく、雨の量も予報できます。"
+    },
+    {
+     "say": "重要な変数の一部では、いま運用している全球モデルより、誤差がおよそ十三パーセント小さいそうです。",
+     "show": "重要な変数の一部では、いま運用している全球モデルより、誤差がおよそ13%小さいそうです。"
+    }
+   ],
+   "details": [
+    "Met Office のブログ（12月17日付）によります。正式な名前は FastNet-2.0-det-global。v1.1 のメッセージパッシング型のネットワークを、グラフ・トランスフォーマーに置き換え、Anemoi という枠組みの上に作られています。",
+    "ウェーブレットは、大きさごとに6つの向きの帯を持ちます。試験的な地域版では、RMSE だけで学習したモデルに比べて、実効的な解像度が35〜40%上がったとのことです。",
+    "ブログは、ならすだけでも RMSE は良くなるので、RMSE だけではモデルの役立ちぐあいを測れない、とも書いています。アンサンブル版は、開発の最終段階にあるそうです。"
+   ],
+   "link": {
+    "url": "https://www.metoffice.gov.uk/blog/2026/preserving-weather-patterns-across-scales-with-fastnet-v2",
+    "title": "Preserving weather patterns across scales with FastNet v2",
+    "site": "Met Office",
+    "image": "https://www.metoffice.gov.uk/api/images/file/rain-falling-into-water-1024x512.jpg?prefix=images&prefix=images"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、グーグルの、ジェミニによる数学の証明でした。",
+   "show": "夕方の注目は、Google の、Gemini による数学の証明でした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-20",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 117.67,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.488,
+   "show": "おつかれさまです、AIテックラジオです。12月20日、日曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.738,
+   "end": 14.141,
+   "show": "夕方は、Google が Gemini を使って見つけたという、数学の新しい証明など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.191,
+   "end": 26.156,
+   "show": "まずは、Google です。Gemini を使う複数エージェントのしくみ「Cogentic」で、数論やゲーム理論などの新しい証明を得たと発表しました。",
+   "part": 1
+  },
+  {
+   "start": 26.406,
+   "end": 33.606,
+   "show": "どの結果も、専門家が確かめたか、証明支援の言語 Lean 4 で機械的に検証したそうです。",
+   "part": 1
+  },
+  {
+   "start": 34.656,
+   "end": 44.16,
+   "show": "続いて、NVIDIA です。コーディング・エージェント向けのモデル「Nemotron-Labs Cascade-3」の重みを公開しました。",
+   "part": 2
+  },
+  {
+   "start": 44.41,
+   "end": 52.975,
+   "show": "全体は300億パラメータで、一度に動かすのは30億。学習のために、およそ100万の環境と課題を用意したそうです。",
+   "part": 2
+  },
+  {
+   "start": 54.025,
+   "end": 62.857,
+   "show": "3本目は、Prime Intellect です。2,840億パラメータのモデル「INTELLECT-4」を公開しました。",
+   "part": 3
+  },
+  {
+   "start": 63.107,
+   "end": 70.307,
+   "show": "DeepSeek のモデルを元に追加の学習をしたもので、文脈は100万トークン。重みも公開しています。",
+   "part": 3
+  },
+  {
+   "start": 71.357,
+   "end": 83.656,
+   "show": "4本目は、Google の Gemini Notebook です。資料を音声で解説する機能に、音楽や効果音、複数の話し手を入れられる新しい形式が、ベータ版で加わります。",
+   "part": 4
+  },
+  {
+   "start": 83.906,
+   "end": 87.842,
+   "show": "18歳以上の利用者に、数週間かけて届くそうです。",
+   "part": 4
+  },
+  {
+   "start": 88.892,
+   "end": 99.633,
+   "show": "最後は、イギリスの気象庁です。AIで天気を予報するモデル「FastNet v2」を公開しました。新しく、雨の量も予報できます。",
+   "part": 5
+  },
+  {
+   "start": 99.883,
+   "end": 106.774,
+   "show": "重要な変数の一部では、いま運用している全球モデルより、誤差がおよそ13%小さいそうです。",
+   "part": 5
+  },
+  {
+   "start": 107.824,
+   "end": 112.485,
+   "show": "夕方の注目は、Google の、Gemini による数学の証明でした。",
+   "part": 6
+  },
+  {
+   "start": 112.735,
+   "end": 115.615,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.191
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.191,
+   "end": 34.656
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.656,
+   "end": 54.025
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 54.025,
+   "end": 71.357
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.357,
+   "end": 88.892
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 88.892,
+   "end": 107.824
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 107.824,
+   "end": 117.665
+  }
+ ],
+ "made_at": "2026-12-20T16:25:15"
+}
