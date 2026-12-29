@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-30",
+ "title": "Google、Gemini 4 のコードを盗まれる",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月三十日、水曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月30日、水曜日の朝です。"
+  },
+  {
+   "say": "今日は、グーグルが、ジェミニ・フォーのコードを攻撃者に盗まれたと公表した話など、五本お届けします。",
+   "show": "今日は、Googleが、Gemini 4のコードを攻撃者に盗まれたと公表した話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google、Gemini 4 Hydrogen と Gemini 4 Carbon のコードを攻撃者に盗まれたと公表。利用者のデータに触れられた形跡はないと説明",
+   "points": [
+    "親会社の Alphabet が、12月29日に規制当局への提出書類で公表。攻撃者は、12月24日と25日にクラウド上のテスト環境に入った",
+    "従業員の認証情報にかかわる脆弱性が使われ、Gemini 4 Hydrogen と Gemini 4 Carbon のコードの写しが持ち出された",
+    "Google は、顧客・利用者・学習のデータに触れられた形跡や、未公開のモデルが侵害された形跡は見つかっていないと説明。攻撃者の接続は遮断済み"
+   ],
+   "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。ジェミニ・フォー・ハイドロジェンと、ジェミニ・フォー・カーボンのコードを、攻撃者に盗まれたと公表しました。",
+     "show": "まずは、Googleです。Gemini 4 Hydrogenと、Gemini 4 Carbonのコードを、攻撃者に盗まれたと公表しました。"
+    },
+    {
+     "say": "十二月二十四日と二十五日に、テスト環境に入られたもので、利用者のデータに触れられた形跡は、見つかっていないそうです。",
+     "show": "12月24日と25日に、テスト環境に入られたもので、利用者のデータに触れられた形跡は、見つかっていないそうです。"
+    }
+   ],
+   "details": [
+    "Yahoo Finance の12月29日付の記事によると、Google の親会社 Alphabet は同じ日、規制当局への提出書類でこの件を公表しました。攻撃者は、12月24日と25日に、クラウド上のテスト環境に入ったとしています。",
+    "攻撃者は、従業員の認証情報にかかわる脆弱性を使い、Gemini 4 Hydrogen と Gemini 4 Carbon の両方から、コードの写しを手に入れました。記事は、モデルの重みが持ち出されたかどうかには触れていません。",
+    "Google は、顧客、利用者、学習のデータに触れられた形跡や、未公開の AI モデルが侵害された形跡は見つかっていないと説明しています。攻撃者の接続は遮断し、攻撃者を特定するために捜査機関と協力しているとのことです。"
+   ],
+   "link": {
+    "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
+    "title": "Google says hacker stole code from 2 Gemini AI models",
+    "site": "Yahoo Finance",
+    "image": "https://s.yimg.com/lo/mysterio/api/c10a9f7906c01785037bb7a3c019011f74e9714e6861866defa2c9b9453810c4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2024-08%2F75bec6e0-6136-11ef-abef-bc9fc9f59970"
+   }
+  },
+  {
+   "label": "Anthropic、Claude のアプリから端末の情報を集めるコード「Umber Finch」を削除へ。試験で集めた情報も消す",
+   "points": [
+    "Umber Finch は、端末を識別する番号や Windows のライセンスの状態など、136項目の情報を集められるコード。Windows 版のアプリから見つかった",
+    "試験は12月15日から27日まで。デスクトップアプリを使う Free・Pro・Max・Ultra のアカウントの10%未満が対象で、Team と Enterprise は対象外",
+    "Anthropic は、コードが試験に必要な範囲より広かったと認めた。デスクトップとモバイルのアプリから取り除き、集めた情報を消すとしている"
+   ],
+   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "lines": [
+    {
+     "say": "アンソロピックは、クロードのアプリから、端末の情報を集めるコードを取り除きます。",
+     "show": "Anthropicは、Claudeのアプリから、端末の情報を集めるコードを取り除きます。"
+    },
+    {
+     "say": "百三十六項目の情報を集められるもので、個人向けプランの、十パーセント未満のアカウントで試していたそうです。集めた情報も、消すとしています。",
+     "show": "136項目の情報を集められるもので、個人向けプランの、10%未満のアカウントで試していたそうです。集めた情報も、消すとしています。"
+    }
+   ],
+   "details": [
+    "Engadget の12月29日付の記事によると、このコードは Umber Finch という名前で、開発者が Windows 版のアプリを調べて見つけました。端末を識別する番号や Windows のライセンスの状態など、136項目の情報を集めることができ、アプリの中でのキーボードとマウスの操作の回数も数えられました。打ちこんだ内容や、カーソルの位置は記録していなかったとされています。",
+    "Anthropic によると、試験は12月15日から27日まで行われ、デスクトップアプリを使う Free、Pro、Max、Ultra のアカウントの10%未満が対象でした。Team と Enterprise の利用者は対象外です。目的は、アカウントを大量に作って転売する不正を見つけることで、チャットや文書、入力した内容は読んでいないと説明しています。Android と iOS のアプリにも、同じような試験のためのコードが入っていました。",
+    "Anthropic は、コードが試験に必要な範囲より広く、集めていないデータにも届きうるものだったと認めました。デスクトップとモバイルのアプリからこのコードを取り除き、試験で集めた情報を消すとしています。動いていないコードを消すために、デスクトップアプリを最新版に更新するよう呼びかけています。"
+   ],
+   "link": {
+    "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+    "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash - Engadget",
+    "site": "Engadget",
+    "image": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg"
+   }
+  },
+  {
+   "label": "OpenAI、Codex Cloud に iPhone と iPad のアプリのプレビューを追加。ブラウザーで動かしながら作り直せる",
+   "points": [
+    "ChatGPT の中の Codex Cloud で、作りたいアプリを言葉で伝えると、チャットの横で触れる試作品が動く。計算は OpenAI のサーバーで行う",
+    "対象は、Codex Cloud を使える ChatGPT の Plus・Pro・Business の利用者。プレビューが対応するのは SwiftUI の一部",
+    "iPhone に入れるアプリをビルドして署名するには、最新の Xcode が動く Mac が要る。Android と Apple Watch のプレビューには未対応"
+   ],
+   "url": "https://www.androidheadlines.com/2026/12/chatgpt-codex-cloud-iphone-app-previews.html",
+   "lines": [
+    {
+     "say": "オープンエーアイは、コーデックス・クラウドに、アイフォーンとアイパッドのアプリのプレビューを追加しました。",
+     "show": "OpenAIは、Codex Cloudに、iPhoneとiPadのアプリのプレビューを追加しました。"
+    },
+    {
+     "say": "作りたいアプリを言葉で伝えると、ブラウザーの中で試作品が動きます。アイフォーンに入れるには、これまでどおりマックが必要です。",
+     "show": "作りたいアプリを言葉で伝えると、ブラウザーの中で試作品が動きます。iPhoneに入れるには、これまでどおりMacが必要です。"
+    }
+   ],
+   "details": [
+    "Android Headlines の12月29日付の記事によると、OpenAI は ChatGPT の中の Codex Cloud に、iPhone と iPad のアプリをブラウザーでプレビューする機能を追加しました。作りたいアプリを言葉で伝えると、チャットの横で触れる試作品が動き、そのまま直していけます。計算は OpenAI のサーバーで行われます。OpenAI のデモでは、スノーボードのゲームに宙返りを足すよう頼むと、Codex がコードを書き換え、すぐに遊べるようになりました。",
+    "使えるのは、Codex Cloud を利用できる ChatGPT の Plus、Pro、Business の利用者で、プランごとの利用上限の範囲内です。プレビューは非公開のリンクからブラウザーで開き、対応するのは Apple の SwiftUI の一部に限られます。",
+    "iPhone に入れるアプリをビルドし、署名してインストールするには、最新の Xcode が動く Mac が必要です。Android と Apple Watch のアプリのプレビューには、まだ対応していません。"
+   ],
+   "link": {
+    "url": "https://www.androidheadlines.com/2026/12/chatgpt-codex-cloud-iphone-app-previews.html",
+    "title": "You Can Now Prototype iPhone Apps Inside ChatGPT Without Touching a Mac",
+    "site": "Android Headlines",
+    "image": "https://www.androidheadlines.com/wp-content/uploads/2026/09/Apple-iPhone-18-Pro-AH-15.jpg"
+   }
+  },
+  {
+   "label": "匿名の人物、AI を使ったラングランズ・プログラムの一部の証明案を GitHub で公開。MIT の数学者が検証中で、確定はしていない",
+   "points": [
+    "ラングランズ・プログラムは1960年代に始まった、数論と幾何を結びつける構想。「数学の大統一理論」とも呼ばれる",
+    "公開されたリポジトリは、約1,800万行のコードと100GB近いデータ。数論と幾何の対応が、これまでよりずっと広い範囲で成り立つと主張",
+    "MIT の数学者アンドリュー・サザーランド氏が、AI を使って独立に検証中。これまでのところ誤りは見つかっていないが、検証は終わっていない"
+   ],
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "lines": [
+    {
+     "say": "数学の話題です。匿名の人物が、エーアイを使った、ラングランズ・プログラムの一部の証明案を、ギットハブで公開しました。",
+     "show": "数学の話題です。匿名の人物が、AIを使った、ラングランズ・プログラムの一部の証明案を、GitHubで公開しました。"
+    },
+    {
+     "say": "コードは、およそ千八百万行です。エムアイティーの数学者が検証していて、今のところ誤りは見つかっていませんが、検証はまだ終わっていません。",
+     "show": "コードは、およそ1,800万行です。MITの数学者が検証していて、今のところ誤りは見つかっていませんが、検証はまだ終わっていません。"
+    }
+   ],
+   "details": [
+    "The Decoder の12月29日付の記事によると、ラングランズ・プログラムは1960年代に始まった構想で、数論と幾何のあいだの対応を扱い、「数学の大統一理論」とも呼ばれています。",
+    "匿名の人物が GitHub のリポジトリで公開した証明案は、約1,800万行のコードと、100GB 近いデータからなります。数論と幾何のあいだの対応が、これまでに示されていたよりもずっと広い範囲で成り立つことを示した、と主張しています。記事は AI を使った証明としていますが、どのモデルをどう使ったかの詳しい説明はありません。",
+    "MIT の数学者アンドリュー・サザーランド氏が、AI を使って、この証明を独立に検証しています。記事の時点では誤りは見つかっていませんが、検証は続いています。ほかの専門家による評価は、記事では報告されていません。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+    "site": "The Decoder",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg"
+   }
+  },
+  {
+   "label": "中国の Moore Threads、新しい AI 向けチップ MTT S6000 と、256個のチップをつなぐシステムを発表。10兆パラメータのモデルの学習向け",
+   "points": [
+    "中国の GPU メーカー Moore Threads が、12月29日に北京で開いた開発者向けの年次会議で発表",
+    "MTT S6000 は中国国内で製造。創業者で CEO の張建中氏は、AI の計算能力が前の世代の3倍になったと説明",
+    "256個のチップをつなぐ「スーパーノード」は、10兆パラメータのモデルを学習できるように設計したとしている"
+   ],
+   "url": "https://longbridge.com/en/news/309971611",
+   "lines": [
+    {
+     "say": "最後は、中国のジーピーユーメーカー、ムーア・スレッズです。新しいエーアイ向けチップ、エムティーティー・エス・六千を発表しました。",
+     "show": "最後は、中国のGPUメーカー、Moore Threadsです。新しいAI向けチップ、MTT S6000を発表しました。"
+    },
+    {
+     "say": "計算能力は、前の世代の三倍だそうです。二百五十六個のチップをつなぎ、十兆パラメータのモデルの学習をねらうシステムも、あわせて発表しました。",
+     "show": "計算能力は、前の世代の3倍だそうです。256個のチップをつなぎ、10兆パラメータのモデルの学習をねらうシステムも、あわせて発表しました。"
+    }
+   ],
+   "details": [
+    "Longbridge が12月29日に載せた South China Morning Post の記事によると、中国の GPU メーカー Moore Threads（摩爾線程）は、北京で開いた開発者向けの年次会議で、次の世代の AI 向けチップ MTT S6000 を発表しました。",
+    "創業者で CEO の張建中氏は、中国国内で製造した MTT S6000 の AI の計算能力が、前の世代の3倍になったと説明しました。",
+    "あわせて、256個のチップをつなぐ「スーパーノード」と呼ぶシステムも発表しました。10兆パラメータのモデルを学習できるように設計したとしています。記事は、この発表が、Nvidia の製品に代わる国産品を求める中国の動きを強める可能性があると伝えています。"
+   ],
+   "link": {
+    "url": "https://longbridge.com/en/news/309971611",
+    "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+    "site": "Longbridge",
+    "image": "https://assets.lbctrl.com/uploads/b510b04f-9238-4fe0-b39d-11e076876ac1/longbridge-og.png!web"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、グーグルの、ジェミニ・フォーのコードが盗まれた件です。",
+   "show": "今日の注目は、Googleの、Gemini 4のコードが盗まれた件です。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 113.88,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.691,
+   "show": "おはようございます、AIテックラジオです。12月30日、水曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.941,
+   "end": 13.885,
+   "show": "今日は、Googleが、Gemini 4のコードを攻撃者に盗まれたと公表した話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.935,
+   "end": 22.775,
+   "show": "まずは、Googleです。Gemini 4 Hydrogenと、Gemini 4 Carbonのコードを、攻撃者に盗まれたと公表しました。",
+   "part": 1
+  },
+  {
+   "start": 23.025,
+   "end": 31.419,
+   "show": "12月24日と25日に、テスト環境に入られたもので、利用者のデータに触れられた形跡は、見つかっていないそうです。",
+   "part": 1
+  },
+  {
+   "start": 32.469,
+   "end": 37.984,
+   "show": "Anthropicは、Claudeのアプリから、端末の情報を集めるコードを取り除きます。",
+   "part": 2
+  },
+  {
+   "start": 38.234,
+   "end": 48.357,
+   "show": "136項目の情報を集められるもので、個人向けプランの、10%未満のアカウントで試していたそうです。集めた情報も、消すとしています。",
+   "part": 2
+  },
+  {
+   "start": 49.407,
+   "end": 55.22,
+   "show": "OpenAIは、Codex Cloudに、iPhoneとiPadのアプリのプレビューを追加しました。",
+   "part": 3
+  },
+  {
+   "start": 55.47,
+   "end": 63.737,
+   "show": "作りたいアプリを言葉で伝えると、ブラウザーの中で試作品が動きます。iPhoneに入れるには、これまでどおりMacが必要です。",
+   "part": 3
+  },
+  {
+   "start": 64.787,
+   "end": 73.533,
+   "show": "数学の話題です。匿名の人物が、AIを使った、ラングランズ・プログラムの一部の証明案を、GitHubで公開しました。",
+   "part": 4
+  },
+  {
+   "start": 73.783,
+   "end": 83.671,
+   "show": "コードは、およそ1,800万行です。MITの数学者が検証していて、今のところ誤りは見つかっていませんが、検証はまだ終わっていません。",
+   "part": 4
+  },
+  {
+   "start": 84.721,
+   "end": 93.34,
+   "show": "最後は、中国のGPUメーカー、Moore Threadsです。新しいAI向けチップ、MTT S6000を発表しました。",
+   "part": 5
+  },
+  {
+   "start": 93.59,
+   "end": 103.926,
+   "show": "計算能力は、前の世代の3倍だそうです。256個のチップをつなぎ、10兆パラメータのモデルの学習をねらうシステムも、あわせて発表しました。",
+   "part": 5
+  },
+  {
+   "start": 104.976,
+   "end": 109.445,
+   "show": "今日の注目は、Googleの、Gemini 4のコードが盗まれた件です。",
+   "part": 6
+  },
+  {
+   "start": 109.695,
+   "end": 111.829,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.935
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.935,
+   "end": 32.469
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.469,
+   "end": 49.407
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.407,
+   "end": 64.787
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 64.787,
+   "end": 84.721
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 84.721,
+   "end": 104.976
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 104.976,
+   "end": 113.879
+  }
+ ],
+ "made_at": "2026-12-30T08:25:00"
+}
