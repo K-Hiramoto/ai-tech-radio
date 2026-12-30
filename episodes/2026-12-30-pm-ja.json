@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-30",
+ "edition": "pm",
+ "title": "ByteDance、操れる世界モデル SeedWorld",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月三十日、水曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月30日、水曜日の夕方です。"
+  },
+  {
+   "say": "この時間は、バイトダンスの操れる世界モデルや、動画と音声のモデルなど、五本お届けします。",
+   "show": "この時間は、ByteDance の操れる世界モデルや、動画と音声のモデルなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ByteDance の Seed チーム、利用者が空間や物の動きを指定できる世界モデル SeedWorld を正式に発表。使えるのは招待された企業だけ",
+   "points": [
+    "12月29日に正式発表。空間の配置、物の動き、カメラの視点、出来事の流れを利用者が指定でき、Seed は「プログラマブルな世界モデル」と呼ぶ",
+    "SeedWorld 1.0 Preview を使えるのは、招待された企業のパートナーだけ。反応を見ながら、対象を少しずつ広げる",
+    "Seed は5つの公開ベンチマークでこれまでの最高の結果を上回ったとしているが、記事に具体的な点数はなく、第三者の評価も示されていない"
+   ],
+   "url": "https://pandaily.com/bytedance-seed-seedworld-world-model-programmable-control-launch",
+   "lines": [
+    {
+     "say": "まずは、世界モデルです。バイトダンスのシードチームが、十二月二十九日、シード・ワールドを正式に発表しました。",
+     "show": "まずは、世界モデルです。ByteDance の Seed チームが、12月29日、SeedWorld を正式に発表しました。"
+    },
+    {
+     "say": "空間の配置や物の動き、カメラの視点を、利用者が指定できます。使えるのは、招待された企業だけだそうです。",
+     "show": "空間の配置や物の動き、カメラの視点を、利用者が指定できます。使えるのは、招待された企業だけだそうです。"
+    }
+   ],
+   "details": [
+    "Pandaily の12月30日の記事によると、ByteDance の Seed チームは12月29日、世界モデル SeedWorld を公式ブログで正式に発表しました。画像、動画、スケッチ、3D の形状から世界を作れます。3D の配置と動きの軌跡を渡すと、時間とともに進む 4D の世界になります。動画とカメラの軌跡を渡して、元の映像にない角度からの映像を作ることや、一瞬を止めたままカメラだけを動かすこともできます。キーボードやマウスの操作、言葉での指示にも反応し、環境音・せりふ・音楽の付いた映像を作るとしています。",
+    "SeedWorld 1.0 Preview を使えるのは、招待された企業のパートナーだけです。Seed は、寄せられた反応をもとに、使える範囲を少しずつ広げるとしています。料金や、広く使えるようになる時期は、記事には書かれていません。Seed-World 1.0 Preview は、12月16日に Volcano Engine の FORCE カンファレンスで最初に披露されていました。",
+    "Seed は、SeedWorld 1.0 Preview が、WBench や Physics-IQ Verified など5つの公開ベンチマークで、これまでに公表された最高の結果を上回ったとしています。結果は12月15日時点のものです。ロボットを動かすモデルの強化学習にも使い、実機の作業で元の方策を上回ったとしています。ただし、記事に具体的な点数や成功率はなく、第三者による評価も示されていません。"
+   ],
+   "link": {
+    "url": "https://pandaily.com/bytedance-seed-seedworld-world-model-programmable-control-launch",
+    "title": "ByteDance Seed Formally Launches SeedWorld World Model With Programmable Control",
+    "site": "Pandaily",
+    "image": "https://cms-image.pandaily.com/1/pick4_bytedance_seedworld_official_0a0362ac11.jpg"
+   }
+  },
+  {
+   "label": "Sand AI、4,820億パラメータの動画モデル MAGI-2 の重みを公開。映像と音声を一緒に作り、非商用は無料",
+   "points": [
+    "MAGI-2 は合計4,820億パラメータで、トークンごとに動くのは約270億。540p か 720p の映像を、ステレオの音声と一緒に作る",
+    "ライセンスは MAGI Model Community License。個人の学習や創作、学術研究などの非商用は無料で、商用には Sand AI の書面の許諾が要る",
+    "公式の構成は、約240GB の GPU を8基。公開された重みそのものの独立した評価は、まだない"
+   ],
+   "url": "https://neurohive.io/en/news/magi-2-open-video-model-with-audio/",
+   "lines": [
+    {
+     "say": "続いて、動画の生成です。サンド・エーアイが、四千八百二十億パラメータのモデル、マギ・ツーの重みを公開しました。",
+     "show": "続いて、動画の生成です。Sand AI が、4,820億パラメータのモデル MAGI-2 の重みを公開しました。"
+    },
+    {
+     "say": "映像と音声を一緒に作るモデルで、非商用なら無料で使えます。公式の構成では、約二百四十ギガバイトのジーピーユーが、八基必要だそうです。",
+     "show": "映像と音声を一緒に作るモデルで、非商用なら無料で使えます。公式の構成では、約240GB の GPU が8基必要だそうです。"
+    }
+   ],
+   "details": [
+    "Neurohive の12月29日の記事によると、Sand AI は動画モデル MAGI-2 の重みを公開しました。合計4,820億パラメータで、トークンごとに動くのは約270億です。40層の拡散トランスフォーマーで、そのうち36層が Mixture of Experts です。文章、最初のフレーム、参考の素材を入力にして、540p か 720p の映像を、ステレオの音声と一緒に作ります。長さは標準で10秒で、メモリーの数字は30秒まで示されています。1080p にする API 用のアップスケーラーは、今回の公開に含まれていません。",
+    "ライセンスは MAGI Model Community License です。個人の学習や創作、非営利の教育、学術研究、非営利のオープンソースのプロジェクトでは無料で使えます。商用で使うには、社内での評価であっても、Sand AI の書面の許諾が要ります。MAGI-2 やその出力で別のモデルを学習させることは、許可なしにはできません。前の MAGI-2 Preview は1,140億パラメータで、Apache 2.0 でした。",
+    "公式の構成は、約240GB の GPU を8基です。非公式の 4bit 版は RTX 4090 の1枚で動きますが、5.2秒の映像に21分かかった例が紹介されています。Artificial Analysis の順位では、画像から動画を作る部門で46モデル中7位、重みが公開されたモデルでは1位です。ただし記事は、公開された重みそのものの独立した評価はまだなく、Sand AI が約束した技術報告も出ていないと書いています。"
+   ],
+   "link": {
+    "url": "https://neurohive.io/en/news/magi-2-open-video-model-with-audio/",
+    "title": "Sand AI Releases the Weights of MAGI-2, the Largest Open Video Model",
+    "site": "Neurohive",
+    "image": "https://neurohive.io/wp-content/uploads/2026/12/MAGI-2-open-weights-scaled.png"
+   }
+  },
+  {
+   "label": "OpenBMB、見聞きしながら同時に話してツールも使う MiniCPM-o 5.5 の重みを Apache 2.0 で公開。M4 の iPad で動くと説明",
+   "points": [
+    "12月29日に重みとコードを公開。合計350億パラメータのうち30億が動く Mixture of Experts で、文章・画像・音声・動画を受け取り、文章と音声を返す",
+    "映像と音声を受け取り続けながら、話す・考える・ツールを使うを同時にこなす。OpenBMB は、1,000億パラメータ未満のオムニモーダルモデルで最高水準と説明",
+    "端末向けの工夫でメモリーを 42.4GiB から 7.58GiB に減らし、M4 の iPad で動くとしている。数字はどれも OpenBMB の報告"
+   ],
+   "url": "https://ai.info/news/openbmb-minicpm-o-5-5-open-weights",
+   "lines": [
+    {
+     "say": "三本目です。オープン・ビーエムビーが、ミニ・シーピーエム・オー・ごーてんごの重みを、アパッチ・にーてんぜろで公開しました。",
+     "show": "3本目です。OpenBMB が、MiniCPM-o 5.5 の重みを Apache 2.0 で公開しました。"
+    },
+    {
+     "say": "映像と音声を受け取りながら、同時に話したり、ツールを使ったりできます。エムフォーのアイパッドで動くとしています。",
+     "show": "映像と音声を受け取りながら、同時に話したり、ツールを使ったりできます。M4 の iPad で動くとしています。"
+    }
+   ],
+   "details": [
+    "ai.info の12月30日の記事によると、OpenBMB は12月29日、MiniCPM-o 5.5 の重みとコードを Apache 2.0 で公開しました。API は12月23日に先に出ていました。合計350億パラメータのうち30億が動く Mixture of Experts のモデルです。文章、画像、音声、動画を受け取り、文章と音声を返します。話しながら聞く全二重のほか、半二重のストリーミングや、交代で話すチャットにも対応します。",
+    "Hugging Face のモデルのページは、映像と音声を受け取り続けながら、話す・考える・ツールを使うを同時にこなすモデルだと説明しています。OpenBMB の報告では、Omni-StreamingEval が76.6で、Doubao-Seed-Realtime-1.0 の61.5を上回りました。FDB v1.5 は86.4で GPT-Live-1 の80.1を、FDB v3 は60.0で Gemini 4 Live の59.0を上回ったとしています。OpenBMB は、1,000億パラメータ未満のオムニモーダルモデルで最高水準だと説明しています。",
+    "端末で動かすための工夫として、Lookahead Expert Scheduling 2.0 などで、メモリーの使用量を 42.4GiB から 7.58GiB へ82%減らしたとしています。フレームごとの判断にかかる時間の95パーセンタイルは、2.28秒から0.88秒に縮みました。OpenBMB は、M4 の iPad の上でリアルタイムに動くとしています。これらの数字は、どれも OpenBMB 自身の報告です。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/openbmb-minicpm-o-5-5-open-weights",
+    "title": "OpenBMB releases open weights for full-duplex MiniCPM-o 5.5",
+    "site": "ai.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F857c4032-2218-4c04-a2f4-4ae4dd676ecf.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "NVIDIA の研究者、合計約2兆パラメータの Nemotron を開発中と明かす。公開は来年の見込みで、日付は示されていない",
+   "points": [
+    "事前学習の研究者ジョージ・グリゴレフ氏がインタビューで説明。合計約2兆パラメータ、動くのは約1,000億で、今の最大の Nemotron 3 Ultra の約4倍",
+    "その前に、推論の速さを重視した次世代の Nemotron が2027年の初めに出る予定。グリゴレフ氏は、約6倍速いと説明",
+    "数字はグリゴレフ氏による概数。正式な公開日、最終的な構成、ライセンスは発表されていない"
+   ],
+   "url": "https://officechai.com/ai/nvidia-to-release-a-2-trillion-parameter-flagship-nemotron-model-next-year-reveals-researcher/",
+   "lines": [
+    {
+     "say": "四本目は、エヌビディアです。研究者のジョージ・グリゴレフさんが、インタビューで、合計約二兆パラメータのネモトロンを開発中だと明かしました。",
+     "show": "4本目は、NVIDIA です。研究者のジョージ・グリゴレフさんが、インタビューで、合計約2兆パラメータの Nemotron を開発中だと明かしました。"
+    },
+    {
+     "say": "オフィスチャイによると、公開は来年の見込みで、決まった日付やライセンスは、発表されていません。",
+     "show": "OfficeChai によると、公開は来年の見込みで、決まった日付やライセンスは発表されていません。"
+    }
+   ],
+   "details": [
+    "OfficeChai の12月28日の記事によると、NVIDIA の事前学習の研究者ジョージ・グリゴレフ氏が、インタビューで、Nemotron の主力モデルを「来年のもっと後」に出す計画だと話しました。合計約2兆パラメータで、動くのは約1,000億です。今の NVIDIA の最大のモデルは5,500億パラメータの Nemotron 3 Ultra で、その約4倍にあたります。記事の表では、重みが公開されたモデルの中で、Kimi K3.1 Pro の2.8兆、Qwen3.8 の2.4兆に次ぐ大きさです。",
+    "記事によると、計画は3段階です。まず、12月1日に GTC ワシントン D.C. で示された次世代の Nemotron が、2027年の初めに出る予定です。グリゴレフ氏は、約6倍速く、Vera Rubin のハードウェアでの推論の速さを重視していると説明しています。次が圧縮で、10月に出た Nemotron 3.5 Bolt は、1,200億パラメータのモデルを740億に縮め、2bit に量子化して 24GB に収めました。その先が、約2兆パラメータの主力モデルです。",
+    "数字はグリゴレフ氏による概数で、NVIDIA が正式に確かめたものではありません。「来年のもっと後」より詳しい公開日、最終的な構成、料金、ライセンスの条件は発表されていません。記事は、2兆パラメータのモデルは 4bit にしても重みだけで約 1TB が要ると書いています。Artificial Analysis の指標では、Nemotron 3.5 Super VL は14点で、重みが公開されたモデルで首位の Kimi K3.1 Pro は47点です。"
+   ],
+   "link": {
+    "url": "https://officechai.com/ai/nvidia-to-release-a-2-trillion-parameter-flagship-nemotron-model-next-year-reveals-researcher/",
+    "title": "NVIDIA To Release A 2-Trillion Parameter Flagship Nemotron Model Next Year, Reveals Researcher",
+    "site": "OfficeChai",
+    "image": "http://officechai.com/wp-content/uploads/2025/12/MixCollage-15-Dec-2025-11-58-PM-9008.jpg"
+   }
+  },
+  {
+   "label": "Sony、PlayStation の利用者の個人情報を AI の学習に使えるようプライバシーポリシーを変更。通知のメールは約3か月後で、断る方法はない",
+   "points": [
+    "Sony によると、変更は9月29日。PlayStation の利用者の個人情報を、AI や機械学習のモデルの開発と学習に使うことがある、と書き加えた",
+    "12月24日に Inven Global が変更を報じ、Sony はクリスマスのあとに利用者へメールを送った。学習への利用を断ることはできない",
+    "どのデータを使うのか、いま学習をしているのかは、ポリシーに書かれていない。Sony の広報は、取材にすぐには答えていない"
+   ],
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "lines": [
+    {
+     "say": "最後は、ソニーです。プレイステーションの利用者の個人情報を、エーアイの学習に使えるように、プライバシーポリシーを変えていました。",
+     "show": "最後は、Sony です。PlayStation の利用者の個人情報を、AI の学習に使えるように、プライバシーポリシーを変えていました。"
+    },
+    {
+     "say": "ザ・レコードによると、変更は九月二十九日で、利用者へのメールはクリスマスのあとでした。学習への利用は、断れないそうです。",
+     "show": "The Record によると、変更は9月29日で、利用者へのメールはクリスマスのあとでした。学習への利用は、断れないそうです。"
+    }
+   ],
+   "details": [
+    "The Record の12月29日の記事によると、Sony はプライバシーポリシーを9月29日に改めていました。新しいポリシーは、PlayStation の利用者の個人情報を、AI や機械学習のモデルの開発と学習に使うことがあるとしています。画面の使い勝手やゲームの性能、新しい技術の開発と改善にも使うとしています。3月付けの前の版には、AI についての記述がなかったと伝えられています。",
+    "12月24日に Inven Global がこの変更を報じ、Sony はクリスマスのあとの数日に、利用者へメールを送りました。メールは、ポリシーを「より一貫した、わかりやすいもの」にし、内容を「広げて明確にした」と説明しています。地域ごとの違いを、1つの文書にまとめたともしています。利用者は、モデルの学習に自分のデータを使われることを断れません。",
+    "ポリシーには、どのデータを学習に使うのか、いま学習が行われているのかは書かれていません。Sony の広報は、The Record の取材にすぐには答えていません。記事は、利用者ができることとして、集めるデータをサービスに必要なものに絞る、ターゲティング広告を切る、音声の文字起こしの収集を切る、を挙げています。Sony は9月に、PlayStation の月間の利用者を約1億2,700万人と報告しています。"
+   ],
+   "link": {
+    "url": "https://therecord.media/playstation-privacy-policy-ai",
+    "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+    "site": "The Record",
+    "image": "https://cms.therecord.media/uploads/Play_Station_64b83dc0e7.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、バイトダンスのシード・ワールドでした。五つの公開ベンチマークで最高の結果としていますが、これは同社の発表によるものです。",
+   "show": "今日の注目は、ByteDance の SeedWorld でした。5つの公開ベンチマークで最高の結果としていますが、これは同社の発表によるものです。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 119.86,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.84,
+   "show": "おつかれさまです、AIテックラジオです。12月30日、水曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.09,
+   "end": 13.671,
+   "show": "この時間は、ByteDance の操れる世界モデルや、動画と音声のモデルなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.721,
+   "end": 22.913,
+   "show": "まずは、世界モデルです。ByteDance の Seed チームが、12月29日、SeedWorld を正式に発表しました。",
+   "part": 1
+  },
+  {
+   "start": 23.163,
+   "end": 31.057,
+   "show": "空間の配置や物の動き、カメラの視点を、利用者が指定できます。使えるのは、招待された企業だけだそうです。",
+   "part": 1
+  },
+  {
+   "start": 32.107,
+   "end": 40.32,
+   "show": "続いて、動画の生成です。Sand AI が、4,820億パラメータのモデル MAGI-2 の重みを公開しました。",
+   "part": 2
+  },
+  {
+   "start": 40.57,
+   "end": 50.991,
+   "show": "映像と音声を一緒に作るモデルで、非商用なら無料で使えます。公式の構成では、約240GB の GPU が8基必要だそうです。",
+   "part": 2
+  },
+  {
+   "start": 52.041,
+   "end": 60.905,
+   "show": "3本目です。OpenBMB が、MiniCPM-o 5.5 の重みを Apache 2.0 で公開しました。",
+   "part": 3
+  },
+  {
+   "start": 61.155,
+   "end": 68.601,
+   "show": "映像と音声を受け取りながら、同時に話したり、ツールを使ったりできます。M4 の iPad で動くとしています。",
+   "part": 3
+  },
+  {
+   "start": 69.651,
+   "end": 79.037,
+   "show": "4本目は、NVIDIA です。研究者のジョージ・グリゴレフさんが、インタビューで、合計約2兆パラメータの Nemotron を開発中だと明かしました。",
+   "part": 4
+  },
+  {
+   "start": 79.287,
+   "end": 85.762,
+   "show": "OfficeChai によると、公開は来年の見込みで、決まった日付やライセンスは発表されていません。",
+   "part": 4
+  },
+  {
+   "start": 86.812,
+   "end": 95.537,
+   "show": "最後は、Sony です。PlayStation の利用者の個人情報を、AI の学習に使えるように、プライバシーポリシーを変えていました。",
+   "part": 5
+  },
+  {
+   "start": 95.787,
+   "end": 104.587,
+   "show": "The Record によると、変更は9月29日で、利用者へのメールはクリスマスのあとでした。学習への利用は、断れないそうです。",
+   "part": 5
+  },
+  {
+   "start": 105.637,
+   "end": 114.683,
+   "show": "今日の注目は、ByteDance の SeedWorld でした。5つの公開ベンチマークで最高の結果としていますが、これは同社の発表によるものです。",
+   "part": 6
+  },
+  {
+   "start": 114.933,
+   "end": 117.813,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.721
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.721,
+   "end": 32.107
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.107,
+   "end": 52.041
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.041,
+   "end": 69.651
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.651,
+   "end": 86.812
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 86.812,
+   "end": 105.637
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 105.637,
+   "end": 119.863
+  }
+ ],
+ "made_at": "2026-12-30T16:25:38"
+}
