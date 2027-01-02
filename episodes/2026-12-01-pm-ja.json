@@ -1,0 +1,312 @@
+{
+ "title": "AWS、AIと共同作業するDocsを発表",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月一日、火曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月1日、火曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、エーダブリューエスが、エーアイと一緒に作業する文書の道具を発表した話など、五本お届けします。",
+   "show": "夕方は、AWSが、AIと一緒に作業する文書の道具を発表した話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "AWS、AIエージェントと共同作業する Quick Docs・Sheets・Slides を発表",
+   "points": [
+    "AIの作業空間 AWS Quick に、Docs・Sheets・Slides を追加",
+    "AIエージェントが文書や表を更新。作業中の場所は「エージェントカーソル」で見える",
+    "Docs は12月にプレビュー、Sheets と Slides は2027年1月"
+   ],
+   "url": "https://en.sedaily.com/business/2026/12/01/aws-expands-quick-with-ai-tools-for-docs-spreadsheets-and",
+   "lines": [
+    {
+     "say": "まずは、エーダブリューエスです。エーアイの作業空間、クイックに、文書、ひょうけいさん、スライドの三つを加えると発表しました。",
+     "show": "まずは、AWSです。AIの作業空間 Quick に、文書、表計算、スライドの3つを加えると発表しました。"
+    },
+    {
+     "say": "エーアイ・エージェントと人が、同じ文書で一緒に作業する作りです。文書は今月プレビューが始まり、残りの二つは来年一月の予定です。",
+     "show": "AIエージェントと人が、同じ文書で一緒に作業する作りです。文書は今月プレビューが始まり、残りの2つは来年1月の予定です。"
+    }
+   ],
+   "details": [
+    "Seoul Economic Daily によると、AWS は現地時間の11月30日、ラスベガスで開いている AWS re:Invent 2026 で発表しました。既存のオフィスソフトにAIの機能を足したものではなく、AIエージェントとの共同作業を前提に、最初から設計したと説明しています。",
+    "エージェントは、文書・表計算・スライドの中のデータを最新に保ち、コメントを書き、編集もします。メールやチャット、CRM の情報も、別に検索せずに使えます。変更は元のデータとともに示され、最後に決めるのは人です。Quick Sheets は、ピボットテーブルと500を超える関数に対応します。",
+    "Quick Docs は2026年12月にプレビュー、Quick Sheets と Quick Slides は2027年1月に続きます。記事に価格の記載はありません。あわせて、HP の一部のAI PC に来年 AWS Quick を載せる計画や、開発ツール Kiro との連携、声で指示する音声モードも紹介されています。"
+   ],
+   "link": {
+    "url": "https://en.sedaily.com/business/2026/12/01/aws-expands-quick-with-ai-tools-for-docs-spreadsheets-and",
+    "title": "AWS Expands Quick With AI Tools for Docs, Spreadsheets and Slides",
+    "site": "Seoul Economic Daily",
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/01/news-p.v1.20261201.b1a91cd432954e30adc196aa8eda9710_P1.jpeg"
+   }
+  },
+  {
+   "label": "Cursor、名前が「Grok Build」に",
+   "points": [
+    "SpaceXSI と Cursor のAIコーディング製品を、Grok Build の名前にまとめる",
+    "作り直した Agents Window は、反応が3倍速く。オープンベータで提供",
+    "12月7日から、Slack や GitHub での呼び出しは @Cursor から @Build に"
+   ],
+   "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+   "lines": [
+    {
+     "say": "二本目は、コードを書くエーアイの道具、カーソルです。名前が、グロック・ビルドに変わります。",
+     "show": "2本目は、コードを書くAIの道具、Cursor です。名前が、Grok Build に変わります。"
+    },
+    {
+     "say": "エディターや、ほかの会社のモデルは、これまでどおり使えるそうです。エージェントを並べて管理する画面は作り直され、反応が三倍速くなったとしています。",
+     "show": "エディターや、ほかの会社のモデルは、これまでどおり使えるそうです。エージェントを並べて管理する画面は作り直され、反応が3倍速くなったとしています。"
+    }
+   ],
+   "details": [
+    "Cursor の公式フォーラムに、11月30日付で告知が載りました。SpaceXSI と Cursor のAIコーディング製品を、Grok Build というひとつの名前にまとめます。Cursor は「Grok Build デスクトップアプリ」に、Grok Build TUI は、対になるターミナル向けの製品になります。IDE、エージェントのセッション、他社のモデルは、これまでどおり動くとしています。",
+    "作り直した Agents Window は、読み込みが速く、メモリーの使用も少なく、反応は3倍速いと説明しています。IDE の VS Code の内部には、もう頼っていません。数十から数百のエージェントを並行して管理する設計です。告知の時点でオープンベータで、今後数週間で広く提供されます。",
+    "12月7日からは、Slack、GitHub、Linear、Jira などでタグを付けるとき、@Cursor の代わりに @Build を使います。コマンドラインや API の自動化で agent を呼んでいるものは、そのまま動きます。フォーラムの名前や分類も新しい名前に合わせて変わりますが、投稿と履歴は残るとしています。"
+   ],
+   "link": {
+    "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+    "title": "Cursor is now Grok Build",
+    "site": "Cursor - Community Forum",
+    "image": "https://us1.discourse-cdn.com/cursor1/optimized/3X/a/4/a41ec5ae77078e96113c9669b801981d34acfb73_2_1024x576.jpeg"
+   }
+  },
+  {
+   "label": "Apple、Siri AI の回答に報道機関のニュースを取り入れる",
+   "points": [
+    "AP通信、BBC、CNN などの報道機関と、商業的な提携",
+    "過去の記事と最新の報道を、Siri AI の回答に取り入れる",
+    "Siri AI はベータ版。日本語を含む6つの言語、27.2 以降のOSで"
+   ],
+   "url": "https://www.mactech.com/2026/11/30/apple-partners-with-news-organizations-to-expand-access-to-news-content-in-siri-ai-responses/",
+   "lines": [
+    {
+     "say": "三本目は、アップルです。エーピー通信、ビービーシー、シーエヌエヌなどの報道機関と提携し、シリ・エーアイの回答に、ニュースの内容を取り入れると発表しました。",
+     "show": "3本目は、Apple です。AP通信、BBC、CNN などの報道機関と提携し、Siri AI の回答に、ニュースの内容を取り入れると発表しました。"
+    },
+    {
+     "say": "シリ・エーアイは、いまベータ版です。日本語を含む六つの言語に対応しています。",
+     "show": "Siri AI は、いまベータ版です。日本語を含む6つの言語に対応しています。"
+    }
+   ],
+   "details": [
+    "MacTech が11月30日に伝えました。最初の提携先として、Associated Press、The Atlantic、Axios、BBC、朝鮮日報（The Chosun Daily）、CNN、Condé Nast、The Guardian、Hearst、Los Angeles Times、The Washington Post、USA TODAY Co. などの名前が挙がっていて、今後も増えるとしています。提携の金額などの条件は、記事にありません。",
+    "世界の報道機関の、過去の記事とリアルタイムの報道が、Siri AI の「世界についての幅広い知識の回答」に組みこまれます。Apple は、Siri AI が最新のニュースを幅広く参照できるようになり、回答がより新しく正確になると説明しています。",
+    "Siri AI はベータ版で、Apple Intelligence に対応した機器が必要です。対応する言語は、英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語。OS は iOS 27.2、iPadOS 27.2、macOS 27.2、watchOS 27.2、visionOS 27.2 以降です。EU では、iOS、iPadOS、watchOS の Siri AI はいまのところ使えません。13歳未満も使えません。"
+   ],
+   "link": {
+    "url": "https://www.mactech.com/2026/11/30/apple-partners-with-news-organizations-to-expand-access-to-news-content-in-siri-ai-responses/",
+    "title": "Apple partners with news organizations to expand access to news content in Siri AI responses - MacTech.com",
+    "site": "MacTech.com",
+    "image": "https://www.mactech.com/wp-content/uploads/2026/11/Siri-and-AI.jpg"
+   }
+  },
+  {
+   "label": "Mistral、言葉で画像や動画を探せる「Clipstral」の重みを公開",
+   "points": [
+    "画像・動画・多言語の文章を、ひとつの空間に埋めこむモデル",
+    "パラメータは12億4,000万。ライセンスは Apache 2.0",
+    "重みと推論のコードを、Hugging Face で公開"
+   ],
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "lines": [
+    {
+     "say": "四本目は、フランスのミストラルです。画像と動画、それに多言語の文章を、同じ空間に埋めこむモデル、クリップストラルを公開しました。",
+     "show": "4本目は、フランスの Mistral です。画像と動画、それに多言語の文章を、同じ空間に埋めこむモデル、Clipstral を公開しました。"
+    },
+    {
+     "say": "言葉で画像や動画を探せます。パラメータは十二億四千万。重みは、アパッチ・にーてんゼロのライセンスで、ハギング・フェイスにあります。",
+     "show": "言葉で画像や動画を探せます。パラメータは12億4,000万。重みは、Apache 2.0 のライセンスで、Hugging Face にあります。"
+    }
+   ],
+   "details": [
+    "Mistral が11月30日に発表しました。正式な名前は Mistral Multimodal Embed で、Clipstral は別名です。文章から画像や動画を探す検索とその逆、例を与えない分類、重複の除去、データセットの整理に使えるとしています。画像と動画は、もとの解像度と縦横比のまま入力できます。",
+    "内訳は、画像のエンコーダーが4億900万、動画のエンコーダーが5,000万、文章のエンコーダーが7億8,300万パラメータです。埋めこみの次元は1024。Mistral 自身の比較では、40億パラメータまでのモデルのなかで、画像検索の平均 R@1 が80.2%で最も高かったとしています。一部の課題では、Qwen3-VL-Embedding（8B）や PE-Core-G のほうが高いとも書いています。",
+    "重みと推論のコードは Hugging Face にあり、ライセンスは Apache 2.0 です。NVIDIA の H100 か H200 の GPU 1基で動き、自社の設備や VPC に置けます。Mistral Forge での追加の学習にも対応します。発表のページに、API の価格の記載はありません。"
+   ],
+   "link": {
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "title": "Mistral Multimodal Embed, aka Clipstral | Mistral",
+    "site": "Mistral",
+    "image": "https://mistral.ai/cms-media/api/media/file/Social%20-%20Clipstral.png"
+   }
+  },
+  {
+   "label": "IBM、文書を構造ごと読み取る Granite Docling V2 を公開",
+   "points": [
+    "ページをまるごと、1回で構造化されたデータに変換する2つのモデル",
+    "2B は10のベンチマークで最も高い精度。500M は毎秒18.49ページ",
+    "どちらも Apache 2.0。出力は、開かれた文書形式 DocLang"
+   ],
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "lines": [
+    {
+     "say": "最後は、アイビーエムです。論文や決算資料などのページを、構造ごと読み取るモデル、グラナイト・ドックリング・ブイツーを、公開しました。",
+     "show": "最後は、IBM です。論文や決算資料などのページを、構造ごと読み取るモデル、Granite Docling V2 を、公開しました。"
+    },
+    {
+     "say": "モデルは二つ。小さいほうは、ジーピーユー、いっきで、毎秒、じゅうはってんよんきゅうページを処理できるそうです。",
+     "show": "モデルは2つ。小さいほうは、GPU 1基で、毎秒18.49ページを処理できるそうです。"
+    }
+   ],
+   "details": [
+    "IBM Granite のチームが、11月30日に Hugging Face のブログで紹介しました。Granite Docling V2 2B と Granite Docling V2 500M の2つで、SmolDocling と Granite Docling 258M に続くモデルです。小さなモデルひとつでページ全体を一度に変換する、というやり方は変えずに、精度を高めたとしています。",
+    "2B は「最も精度の高いモデル」で、10のベンチマークで最高の精度と、最も良いページのレイアウトを示したとしています。500M は精度でそれに近く、GPU 1基で毎秒18.49ページ。Granite Docling 258M より速く、細かい文字のページなど、必要なページだけを詳しく見る仕組みです。ブログの本文に、ベンチマークごとの数字はありません。",
+    "出力は DocLang という開かれた文書形式で、要素の種類、位置、読む順番を保ちます。Docling を使って Markdown、HTML、JSON に変換できます。ライセンスはどちらも Apache 2.0 で、Hugging Face Transformers、vLLM、MLX-VLM、Docling で動きます。対象の文書として、論文、決算資料、帳票、新聞、スライドが挙げられています。"
+   ],
+   "link": {
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "site": "Hugging Face",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、エーダブリューエス。エーアイと一緒に作業する文書の道具が、今月からプレビューで始まります。",
+   "show": "夕方の注目は、AWS。AIと一緒に作業する文書の道具が、今月からプレビューで始まります。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-01",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 121.45,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.499,
+   "show": "おつかれさまです、AIテックラジオです。12月1日、火曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.749,
+   "end": 14.258,
+   "show": "夕方は、AWSが、AIと一緒に作業する文書の道具を発表した話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.308,
+   "end": 24.407,
+   "show": "まずは、AWSです。AIの作業空間 Quick に、文書、表計算、スライドの3つを加えると発表しました。",
+   "part": 1
+  },
+  {
+   "start": 24.657,
+   "end": 33.83,
+   "show": "AIエージェントと人が、同じ文書で一緒に作業する作りです。文書は今月プレビューが始まり、残りの2つは来年1月の予定です。",
+   "part": 1
+  },
+  {
+   "start": 34.88,
+   "end": 41.248,
+   "show": "2本目は、コードを書くAIの道具、Cursor です。名前が、Grok Build に変わります。",
+   "part": 2
+  },
+  {
+   "start": 41.498,
+   "end": 51.503,
+   "show": "エディターや、ほかの会社のモデルは、これまでどおり使えるそうです。エージェントを並べて管理する画面は作り直され、反応が3倍速くなったとしています。",
+   "part": 2
+  },
+  {
+   "start": 52.553,
+   "end": 64.073,
+   "show": "3本目は、Apple です。AP通信、BBC、CNN などの報道機関と提携し、Siri AI の回答に、ニュースの内容を取り入れると発表しました。",
+   "part": 3
+  },
+  {
+   "start": 64.323,
+   "end": 69.689,
+   "show": "Siri AI は、いまベータ版です。日本語を含む6つの言語に対応しています。",
+   "part": 3
+  },
+  {
+   "start": 70.739,
+   "end": 80.125,
+   "show": "4本目は、フランスの Mistral です。画像と動画、それに多言語の文章を、同じ空間に埋めこむモデル、Clipstral を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 80.375,
+   "end": 89.175,
+   "show": "言葉で画像や動画を探せます。パラメータは12億4,000万。重みは、Apache 2.0 のライセンスで、Hugging Face にあります。",
+   "part": 4
+  },
+  {
+   "start": 90.225,
+   "end": 99.516,
+   "show": "最後は、IBM です。論文や決算資料などのページを、構造ごと読み取るモデル、Granite Docling V2 を、公開しました。",
+   "part": 5
+  },
+  {
+   "start": 99.766,
+   "end": 107.638,
+   "show": "モデルは2つ。小さいほうは、GPU 1基で、毎秒18.49ページを処理できるそうです。",
+   "part": 5
+  },
+  {
+   "start": 108.688,
+   "end": 116.272,
+   "show": "夕方の注目は、AWS。AIと一緒に作業する文書の道具が、今月からプレビューで始まります。",
+   "part": 6
+  },
+  {
+   "start": 116.522,
+   "end": 119.402,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.308
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.308,
+   "end": 34.88
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.88,
+   "end": 52.553
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.553,
+   "end": 70.739
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 70.739,
+   "end": 90.225
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 90.225,
+   "end": 108.688
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 108.688,
+   "end": 121.452
+  }
+ ],
+ "made_at": "2026-12-01T16:25:19"
+}

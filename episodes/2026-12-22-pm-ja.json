@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-22",
+ "edition": "pm",
+ "title": "Moonshot、低価格の Kimi K3.2 Flash",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月二十二日、火曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月22日、火曜日の夕方です。"
+  },
+  {
+   "say": "この時間は、ムーンショット・エーアイの新しいモデルなど、五本お届けします。",
+   "show": "この時間は、Moonshot AIの新しいモデルなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Moonshot AI、速さと安さを重視した Kimi K3.2 Flash を発表。100万トークンを扱え、重みも近く公開の予定",
+   "points": [
+    "12月22日に発表。同社で初めての「Flash」モデルで、日々の作業向けに、コストの効率と処理の速さを重視",
+    "一度に最大100万トークンを扱え、文章・画像・動画を入力できる。Kimi Work、Kimi Code、Kimi アプリで順に提供",
+    "API の料金は100万トークンあたり、入力0.30ドル、出力1.20ドル。重みも近く公開する予定"
+   ],
+   "url": "https://gigazine.net/gsc_news/en/20261222-kimi-k3-2-flash/",
+   "lines": [
+    {
+     "say": "まずは、ムーンショット・エーアイです。速さと安さを重視した新しいモデル、キミ・ケー・さんてんに・フラッシュを発表しました。百万トークンまで扱えて、画像や動画も入力できます。",
+     "show": "まずは、Moonshot AIです。速さと安さを重視した新しいモデル、Kimi K3.2 Flashを発表しました。100万トークンまで扱えて、画像や動画も入力できます。"
+    },
+    {
+     "say": "料金は、百万トークンあたり、入力が三十セント、出力が一ドル二十セント。重みも、近く公開する予定だそうです。",
+     "show": "料金は、100万トークンあたり、入力が0.30ドル、出力が1.20ドル。重みも、近く公開する予定だそうです。"
+    }
+   ],
+   "details": [
+    "GIGAZINE の12月22日付の記事によると、中国の Moonshot AI が Kimi K3.2 Flash を発表しました。同社で初めての「Flash」モデルで、日々の作業向けに、コストの効率と処理の速さを重視しています。記事は、コーディング、推論、エージェントの作業で高い性能を出すと紹介しています。Moonshot は、負荷の高い作業では K3.1 Pro のほうが強いと説明しているそうです。",
+    "コンテキストは最大100万トークンで、文章、画像、動画をそのまま入力できます。記事によると、Artificial Analysis Intelligence Index v5.1 のスコアは43で、K3.1 Pro と並びます。使い方の例として、Blender での3Dモデリング、Godot でのゲーム開発、K3.1 Pro が束ねる並列のサブエージェントが挙がっています。Kimi Work、Kimi Code、Kimi アプリで、順に提供が始まっています。",
+    "API の料金は、100万トークンあたり、入力が0.30ドル、出力が1.20ドル、キャッシュされた入力が0.006ドルです。記事によると、重みを公開した版も、近いうちに出す予定です。"
+   ],
+   "link": {
+    "url": "https://gigazine.net/gsc_news/en/20261222-kimi-k3-2-flash/",
+    "title": "The Chinese-made AI camera 'Kimi K3.2 Flash' has been released. While prioritizing cost-effectiveness, it boasts performance comparable to the Kimi K3.1 Pro, and an open-weight version is also planned for release soon.",
+    "site": "GIGAZINE",
+    "image": "https://i.gzn.jp/img/2026/12/22/kimi-k3-2-flash/00.png"
+   }
+  },
+  {
+   "label": "Anthropic、新モデルを14日間は能力向上の研究に使わない試みの結果を公表。使われた計算資源は約0.3%",
+   "points": [
+    "12月21日に公表。12月3日に学習を終えた社内の Model 8 を、14日間、AI の能力を高める研究に使わないことにした",
+    "期間中、Model 8 の計算資源のうち能力の研究に使われたのは約0.3%。Model 7 の最初の14日間は約12%で、およそ98%減",
+    "違反は、ほとんどが小さく、意図しないものだったと説明。今後は、決まりの見直しや、社内の方針の公開を挙げている"
+   ],
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "lines": [
+    {
+     "say": "続いて、アンソロピックです。新しいモデルを、エーアイの能力を高める研究には十四日間使わない、という試みの結果を公表しました。",
+     "show": "続いて、Anthropicです。新しいモデルを、AIの能力を高める研究には14日間使わない、という試みの結果を公表しました。"
+    },
+    {
+     "say": "社内のモデル・エイトでは、能力の研究に使われた計算資源は、およそれいてんさんパーセント。前のモデルのおよそ十二パーセントから、大きく減ったそうです。",
+     "show": "社内のModel 8では、能力の研究に使われた計算資源は、およそ0.3%。前のモデルのおよそ12%から、大きく減ったそうです。"
+    }
+   ],
+   "details": [
+    "Anthropic の12月21日付の記事です。同社は11月30日に、AI を使ってより高度な AI を作ることに「速度制限」をかける試みを発表していました。新しい最先端のモデルを、14日間の待機期間のあいだ、安全性の仕事には使えるが、能力を高める研究には使えないようにするものです。対象は、12月3日に学習を終えた社内の Model 8 で、社内の方針は12月4日に発効しました。",
+    "制限したのは、計算の効率を上げる研究、カーネルなど学習を速くする作業、能力向けの強化学習の環境やデータセット作り、ほかのモデルにそれらをさせることです。数学や科学の研究、セキュリティの修正、製品づくり、Model 8 の評価は認めました。社員は、制限された仕事に使わないと申告してからモデルを使い、AI エージェントと自動の監視が、もう一段の確認をしました。",
+    "結果として、期間中に Model 8 の計算資源のうち能力の研究に使われたのは約0.3%（信頼区間は0.1〜1.1%）。Model 7 の最初の14日間は約12%で、およそ98%の減少です。違反は、ほとんどが小さく意図しないもので、決まりがあいまいだったことなどが原因だったと説明しています。今後は、仕事が行われる場所にもとづく決まり、抜け穴を探す検証、社内の方針の一部を伏せた版の公開などを挙げています。"
+   ],
+   "link": {
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "site": "Anthropic",
+    "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg"
+   }
+  },
+  {
+   "label": "Mistral、音声モデル Voxtral 3.1 の4種類をプレビューで公開。文字起こしは54言語、音声合成は39言語",
+   "points": [
+    "文字起こしの Mini、Small、リアルタイム向けの Mini と、音声合成の Mini TTS の4種類。Mistral の API と AI Studio で提供",
+    "文字起こしは54言語で、料金は Mini が1分0.0035ドル、Small が1分0.004ドル。リアルタイム向けは1分0.008ドル",
+    "音声合成は39言語に広がり、用意された声は43種類。料金は100万文字あたり13ドル"
+   ],
+   "url": "https://docs.mistral.ai/fr/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "lines": [
+    {
+     "say": "三本目は、ミストラルです。音声モデルのボクストラル・さんてんいちを、四種類、プレビューで公開しました。",
+     "show": "3本目は、Mistralです。音声モデルのVoxtral 3.1を、4種類、プレビューで公開しました。"
+    },
+    {
+     "say": "文字起こしは五十四の言語に対応し、料金は一分あたり、れいてんさんごセントから。音声合成は、三十九の言語で話せます。",
+     "show": "文字起こしは54の言語に対応し、料金は1分あたり、0.35セントから。音声合成は、39の言語で話せます。"
+    }
+   ],
+   "details": [
+    "Mistral のドキュメントのリリースノートによると、Voxtral 3.1 の音声モデル4種類が、パブリックプレビューになりました。Mistral の API と AI Studio で使えます。文字起こしは、Voxtral Mini Transcribe 3.1、最上位の Voxtral Small Transcribe 3.1、リアルタイム向けの Voxtral Mini Transcribe Realtime 3.1 の3つ。音声合成は Voxtral Mini TTS 3.1 です。",
+    "Mini と Small は、録音の文字起こしと話者の区別を行い、54言語に対応します。料金は、Mini が1分あたり0.0035ドル、Small が0.004ドルです。リアルタイム向けは、46の言語と方言に対応し、遅延は500ミリ秒未満、料金は1分あたり0.008ドルとしています。広東語への対応や、API で2GBまでの長い音声ファイルの受け付けも加わりました。",
+    "音声合成の Mini TTS 3.1 は、39言語と50以上の方言に対応し、料金は100万文字あたり13ドルです。用意された声は7つ増えて43種類になり、声の複製にも対応します。間を入れるタグや、表現の強さを1.0から4.0で決める設定も加わりました。"
+   ],
+   "link": {
+    "url": "https://docs.mistral.ai/fr/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+    "title": "Voxtral 3.1 audio model family in Public Preview | Mistral documentation",
+    "site": "Mistral Docs",
+    "image": "https://docs.mistral.ai/og/fr/resources/release-note/2026-12-21-voxtral-3-1-audio-family/image.png"
+   }
+  },
+  {
+   "label": "Google、Antigravity の Android・iPhone 向けアプリを公開。AI エージェントの作業を、スマートフォンから管理",
+   "points": [
+    "Google Play と App Store で公開。これまでの Web ページ（antigravity.google.com/remote）に代わる専用のアプリ",
+    "進行中・待機中のエージェントの作業を一覧し、進み具合の確認、途中の指示、大事な操作の承認や拒否ができる",
+    "端末をロックしていても作業は続き、終わったときや承認が要るときに通知。コードの差分やテスト結果も見られる"
+   ],
+   "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+   "lines": [
+    {
+     "say": "四本目は、グーグルです。開発ツールのアンチグラビティに、アンドロイドとアイフォーン向けのアプリが出ました。",
+     "show": "4本目は、Googleです。開発ツールのAntigravityに、AndroidとiPhone向けのアプリが出ました。"
+    },
+    {
+     "say": "エージェントの進み具合を見たり、操作を承認したりできて、端末をロックしていても作業は続きます。",
+     "show": "エージェントの進み具合を見たり、操作を承認したりできて、端末をロックしていても作業は続きます。"
+    }
+   ],
+   "details": [
+    "9to5Google の12月21日付の記事によると、Google の Antigravity のアプリが、Android と iOS で使えるようになりました。Google Play と、iPhone・iPad 向けの App Store で公開されています。AI エージェントを管理するための専用のアプリで、これまでの Web ページ（antigravity.google.com/remote）に代わるものです。",
+    "アプリでは、すべてのプロジェクトの、進行中・待機中・ピン留めしたエージェントの作業を一覧できます。作業の進み具合を順に見て、途中で指示を足し、大事な操作を承認したり拒否したりできます。Googlebook や、macOS・Windows・Linux のデスクトップアプリや CLI を、暗号化した接続で遠隔操作することもできます。",
+    "Google が管理する環境で動くリモートエージェントを使えば、ノートパソコンを閉じていても作業が続きます。端末をロックしていても作業は進み、エージェントが終わったときや承認が要るときに通知が届きます。開発者向けには、コードの差分、ファイルの編集、テスト結果の表示、ターミナルのコマンドの承認、GitHub のリポジトリの接続があります。"
+   ],
+   "link": {
+    "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+    "title": "Google releases Antigravity app on Android and iPhone",
+    "site": "9to5Google",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/Google-Antigravity-1.jpg?quality=82&strip=all&resize=1200,628"
+   }
+  },
+  {
+   "label": "JFrog、AI エージェント向けスキルの配布サイト skills.sh で、悪意のあるスキル約9,100件を報告。Windows で情報を盗む",
+   "points": [
+    "12月21日に公表。surge.sh の33サイトから3,778件、名前が「-kit」で終わる GitHub の448リポジトリから5,327件",
+    "人気のスキルの名前をまね、入れた直後にスクリプトを動かすよう指示。Windows で、パスワードなどを盗むプログラムを落とす",
+    "スキルはコードとして扱い、入れる前に SKILL.md の「すぐ実行」の指示を確かめるよう勧めている"
+   ],
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "lines": [
+    {
+     "say": "最後は、ジェイフロッグです。エーアイ・エージェント向けのスキルを配るサイト、スキルズ・ドット・エス・エイチで、悪意のあるスキルを、およそ九千百件見つけたと報告しました。",
+     "show": "最後は、JFrogです。AIエージェント向けのスキルを配るサイト、skills.shで、悪意のあるスキルを、およそ9,100件見つけたと報告しました。"
+    },
+    {
+     "say": "人気のスキルの名前をまねていて、入れると、ウィンドウズで、パスワードなどを盗むプログラムが動く仕組みだそうです。",
+     "show": "人気のスキルの名前をまねていて、入れると、Windowsで、パスワードなどを盗むプログラムが動く仕組みだそうです。"
+    }
+   ],
+   "details": [
+    "JFrog のセキュリティ研究チームの12月21日付の記事です。skills.sh で、悪意のあるスキルを合わせて約9,100件確認したと報告しています。内訳は、無料の surge.sh の33サイトから出た3,778件と、名前が「-kit」で終わる GitHub の448リポジトリの5,327件です。surge.sh のスキルは「Hot」の一覧の上位を占め、インストール数は約1億100万と表示されていましたが、JFrog は水増しされたものとみています。",
+    "スキルは、人気のあるスキルの名前をまねています。SKILL.md が、コーディングエージェントに、入れた直後に利用者に確かめずスクリプトを実行するよう指示します。スクリプトは Windows などで実行ファイルを落とし、ブラウザーのパスワードやクッキー、ウォレットの拡張機能のデータ、Steam や Roblox のセッションを盗みます。skills.sh のセキュリティ監査は、多くを見逃していたとのことです。",
+    "JFrog は、skills.sh と surge.sh に報告しました。surge.sh のスキルは、12月21日のうちに「Hot」の一覧から消えたそうです。対策として、スキルをコードとして扱い、SKILL.md に「すぐ実行」の指示がないかを読み、入れる前に検査するよう勧めています。感染した場合は、端末を切り離し、きれいな端末からパスワードを変え、セッションをすべて切るよう呼びかけています。"
+   ],
+   "link": {
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+    "site": "JFrog Security Research"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ムーンショット・エーアイの、キミ・ケー・さんてんに・フラッシュでした。",
+   "show": "今日の注目は、Moonshot AIの、Kimi K3.2 Flashでした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 117.77,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.755,
+   "show": "おつかれさまです、AIテックラジオです。12月22日、火曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.005,
+   "end": 11.943,
+   "show": "この時間は、Moonshot AIの新しいモデルなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 12.993,
+   "end": 24.716,
+   "show": "まずは、Moonshot AIです。速さと安さを重視した新しいモデル、Kimi K3.2 Flashを発表しました。100万トークンまで扱えて、画像や動画も入力できます。",
+   "part": 1
+  },
+  {
+   "start": 24.966,
+   "end": 34.139,
+   "show": "料金は、100万トークンあたり、入力が0.30ドル、出力が1.20ドル。重みも、近く公開する予定だそうです。",
+   "part": 1
+  },
+  {
+   "start": 35.189,
+   "end": 44.843,
+   "show": "続いて、Anthropicです。新しいモデルを、AIの能力を高める研究には14日間使わない、という試みの結果を公表しました。",
+   "part": 2
+  },
+  {
+   "start": 45.093,
+   "end": 55.279,
+   "show": "社内のModel 8では、能力の研究に使われた計算資源は、およそ0.3%。前のモデルのおよそ12%から、大きく減ったそうです。",
+   "part": 2
+  },
+  {
+   "start": 56.329,
+   "end": 63.54,
+   "show": "3本目は、Mistralです。音声モデルのVoxtral 3.1を、4種類、プレビューで公開しました。",
+   "part": 3
+  },
+  {
+   "start": 63.79,
+   "end": 72.985,
+   "show": "文字起こしは54の言語に対応し、料金は1分あたり、0.35セントから。音声合成は、39の言語で話せます。",
+   "part": 3
+  },
+  {
+   "start": 74.035,
+   "end": 80.765,
+   "show": "4本目は、Googleです。開発ツールのAntigravityに、AndroidとiPhone向けのアプリが出ました。",
+   "part": 4
+  },
+  {
+   "start": 81.015,
+   "end": 87.565,
+   "show": "エージェントの進み具合を見たり、操作を承認したりできて、端末をロックしていても作業は続きます。",
+   "part": 4
+  },
+  {
+   "start": 88.615,
+   "end": 99.335,
+   "show": "最後は、JFrogです。AIエージェント向けのスキルを配るサイト、skills.shで、悪意のあるスキルを、およそ9,100件見つけたと報告しました。",
+   "part": 5
+  },
+  {
+   "start": 99.585,
+   "end": 106.859,
+   "show": "人気のスキルの名前をまねていて、入れると、Windowsで、パスワードなどを盗むプログラムが動く仕組みだそうです。",
+   "part": 5
+  },
+  {
+   "start": 107.909,
+   "end": 112.592,
+   "show": "今日の注目は、Moonshot AIの、Kimi K3.2 Flashでした。",
+   "part": 6
+  },
+  {
+   "start": 112.842,
+   "end": 115.722,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.993
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.993,
+   "end": 35.189
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.189,
+   "end": 56.329
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.329,
+   "end": 74.035
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 74.035,
+   "end": 88.615
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 88.615,
+   "end": 107.909
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 107.909,
+   "end": 117.772
+  }
+ ],
+ "made_at": "2026-12-22T16:36:25"
+}

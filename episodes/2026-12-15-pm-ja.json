@@ -1,0 +1,312 @@
+{
+ "title": "OpenAI、声でMacを操作するSkydive",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十五日、火曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月15日、火曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、オープンエーアイの、声でマックを操作する新機能など、五本お届けします。",
+   "show": "夕方は、OpenAI の、声で Mac を操作する新機能など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI、話しかけるだけで ChatGPT が Mac を操作する Skydive を公開",
+   "points": [
+    "ChatGPT が Mac の画面を見て、クリックや入力をする新しい機能。指示は声でも文字でも出せる",
+    "スクリーンショットの繰り返しではなく、画面全体の映像を流し続けて見る。反応は従来の17倍の速さと発表",
+    "macOS 版のアプリで、EEA・英国・スイス以外の Pro と、Business Premium に提供。Windows は「近く」"
+   ],
+   "url": "https://openai.com/index/meet-skydive/",
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイです。話しかけるだけで、チャットジーピーティーがマックを操作する新機能、「スカイダイブ」を公開しました。",
+     "show": "まずは、OpenAI です。話しかけるだけで、ChatGPT が Mac を操作する新機能「Skydive」を公開しました。"
+    },
+    {
+     "say": "画面を映像として見続けながら動くので、反応はこれまでの十七倍速いと発表しています。まずは、マック版のアプリからです。",
+     "show": "画面を映像として見続けながら動くので、反応はこれまでの17倍速いと発表しています。まずは、Mac 版のアプリからです。"
+    }
+   ],
+   "details": [
+    "OpenAI の発表（12月14日付）です。利用者が見ている前でアプリを操作し、途中で意見を言ったり、方向を変えたりできます。クリックする場所を丸で囲むなど、画面の上に書きこんで使い方を教えることもできるそうです。",
+    "GPT-6 のモデル群を使います。比べた相手は、ChatGPT の今のコンピューター操作（GPT-6.1 Terra）です。OSWorld 2.1 という評価では、正確さは同じくらいで、1つの課題にかかる時間が約11分から約2分になったとしています。",
+    "マウスを動かせば、すぐに自分の操作に戻ります。メッセージの送信やファイルの完全な削除の前には、数秒止まって確認を待ちます。画面の映像やマイクの音声は保存しないとしています。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/meet-skydive/",
+    "title": "Meet Skydive",
+    "site": "OpenAI",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+   }
+  },
+  {
+   "label": "Google、個人向けの新しい Gemini エージェントを4か国で提供開始",
+   "points": [
+    "Gemini アプリに「Agent」タブ。ちょっとした質問、進行中の計画、裏で進める作業を、1つの会話で扱う",
+    "毎朝、その日の優先事項や予定の重なりをまとめて知らせる。日中は、急ぎのことがあるときだけ声をかける",
+    "まず米国、カナダ、オーストラリア、韓国で。ほかの国は来年の早い時期の見込み"
+   ],
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "lines": [
+    {
+     "say": "続いて、グーグルです。個人向けの新しいジェミニのエージェントを、アメリカ、カナダ、オーストラリア、韓国の四か国で始めました。",
+     "show": "続いて、Google です。個人向けの新しい Gemini のエージェントを、米国、カナダ、オーストラリア、韓国の4か国で始めました。"
+    },
+    {
+     "say": "毎朝、その日の予定や大事なメールをまとめて知らせ、日中は、急ぎの用事があるときだけ声をかけてくれるそうです。",
+     "show": "毎朝、その日の予定や大事なメールをまとめて知らせ、日中は、急ぎの用事があるときだけ声をかけてくれるそうです。"
+    }
+   ],
+   "details": [
+    "The Decoder の記事（12月14日付）です。エージェントは、文字でも声でも使えて、前の続きを覚えています。急ぎの例として、支払いの期限、重なった予定、急ぎのメール、予約し忘れたレンタカーが挙げられています。",
+    "利用者が選んだ範囲で、Gmail、カレンダー、ドライブ、フォト、保存したログイン情報につながります。Web 上の作業は、Google Cloud の Agent Compute Engine の上の、ハードウェアで分離された仮想マシンで動きます。",
+    "「Activity」の欄で作業の進み具合を見られ、いつでも自分で引き取れます。メッセージの送信や購入の確定のような大事な手順は、声かタップでの確認が要ります。Android、iOS、macOS、Windows、Web で使えます。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+    "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+    "site": "The Decoder",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png"
+   }
+  },
+  {
+   "label": "Anthropic、Claude がホーム画面のウィジェットを作る機能をベータ提供",
+   "points": [
+    "中身と見た目を言葉で伝えると、Claude が iPhone、iPad、Android のホーム画面用のウィジェットを作る",
+    "対象は Pro、Max、Ultra の利用者。ウィジェットは、つないだアプリ1つか、許可した Web サイトを使える",
+    "データの更新はふつう15〜60分ごと。ベータ版で、ウィジェットの共有はまだできない"
+   ],
+   "url": "https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/",
+   "lines": [
+    {
+     "say": "三本目は、アンソロピックです。クロードが、スマートフォンのホーム画面に置くウィジェットを作る機能を、ベータ版で始めました。",
+     "show": "3本目は、Anthropic です。Claude が、スマートフォンのホーム画面に置くウィジェットを作る機能を、ベータ版で始めました。"
+    },
+    {
+     "say": "ほしい中身と見た目を、言葉で伝えるだけで作れます。アイフォーン、アイパッド、アンドロイドで、有料プランの利用者が使えます。",
+     "show": "ほしい中身と見た目を、言葉で伝えるだけで作れます。iPhone、iPad、Android で、有料プランの利用者が使えます。"
+    }
+   ],
+   "details": [
+    "Unite.AI の記事（12月14日付）です。例として、会議の要点と参加ボタンをまとめたもの、公開日までのカウントダウンと残りの作業を並べたものなどが挙げられています。作ったあとも、追加の注文で直せます。",
+    "iOS と iPadOS は26.4以降、Android は12以降が必要です。ウィジェットを作る、直す、Claude が答える、といった動きは、プランの利用枠から引かれます。1つのウィジェットが Claude に聞けるのは、端末ごとに1日30回までです。",
+    "ベータ版の制限として、最初からうまく動かないことがある、健康や金融のコネクタの多くは使えない、といった点があります。ウィジェットに入力した値は、その端末にだけ保存され、ほかの端末とは同期されません。"
+   ],
+   "link": {
+    "url": "https://www.unite.ai/anthropic-launches-claude-built-home-screen-widgets-in-beta/",
+    "title": "Anthropic Launches Claude-Built Home Screen Widgets in Beta",
+    "site": "Unite.AI",
+    "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-claude-built-home-screen-widgets-in-beta.webp"
+   }
+  },
+  {
+   "label": "ElevenLabs、歌も吹き替えるモデル Eleven Dubbing v2.5 を公開。90以上の言語に対応",
+   "points": [
+    "もとの話し手の感情や演技を保ったまま吹き替えるモデル。90以上の言語に対応",
+    "歌の吹き替えもできる。曲をそのまま渡すと、歌声だけが別の言語になって返ってくる",
+    "社内の評価で、前の v2 より単語の誤りが60%減、吹き替えられずに残る部分が64%減としている"
+   ],
+   "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+   "lines": [
+    {
+     "say": "四本目は、音声エーアイのイレブン・ラボです。吹き替えの新しいモデル、「イレブン・ダビング・ブイにーてんご」を公開しました。",
+     "show": "4本目は、音声 AI の ElevenLabs です。吹き替えの新しいモデル「Eleven Dubbing v2.5」を公開しました。"
+    },
+    {
+     "say": "九十以上の言語に対応していて、歌も吹き替えられます。曲をそのまま渡すと、伴奏はそのままで、歌声だけが別の言語になるそうです。",
+     "show": "90以上の言語に対応していて、歌も吹き替えられます。曲をそのまま渡すと、伴奏はそのままで、歌声だけが別の言語になるそうです。"
+    }
+   ],
+   "details": [
+    "ElevenLabs の発表（12月15日付）です。同社は、自分たちの知るかぎり、歌える吹き替えモデルは初めてだとしています。ポップ、ヒップホップ、ロック、カントリー、R&B などに対応し、リズムと音の高さを音楽に合わせるそうです。",
+    "歌声を取り出す前処理は要りません。話し言葉の吹き替えでは、もとの言語のなまりが移るのを抑えるので、声はそのままで、その言語を母語とする人のように聞こえるとしています。",
+    "数字はどれも同社の社内評価によるもので、同じ声が重なる現象は96%減、なまりの移りは51%減だそうです。ElevenCreative、API、ElevenMusic で使えます。料金は発表に書かれていません。"
+   ],
+   "link": {
+    "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+    "title": "Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.",
+    "site": "ElevenLabs",
+    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp"
+   }
+  },
+  {
+   "label": "ByteDance、3Dモデルを作る Seed3D 3.0 を発表。部品ごとに分けて作り直せる",
+   "points": [
+    "画像から3Dモデルを作るモデルの新しい版。形は最大4K、表面の画像は4Kと8Kから選べる",
+    "参考にする画像は1〜6枚。複雑なものを部品に分け、選んだ部品だけを細かく作り直せる",
+    "中国向けの「即夢（Jimeng）」で使える。Volcano Engine での API 提供は今後で、時期は未定"
+   ],
+   "url": "https://longbridge.com/en/news/308676049",
+   "lines": [
+    {
+     "say": "最後は、バイトダンスです。画像から立体のモデルを作るエーアイ、「シード・スリーディー・さんてんゼロ」を発表しました。",
+     "show": "最後は、ByteDance です。画像から3Dモデルを作る AI「Seed3D 3.0」を発表しました。"
+    },
+    {
+     "say": "作ったものを部品ごとに分けて、選んだ部品だけを細かく作り直せます。ロボットの訓練に使う、シミュレーション用の素材づくりにも使えるそうです。",
+     "show": "作ったものを部品ごとに分けて、選んだ部品だけを細かく作り直せます。ロボットの訓練に使う、シミュレーション用の素材づくりにも使えるそうです。"
+    }
+   ],
+   "details": [
+    "華爾街見聞（Wallstreetcn）の記事（Longbridge 掲載、12月14日付）です。形の細かさは Low から Ultra までの5段階で、Medium が前の Seed3D 2.0 と同じくらい。処理は数十秒から数分かかります。",
+    "部品に分けるときは、隠れている部分を補って、それぞれを閉じたモデルにします。部品の名前と元の位置を保つので、直したあとで組み立て直せます。AIエージェントが重さや摩擦、関節を設定し、双腕ロボットがシミュレーションの中で作業をこなす例が示されています。",
+    "同社の評価では、120人の専門の評価者が、主な5つの3D生成モデルと比べて Seed3D 3.0 を選んだとしています。一方で、顔、指、細い線、とても小さな文字、部品のつなぎ目には改善の余地があるとも書いています。"
+   ],
+   "link": {
+    "url": "https://longbridge.com/en/news/308676049",
+    "title": "ByteDance Releases New Generation 3D Generative Large Model Seed3D 3.0",
+    "site": "Longbridge",
+    "image": "https://assets.lbctrl.com/uploads/b510b04f-9238-4fe0-b39d-11e076876ac1/longbridge-og.png!web"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、オープンエーアイのスカイダイブ。話しかけるだけで、チャットジーピーティーがマックを操作する、という新機能でした。",
+   "show": "夕方の注目は、OpenAI の Skydive。話しかけるだけで、ChatGPT が Mac を操作する、という新機能でした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-15",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 121.84,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.659,
+   "show": "おつかれさまです、AIテックラジオです。12月15日、火曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.909,
+   "end": 12.797,
+   "show": "夕方は、OpenAI の、声で Mac を操作する新機能など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.847,
+   "end": 22.561,
+   "show": "まずは、OpenAI です。話しかけるだけで、ChatGPT が Mac を操作する新機能「Skydive」を公開しました。",
+   "part": 1
+  },
+  {
+   "start": 22.811,
+   "end": 31.366,
+   "show": "画面を映像として見続けながら動くので、反応はこれまでの17倍速いと発表しています。まずは、Mac 版のアプリからです。",
+   "part": 1
+  },
+  {
+   "start": 32.416,
+   "end": 41.664,
+   "show": "続いて、Google です。個人向けの新しい Gemini のエージェントを、米国、カナダ、オーストラリア、韓国の4か国で始めました。",
+   "part": 2
+  },
+  {
+   "start": 41.914,
+   "end": 49.551,
+   "show": "毎朝、その日の予定や大事なメールをまとめて知らせ、日中は、急ぎの用事があるときだけ声をかけてくれるそうです。",
+   "part": 2
+  },
+  {
+   "start": 50.601,
+   "end": 58.74,
+   "show": "3本目は、Anthropic です。Claude が、スマートフォンのホーム画面に置くウィジェットを作る機能を、ベータ版で始めました。",
+   "part": 3
+  },
+  {
+   "start": 58.99,
+   "end": 67.779,
+   "show": "ほしい中身と見た目を、言葉で伝えるだけで作れます。iPhone、iPad、Android で、有料プランの利用者が使えます。",
+   "part": 3
+  },
+  {
+   "start": 68.829,
+   "end": 78.131,
+   "show": "4本目は、音声 AI の ElevenLabs です。吹き替えの新しいモデル「Eleven Dubbing v2.5」を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 78.381,
+   "end": 87.874,
+   "show": "90以上の言語に対応していて、歌も吹き替えられます。曲をそのまま渡すと、伴奏はそのままで、歌声だけが別の言語になるそうです。",
+   "part": 4
+  },
+  {
+   "start": 88.924,
+   "end": 97.393,
+   "show": "最後は、ByteDance です。画像から3Dモデルを作る AI「Seed3D 3.0」を発表しました。",
+   "part": 5
+  },
+  {
+   "start": 97.643,
+   "end": 106.987,
+   "show": "作ったものを部品ごとに分けて、選んだ部品だけを細かく作り直せます。ロボットの訓練に使う、シミュレーション用の素材づくりにも使えるそうです。",
+   "part": 5
+  },
+  {
+   "start": 108.037,
+   "end": 116.656,
+   "show": "夕方の注目は、OpenAI の Skydive。話しかけるだけで、ChatGPT が Mac を操作する、という新機能でした。",
+   "part": 6
+  },
+  {
+   "start": 116.906,
+   "end": 119.786,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.847
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.847,
+   "end": 32.416
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.416,
+   "end": 50.601
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.601,
+   "end": 68.829
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 68.829,
+   "end": 88.924
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 88.924,
+   "end": 108.037
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 108.037,
+   "end": 121.836
+  }
+ ],
+ "made_at": "2026-12-15T16:26:22"
+}

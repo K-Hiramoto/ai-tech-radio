@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-18",
+ "title": "Mistral、重みを公開した2モデル",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月十八日、金曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月18日、金曜日の朝です。"
+  },
+  {
+   "say": "今日は、ミストラルが重みを公開した、二つの新しいモデルなど、五本お届けします。",
+   "show": "今日は、Mistralが重みを公開した、2つの新しいモデルなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Mistral、重みを公開したモデル Mistral Nano と Mistral Flash 5 を公開。Nano は H100 1枚で動く",
+   "points": [
+    "12月17日に公開。どちらも重みを公開したモデルで、NVIDIA と一緒に、一から事前学習した",
+    "Mistral Nano は、NVIDIA の H100 1枚で動く。文書の分析など、量の多い作業向け",
+    "Mistral Flash 5 は4,220億パラメータ。DeepSeek の V4.1 Flash と並ぶ性能だと記事は伝える"
+   ],
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "lines": [
+    {
+     "say": "まずは、ミストラルです。重みを公開したモデル、ミストラル・ナノと、ミストラル・フラッシュ・ファイブを公開しました。",
+     "show": "まずは、Mistralです。重みを公開したモデル、Mistral Nanoと、Mistral Flash 5を公開しました。"
+    },
+    {
+     "say": "ナノは、エヌビディアのエイチひゃく、一枚で動きます。フラッシュ・ファイブは、ディープシークの、ブイ・よんてんいち・フラッシュと並ぶ性能だそうです。",
+     "show": "Nanoは、NVIDIAのH100、1枚で動きます。Flash 5は、DeepSeekの、V4.1 Flashと並ぶ性能だそうです。"
+    }
+   ],
+   "details": [
+    "TechCrunch の12月17日付の記事によると、Mistral は同日、重みを公開した2つのモデル、Mistral Nano と Mistral Flash 5 を公開しました。Mistral Flash 4 から4か月後の公開です。どちらも NVIDIA と一緒に、一から事前学習したもので、長い、エージェント的な処理に向けて、アテンションの仕組みに力を入れたとしています。",
+    "Mistral Nano は、一般的な先端モデルのおよそ10分の1の大きさで、NVIDIA の H100 1枚で動きます。文書の分析のような、量の多い作業に向いています。Mistral 側は、6分の1のパラメータで Thinking Machines の Inkling 2 Small を上回り、Anthropic の Claude Haiku 5.5 と並ぶと説明しています。",
+    "Mistral Flash 5 は4,220億パラメータで、記事によると Moonshot の Kimi K3.1 の7分の1の大きさです。性能は DeepSeek の V4.1 Flash と並び、Kimi K3.1 には届かないものの、Artificial Analysis の指標で Amazon の Ergo を上回ります。金融、エージェントによる開発、サイバー防御に向けたモデルです。"
+   ],
+   "link": {
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "title": "Mistral takes aim at China's open AI dominance with two new models",
+    "site": "TechCrunch",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
+   }
+  },
+  {
+   "label": "Physical Intelligence、ロボット向けのモデル π1 を発表。作業を続けられる長さは7分弱、π0.7 は39秒",
+   "points": [
+    "12月16日に発表。ロボットの動作を、画像・動画・言語と並ぶ入力として、最初から一緒に学習させた",
+    "作業の進み具合が50%に届く長さは、π1 が7分弱、π0.7 が39秒。300を超える指示で試した",
+    "学習に使っていない Dexmate と FANUC のロボットでも動いた。パートナー向けに API をベータ提供"
+   ],
+   "url": "https://www.pi.website/blog/pi1",
+   "lines": [
+    {
+     "say": "続いて、フィジカル・インテリジェンスです。ロボットを動かすための新しいモデル、パイ・ワンを発表しました。",
+     "show": "続いて、Physical Intelligenceです。ロボットを動かすための新しいモデル、π1を発表しました。"
+    },
+    {
+     "say": "作業を続けられる長さの目安は、七分弱。前のモデル、パイ・れいてんななは、三十九秒でした。",
+     "show": "作業を続けられる長さの目安は、7分弱。前のモデル、π0.7は、39秒でした。"
+    }
+   ],
+   "details": [
+    "Physical Intelligence は12月16日、ロボット向けのモデル π1 を発表しました。既存の視覚言語モデルに制御を足すのではなく、ロボットの動作を、画像・動画・言語と並ぶものとして最初から一緒に学習させています。理解を担う部分は約80億パラメータで、動作と動画のフレームを作る部分、価値を予測する部分と組み合わせた構成です。",
+    "評価は、見たことのない散らかった環境で、300を超える指示、1万回以上、600時間にわたって行いました。作業の進み具合が50%に届く長さは、π1 が7分弱。π0.7 は39秒、π0.5 は8秒でした。同社は、π0.7 のおよそ10倍の、人の作業量にあたる仕事をこなせると説明しています。",
+    "学習に使っていないロボットでも試していて、実機では Dexmate の Vega-1P と FANUC の CRX-30iA で、作業の進み具合が90%を超えたとしています。例として、ワイヤーハーネスの組み立て、買ってきた食料品の片づけ、料理、洗濯物の片づけなどを挙げています。モデルは、パートナー向けに API でベータ提供し、早期利用は待機リストで受け付けます。"
+   ],
+   "link": {
+    "url": "https://www.pi.website/blog/pi1",
+    "title": "π1: Expanding the Horizon of Physical Autonomy",
+    "site": "Physical Intelligence",
+    "image": "https://physicalintelligence.company/images/og/og.png"
+   }
+  },
+  {
+   "label": "Anthropic、AIエージェントが機械を動かす規格 Model Hardware Standard の共同開発に Arm が参加",
+   "points": [
+    "Model Hardware Standard（MHS）は、エージェントが機器を安全に動かすための規格。Anthropic が8月に公開",
+    "Arm は、たくさんの機器をまとめて動かすためのネットワークの部分を手伝う。小さな組み込み機器への対応も検討",
+    "MHS は研究プレビューのまま。今後数か月のうちに、オープンソースの規格として公開したい考え"
+   ],
+   "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+   "lines": [
+    {
+     "say": "三本目は、アンソロピックです。エーアイ・エージェントが機械を動かすための規格、モデル・ハードウェア・スタンダードの共同開発に、アームが加わりました。",
+     "show": "3本目は、Anthropicです。AIエージェントが機械を動かすための規格、Model Hardware Standardの共同開発に、Armが加わりました。"
+    },
+    {
+     "say": "アームは、たくさんの機器をまとめて動かす部分を手伝います。温度センサーの中のチップのような、小さな機器への対応も検討しているそうです。",
+     "show": "Armは、たくさんの機器をまとめて動かす部分を手伝います。温度センサーの中のチップのような、小さな機器への対応も検討しているそうです。"
+    }
+   ],
+   "details": [
+    "SiliconANGLE の12月16日付の記事によると、Anthropic と Arm は、Model Hardware Standard（MHS）で協力します。MHS は、AI エージェントが物理的な機器を安全に動かすための規格で、Anthropic が8月に公開しました。ハワード・ヒューズ医学研究所の Janelia Research Campus との協力から生まれたもので、記事は、ソフトやデータをつなぐ MCP の、機器版だと説明しています。",
+    "Arm は共同開発者として、たくさんの機器をまとめて動かすための、ネットワークの部分を手伝います。温度センサーの中のチップのような、消費電力の小さい組み込み機器への対応も検討しています。Anthropic によると、プレビューの公開後、想定の46倍の数の組織から、参加したいという声があったそうです。",
+    "ほかの会社の動きも紹介されています。Infineon は自社のチップを規格に対応させ、NXP は車載機器を管理する AI ソフトへの組み込みを検討。AWS は、オープンソースのエージェント用ツール Strands Agents に MHS の対応を加えました。MHS は研究プレビューのままで、今後数か月のうちに、オープンソースの規格として公開したいとしています。"
+   ],
+   "link": {
+    "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+    "title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+    "site": "SiliconANGLE",
+    "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-16-08-47-46.png"
+   }
+  },
+  {
+   "label": "Anthropic・OpenAI・Meta、ロシアの戦争に外国人を誘い込む偽りの求人活動を止めたと共同で公表",
+   "points": [
+    "3社がそれぞれ、自社のサービスでの活動を見つけて止めた。モスクワのソフトウェア会社が関わっていた",
+    "戦闘のない仕事だとして、ジンバブエやエクアドルなどの求職者を誘った。Claude は名簿や台本づくりに使われた",
+    "OpenAI は、運営側が約7万件の見込み客を主張する一方、2025年以降に契約した人は約70人とみている"
+   ],
+   "url": "https://letsdatascience.com/news/anthropic-openai-and-meta-disrupt-russian-deceptive-war-recr-3f893e9e",
+   "lines": [
+    {
+     "say": "四本目です。アンソロピック、オープンエーアイ、メタの三社が、ロシアの戦争に外国人を誘い込む、いつわりの求人活動を止めたと、共同で公表しました。",
+     "show": "4本目です。Anthropic、OpenAI、Metaの3社が、ロシアの戦争に外国人を誘い込む、偽りの求人活動を止めたと、共同で公表しました。"
+    },
+    {
+     "say": "戦闘のない仕事だと言って、人を集めていたそうです。クロードは、名簿や台本を作る、裏方の作業に使われていました。",
+     "show": "戦闘のない仕事だと言って、人を集めていたそうです。Claudeは、名簿や台本を作る、裏方の作業に使われていました。"
+    }
+   ],
+   "details": [
+    "Let's Data Science の12月15日付の記事によると、Anthropic、OpenAI、Meta は、ロシアのウクライナでの戦争に外国人を偽って勧誘していた活動を、それぞれのサービスで見つけて止め、共同で公表しました。Anthropic では、9月に自動の仕組みが1つのアカウントを検知。調べると、少なくとも12のアカウントと、モスクワのソフトウェア会社の少なくとも52人が関わっていました。",
+    "狙われたのは、ジンバブエ、コンゴ民主共和国、エクアドルなどの求職者です。戦闘のない仕事として、一時金約15,000ドルと月約2,500ドルが示されていました。Claude は、勧誘した人の管理、勧誘の台本、移動の経路、給与の表などの裏方に使われました。一方で、銀行の明細の偽造など、いくつかの依頼は断っています。9月の記録では、約190人が手続きに入り、少なくとも15人がロシアに着いたとされます。",
+    "OpenAI は、この活動をモスクワに登記された SKALA Technologies によるものとしています。調査は Anthropic からの情報で始まりました。運営側は7万件あまりの見込み客を主張していましたが、OpenAI の記録では、2025年以降に契約したのは約70人。Meta によると、Facebook や WhatsApp などが使われ、主にアフリカ南部が狙われました。"
+   ],
+   "link": {
+    "url": "https://letsdatascience.com/news/anthropic-openai-and-meta-disrupt-russian-deceptive-war-recr-3f893e9e",
+    "title": "Anthropic, OpenAI and Meta disrupt Russian deceptive war recruitment network",
+    "site": "Let's Data Science",
+    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"
+   }
+  },
+  {
+   "label": "PleIAs、2,830万パラメータの小さな OCR モデル Pleias-OCR を MIT ライセンスで公開",
+   "points": [
+    "2,830万パラメータの、部品を組み合わせた OCR。中心は、280万パラメータのラテン文字の行の認識器",
+    "olmOCR-bench で74.2。5億4,000万パラメータの Granite-Docling V2 は72.0",
+    "H100 1枚で毎秒50ページ以上と PleIAs は説明。ONNX に変換して CPU でも動かせる"
+   ],
+   "url": "https://aiweekly.co/alerts/pleias-ships-28m-param-pleias-ocr-under-mit-license",
+   "lines": [
+    {
+     "say": "最後は、プレイアスです。二千八百三十万パラメータの小さなオーシーアール・モデル、プレイアス・オーシーアールを、エムアイティー・ライセンスで公開しました。",
+     "show": "最後は、PleIAsです。2,830万パラメータの小さなOCRモデル、Pleias-OCRを、MITライセンスで公開しました。"
+    },
+    {
+     "say": "エイチひゃく一枚で、毎秒五十ページ以上を読めると説明しています。シーピーユーでも動かせます。",
+     "show": "H100 1枚で、毎秒50ページ以上を読めると説明しています。CPUでも動かせます。"
+    }
+   ],
+   "details": [
+    "AI Weekly の12月15日付の記事によると、PleIAs は、文書を読み取る OCR モデル Pleias-OCR を MIT ライセンスで公開しました。全体で2,830万パラメータ。280万パラメータのラテン文字の行の認識器を中心に、向きの判定、レイアウトの検出、印刷文字、数式、構造などの部品を組み合わせた作りで、手書きの部品は必要なときだけ読み込みます。",
+    "評価では、olmOCR-bench が74.2、OmniDocBench v1.6 が70.9。5億4,000万パラメータの Granite-Docling V2 は、olmOCR-bench で72.0です。一方、9億9,000万パラメータの PaddleOCR-VL は、どの評価でも Pleias-OCR より高い点でした。",
+    "PleIAs は、標準的な H100 1枚で、毎秒50ページ以上を処理できると説明しています。ONNX に変換して、CPU や端末の上でも動かせます。どの部品も、合成した文書で一から学習させていて、そのデータの一部は PleIAs/SYNTH-OCR として公開されています。"
+   ],
+   "link": {
+    "url": "https://aiweekly.co/alerts/pleias-ships-28m-param-pleias-ocr-under-mit-license",
+    "title": "PleIAs ships 28M-param Pleias-OCR under MIT license",
+    "site": "AI Weekly",
+    "image": "https://aiweekly.co/sites/default/files/og-cards/alert-27714-db2eba86fb.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ミストラルの二つのモデル。エイチひゃく一枚で動くものも用意しました。",
+   "show": "今日の注目は、Mistralの2つのモデル。H100 1枚で動くものも用意しました。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 115.7,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.723,
+   "show": "おはようございます、AIテックラジオです。12月18日、金曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.973,
+   "end": 12.871,
+   "show": "今日は、Mistralが重みを公開した、2つの新しいモデルなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.921,
+   "end": 21.335,
+   "show": "まずは、Mistralです。重みを公開したモデル、Mistral Nanoと、Mistral Flash 5を公開しました。",
+   "part": 1
+  },
+  {
+   "start": 21.585,
+   "end": 30.662,
+   "show": "Nanoは、NVIDIAのH100、1枚で動きます。Flash 5は、DeepSeekの、V4.1 Flashと並ぶ性能だそうです。",
+   "part": 1
+  },
+  {
+   "start": 31.712,
+   "end": 38.549,
+   "show": "続いて、Physical Intelligenceです。ロボットを動かすための新しいモデル、π1を発表しました。",
+   "part": 2
+  },
+  {
+   "start": 38.799,
+   "end": 46.085,
+   "show": "作業を続けられる長さの目安は、7分弱。前のモデル、π0.7は、39秒でした。",
+   "part": 2
+  },
+  {
+   "start": 47.135,
+   "end": 56.799,
+   "show": "3本目は、Anthropicです。AIエージェントが機械を動かすための規格、Model Hardware Standardの共同開発に、Armが加わりました。",
+   "part": 3
+  },
+  {
+   "start": 57.049,
+   "end": 66.009,
+   "show": "Armは、たくさんの機器をまとめて動かす部分を手伝います。温度センサーの中のチップのような、小さな機器への対応も検討しているそうです。",
+   "part": 3
+  },
+  {
+   "start": 67.059,
+   "end": 78.312,
+   "show": "4本目です。Anthropic、OpenAI、Metaの3社が、ロシアの戦争に外国人を誘い込む、偽りの求人活動を止めたと、共同で公表しました。",
+   "part": 4
+  },
+  {
+   "start": 78.562,
+   "end": 86.925,
+   "show": "戦闘のない仕事だと言って、人を集めていたそうです。Claudeは、名簿や台本を作る、裏方の作業に使われていました。",
+   "part": 4
+  },
+  {
+   "start": 87.975,
+   "end": 97.671,
+   "show": "最後は、PleIAsです。2,830万パラメータの小さなOCRモデル、Pleias-OCRを、MITライセンスで公開しました。",
+   "part": 5
+  },
+  {
+   "start": 97.921,
+   "end": 104.534,
+   "show": "H100 1枚で、毎秒50ページ以上を読めると説明しています。CPUでも動かせます。",
+   "part": 5
+  },
+  {
+   "start": 105.584,
+   "end": 111.269,
+   "show": "今日の注目は、Mistralの2つのモデル。H100 1枚で動くものも用意しました。",
+   "part": 6
+  },
+  {
+   "start": 111.519,
+   "end": 113.653,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.921
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.921,
+   "end": 31.712
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.712,
+   "end": 47.135
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.135,
+   "end": 67.059
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.059,
+   "end": 87.975
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 87.975,
+   "end": 105.584
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 105.584,
+   "end": 115.703
+  }
+ ],
+ "made_at": "2026-12-18T08:30:18"
+}

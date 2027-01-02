@@ -1,0 +1,312 @@
+{
+ "title": "Anthropic、生物学の仮説カタログを公開",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十八日、金曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月18日、金曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、アンソロピックが公開した生物学の仮説のカタログ、クロード・コンジェクチャーズなど、五本お届けします。",
+   "show": "夕方は、Anthropic が公開した生物学の仮説のカタログ Claude Conjectures など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Anthropic、Claude が見つけた生物学の仮説のカタログ Claude Conjectures を公開。検証に最大1億ドルの助成",
+   "points": [
+    "Anthropic の分子生物学チームと Claude のエージェントが、公開のゲノムデータから約2か月で数万件の発見の候補を出した",
+    "そのうち数百件を選び、conjectures.claude.com で公開。根拠は強いが、実験での確認はまだの「仮説」",
+    "仮説を確かめる研究者に、合計で最大1億ドルを助成。1件につき現金12万ドルと、Claude のクレジット10万ドル"
+   ],
+   "url": "https://www.anthropic.com/conjectures",
+   "lines": [
+    {
+     "say": "まずは、アンソロピックです。クロードのエージェントが見つけた、生物学の発見の候補を集めたカタログ、「クロード・コンジェクチャーズ」を公開しました。",
+     "show": "まずは、Anthropic です。Claude のエージェントが見つけた、生物学の発見の候補を集めたカタログ「Claude Conjectures」を公開しました。"
+    },
+    {
+     "say": "実験での確認はこれからで、確かめる研究者に、合計で最大一億ドルを助成するそうです。",
+     "show": "実験での確認はこれからで、確かめる研究者に、合計で最大1億ドルを助成するそうです。"
+    }
+   ],
+   "details": [
+    "Anthropic の発表（12月17日付）によります。例として、3文字ではなく8文字ずつ読む遺伝暗号、ヒトの脳で働く見落とされていた遺伝子、細菌にある天然の遺伝子編集のしくみ、などが挙がっています。",
+    "4つの仮説については、予備的な実験の証拠があり、技術論文も公開したとのことです。タンパク質と DNA のデータベース mgdb への公開コネクターと、タンパク質の形を比べるオープンソースのツール VIA-align も公開しました。",
+    "助成は1つの仮説につき1件。現金12万ドルには、間接費2万ドルまでを含みます。学術機関か非営利の機関に所属していることなどが条件で、締め切りはなく、審査は1月の第1週に始まります。"
+   ],
+   "link": {
+    "url": "https://www.anthropic.com/conjectures",
+    "title": "Introducing Claude Conjectures",
+    "site": "Anthropic",
+    "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
+   }
+  },
+  {
+   "label": "Thinking Machines、聞きながら話すリアルタイムのモデル Inkling Interaction を限定プレビューで公開",
+   "points": [
+    "音声・映像・画面共有を扱う。聞くのと話すのを同時に行い、話すか黙るかを自分で決める",
+    "米国では Web のデモを無料で試せる。1回6分まで、1日15回まで。開発者は順番待ちに登録",
+    "音声の指標は86.9で、Gemini 4 Live は86.6と同社。話し始めるまでは約0.55秒で、0.41秒より遅い"
+   ],
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "lines": [
+    {
+     "say": "続いて、シンキング・マシーンズです。聞きながら同時に話せる、リアルタイムのモデル、「インクリング・インタラクション」を、限定プレビューで公開しました。",
+     "show": "続いて、Thinking Machines です。聞きながら同時に話せる、リアルタイムのモデル「Inkling Interaction」を、限定プレビューで公開しました。"
+    },
+    {
+     "say": "アメリカでは、ウェブのデモを無料で試せます。一回六分まで、一日十五回までです。",
+     "show": "米国では、Web のデモを無料で試せます。1回6分まで、1日15回までです。"
+    }
+   ],
+   "details": [
+    "TechCrunch の記事（12月17日付）によります。常につながったままで、難しい作業は裏で動くエージェントに渡せます。春に、数か月のうちに出すと約束していたモデルです。",
+    "デモは playground.thinkingmachines.ai で。開発者が組み込むには順番待ちへの登録が必要で、提供は今後数か月で広げる計画です。有料の料金は示されていません。",
+    "数字は同社の評価によるものです。パラメータは約4,100億で、5月の2,760億から増えました。利用者が話し終わるのを待ってから作業を始めることが多い、映像は1秒に1回しか見ないので速い動きを見逃すことがある、といった限界も挙げています。"
+   ],
+   "link": {
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "site": "TechCrunch",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+   }
+  },
+  {
+   "label": "Meta、Muse の音声を支えるモデル Muse Realtime Voice を開発者に提供。料金は1分0.02ドル",
+   "points": [
+    "モデル ID は muse-realtime-voice-1.0。音声を受けて音声で返す。Meta Model API と、LiveKit、Pipecat で使える",
+    "料金は1分あたり0.02ドル。つないでいる時間ぶん、秒単位でかかる。1回の接続は最長60分",
+    "声は200種類以上。70を超える言語で学習し、いまのおすすめは日本語を含む11言語"
+   ],
+   "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+   "lines": [
+    {
+     "say": "三本目は、メタです。ミューズの音声会話を支えているモデル、「ミューズ・リアルタイム・ボイス」を、開発者が API で使えるようにしました。",
+     "show": "3本目は、Meta です。Muse の音声会話を支えているモデル「Muse Realtime Voice」を、開発者が API で使えるようにしました。"
+    },
+    {
+     "say": "料金は、一分あたり〇・〇二ドル。日本語を含む、十一の言語がおすすめだそうです。",
+     "show": "料金は、1分あたり0.02ドル。日本語を含む、11の言語がおすすめだそうです。"
+    }
+   ],
+   "details": [
+    "TestingCatalog の記事（12月17日付）によります。Muse の音声として、すでに数百万の会話を処理していると Meta は説明しています。",
+    "接続は WebSocket で、黙っている時間も含めて課金されます。どの質問を音声モデルがそのまま答え、どれをほかのエージェントや Muse のモデルに渡すかは、開発者が決められます。",
+    "十分に確かめた11言語は、英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、中国語（標準語）、日本語、韓国語、ヒンディー語、マレー語。Meta の図では、Artificial Analysis の Speech-to-Speech Index は87で、Gemini 4 Live（High）と並びます。"
+   ],
+   "link": {
+    "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+    "title": "Meta releases Muse Realtime Voice for developers",
+    "site": "TestingCatalog",
+    "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-metafordevs.webp"
+   }
+  },
+  {
+   "label": "Claude、ほぼどのアプリにも声で入力できる「quick write」と、会話の通訳をベータ提供",
+   "points": [
+    "quick write は、Mac・Windows・Linux のデスクトップアプリで使える。ショートカットを押しているあいだ、話した内容を入力する",
+    "言い直しも整える。「3時に、やっぱり4時に」は「4時に」になる。無料プランでも使える",
+    "通訳は、言葉の違う2人の会話を声で訳す。モバイルアプリで、Pro・Max・Ultra が対象"
+   ],
+   "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+   "lines": [
+    {
+     "say": "四本目は、クロードの新しい音声機能です。「クイック・ライト」は、パソコンのほぼどのアプリにも、声で文章を入力できる機能です。言い直しも、クロードが整えてくれます。",
+     "show": "4本目は、Claude の新しい音声機能です。「quick write」は、パソコンのほぼどのアプリにも、声で文章を入力できる機能です。言い直しも、Claude が整えてくれます。"
+    },
+    {
+     "say": "言葉の違う二人の会話を、声で訳す機能も加わりました。どちらもベータ版です。",
+     "show": "言葉の違う2人の会話を、声で訳す機能も加わりました。どちらもベータ版です。"
+    }
+   ],
+   "details": [
+    "MacRumors の記事（12月17日付）によります。入力したい場所をクリックし、ショートカットを押しながら話します。ショートカットは、そのまま書き取る用と、言い回しや調子を整えてもらう用の2つです。ターミナルとパスワードの欄では使えません。",
+    "音声は保存されず、聞いているのはショートカットを押しているあいだだけ。依頼と整えた文章は文字で保存されます。書き取りは60の言語に対応します。",
+    "通訳は、1台のスマートフォンを2人で使えます。音声モードは50の言語に対応し、聞き続けながら、スライドや文書を作る、表計算を更新する、といった作業も頼めます。"
+   ],
+   "link": {
+    "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+    "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+    "site": "MacRumors",
+    "image": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg"
+   }
+  },
+  {
+   "label": "Lovable、文章で頼んで iOS と Android のネイティブアプリを作れるように。ストアへの申請まで",
+   "points": [
+    "これまでの Web アプリに加えて、iOS と Android のネイティブアプリを作って公開できる。すべての有料プランで",
+    "アカウントの準備、テスト、ストアへの申請までを1つの流れで。審査の指摘を貼ると直す",
+    "使うクレジットは Web アプリと同じ。年末まで、最初のモバイルアプリの追加は無料（20クレジットまで）"
+   ],
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "lines": [
+    {
+     "say": "最後は、ラバブルです。文章で頼むだけでアプリを作るサービスで、アイフォーンとアンドロイドの、ネイティブアプリも作れるようになりました。",
+     "show": "最後は、Lovable です。文章で頼むだけでアプリを作るサービスで、iPhone と Android の、ネイティブアプリも作れるようになりました。"
+    },
+    {
+     "say": "テストから、アプリストアへの申請までを、一つの流れで進められます。",
+     "show": "テストから、アプリストアへの申請までを、1つの流れで進められます。"
+    }
+   ],
+   "details": [
+    "TechCrunch の記事（12月17日付）によります。アプリは Expo と React Native で作られます。自分のスマートフォンで試すこともできます。",
+    "署名用の証明書、ストアの掲載情報（スクリーンショットや紹介文）、プライバシーの申告、審査担当者向けのテスト用アカウントの準備も手伝います。ストアの要件に合わない点は、作っている途中で知らせます。",
+    "無料になるのは1つのアカウントにつき1回です。Lovable は4月に、Web アプリを作るための自社の iOS・Android アプリを出していました。"
+   ],
+   "link": {
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "site": "TechCrunch",
+    "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、アンソロピックのクロード・コンジェクチャーズ。クロードが見つけた生物学の仮説を、研究者が確かめられるカタログでした。",
+   "show": "夕方の注目は、Anthropic の Claude Conjectures。Claude が見つけた生物学の仮説を、研究者が確かめられるカタログでした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-18",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 119.16,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.872,
+   "show": "おつかれさまです、AIテックラジオです。12月18日、金曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.122,
+   "end": 14.706,
+   "show": "夕方は、Anthropic が公開した生物学の仮説のカタログ Claude Conjectures など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.756,
+   "end": 24.983,
+   "show": "まずは、Anthropic です。Claude のエージェントが見つけた、生物学の発見の候補を集めたカタログ「Claude Conjectures」を公開しました。",
+   "part": 1
+  },
+  {
+   "start": 25.233,
+   "end": 31.739,
+   "show": "実験での確認はこれからで、確かめる研究者に、合計で最大1億ドルを助成するそうです。",
+   "part": 1
+  },
+  {
+   "start": 32.789,
+   "end": 43.904,
+   "show": "続いて、Thinking Machines です。聞きながら同時に話せる、リアルタイムのモデル「Inkling Interaction」を、限定プレビューで公開しました。",
+   "part": 2
+  },
+  {
+   "start": 44.154,
+   "end": 50.49,
+   "show": "米国では、Web のデモを無料で試せます。1回6分まで、1日15回までです。",
+   "part": 2
+  },
+  {
+   "start": 51.54,
+   "end": 63.007,
+   "show": "3本目は、Meta です。Muse の音声会話を支えているモデル「Muse Realtime Voice」を、開発者が API で使えるようにしました。",
+   "part": 3
+  },
+  {
+   "start": 63.257,
+   "end": 69.731,
+   "show": "料金は、1分あたり0.02ドル。日本語を含む、11の言語がおすすめだそうです。",
+   "part": 3
+  },
+  {
+   "start": 70.781,
+   "end": 83.677,
+   "show": "4本目は、Claude の新しい音声機能です。「quick write」は、パソコンのほぼどのアプリにも、声で文章を入力できる機能です。言い直しも、Claude が整えてくれます。",
+   "part": 4
+  },
+  {
+   "start": 83.927,
+   "end": 89.517,
+   "show": "言葉の違う2人の会話を、声で訳す機能も加わりました。どちらもベータ版です。",
+   "part": 4
+  },
+  {
+   "start": 90.567,
+   "end": 99.292,
+   "show": "最後は、Lovable です。文章で頼むだけでアプリを作るサービスで、iPhone と Android の、ネイティブアプリも作れるようになりました。",
+   "part": 5
+  },
+  {
+   "start": 99.542,
+   "end": 104.118,
+   "show": "テストから、アプリストアへの申請までを、1つの流れで進められます。",
+   "part": 5
+  },
+  {
+   "start": 105.168,
+   "end": 113.979,
+   "show": "夕方の注目は、Anthropic の Claude Conjectures。Claude が見つけた生物学の仮説を、研究者が確かめられるカタログでした。",
+   "part": 6
+  },
+  {
+   "start": 114.229,
+   "end": 117.109,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.756
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.756,
+   "end": 32.789
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.789,
+   "end": 51.54
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 51.54,
+   "end": 70.781
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 70.781,
+   "end": 90.567
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 90.567,
+   "end": 105.168
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 105.168,
+   "end": 119.159
+  }
+ ],
+ "made_at": "2026-12-18T16:29:47"
+}

@@ -1,0 +1,311 @@
+{
+ "date": "2027-01-02",
+ "title": "Gemini の Flash、API 料金が2倍に",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。一月二日、土曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。1月2日、土曜日の朝です。"
+  },
+  {
+   "say": "今日は、グーグルのジェミニの、フラッシュのエーピーアイ料金が、一月一日から二倍になる話など、五本お届けします。",
+   "show": "今日は、GoogleのGeminiの、FlashのAPI料金が、1月1日から2倍になる話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google、Gemini 3.8 Flash と 3.6 Flash の API 料金を1月1日から2倍に。入力は100万トークンあたり1.50ドル",
+   "points": [
+    "Google の料金ページに載った予定では、2027年1月1日から、Gemini 3.8 Flash と Gemini 3.6 Flash の API 料金が上がる",
+    "標準の料金は、入力が100万トークンあたり0.75ドルから1.50ドルに、出力が3.75ドルから7.50ドルに",
+    "バッチや優先の料金、キャッシュの料金も同じく2倍。それまでの料金は12月31日まで"
+   ],
+   "url": "https://forkast.news/google-schedules-gemini-3-8-and-3-6-flash-api-price-increases-for-january-1-2027/",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。ジェミニ・さんてんはち・フラッシュと、さんてんろく・フラッシュの、エーピーアイの料金が、一月一日から二倍になります。",
+     "show": "まずは、Googleです。Gemini 3.8 Flashと、3.6 FlashのAPIの料金が、1月1日から2倍になります。"
+    },
+    {
+     "say": "標準の料金は、入力が百万トークンあたり一ドル五十セント、出力が七ドル五十セントです。グーグルの料金ページに、予定として載っていました。",
+     "show": "標準の料金は、入力が100万トークンあたり1.50ドル、出力が7.50ドルです。Googleの料金ページに、予定として載っていました。"
+    }
+   ],
+   "details": [
+    "Forkast の11月6日付の記事によると、Google の Gemini API の料金ページに、2027年1月1日からの料金の変更が予定として載りました。対象は Gemini 3.8 Flash と Gemini 3.6 Flash で、どちらも同じ変更です。",
+    "標準の料金は、100万トークンあたり入力が0.75ドルから1.50ドルに、思考のトークンを含む出力が3.75ドルから7.50ドルになります。記事の試算では、入力100万トークンと出力10万トークンの費用が、1.125ドルから2.25ドルになります。",
+    "バッチとフレックスは入力0.375ドルから0.75ドル、優先は入力1.35ドルから2.70ドルと、どれも2倍です。キャッシュしたトークンの料金と、キャッシュの保管料も2倍になります。それまでの料金が使えるのは12月31日までとされていました。"
+   ],
+   "link": {
+    "url": "https://forkast.news/google-schedules-gemini-3-8-and-3-6-flash-api-price-increases-for-january-1-2027/",
+    "title": "Google Schedules Gemini 3.8 and 3.6 Flash API Price Increases for January 1, 2027",
+    "site": "Forkast",
+    "image": "https://forkast.news/wp-content/uploads/2026/11/gemini-flash-api-rates-double-jan-2027-56707579-1024x687.jpg"
+   }
+  },
+  {
+   "label": "セキュリティ会社 Mooth、ChatGPT Desktop が学習と分析の設定をオフにしても手元のコードの変更を送っていたと報告",
+   "points": [
+    "Mac 版の ChatGPT Desktop を調べた報告。学習への利用と分析をオフにしても、作業フォルダーの変更が OpenAI の分析用の送信先に送られた",
+    "1回のやり取りで最大1MiB。Git で管理していない新しいファイルも含まれ、秘密情報を除く処理はなかったという",
+    "試験は仮想マシンと作りもののファイルで行った。送られたデータが保存されたか、学習に使われたかはわからない"
+   ],
+   "url": "https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings",
+   "lines": [
+    {
+     "say": "次は、チャットジーピーティーのデスクトップ版です。セキュリティ会社のムースが、学習と分析の設定をオフにしても、手元のコードの変更が、オープンエーアイに送られていたと報告しました。",
+     "show": "次は、ChatGPTのデスクトップ版です。セキュリティ会社のMoothが、学習と分析の設定をオフにしても、手元のコードの変更が、OpenAIに送られていたと報告しました。"
+    },
+    {
+     "say": "調べたのはマック版です。送られたデータが保存されたか、学習に使われたかは、この調査ではわからないそうです。",
+     "show": "調べたのはMac版です。送られたデータが保存されたか、学習に使われたかは、この調査ではわからないそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の12月31日付の記事によると、セキュリティ会社の Mooth は、macOS 版の ChatGPT Desktop（12月28日付のビルド）の通信を調べました。モデルの学習への利用と分析をどちらもオフにしても、作業フォルダーの変更が OpenAI の分析用の送信先に送られ、受け付けられたと報告しています。",
+    "送られるのは1回のやり取りにつき最大1MiB の変更の内容で、Git の無視の設定に入っていない未管理のファイルも含まれます。報告によると、秘密情報を取り除く処理はありませんでした。対象は Free、Plus、Pro などのアカウントで、単体の Codex のコマンドラインツールや、API キーで使う場合は対象外とされています。",
+    "試験は、仮想マシンの中の作りもののファイルで行われました。通信の記録からは、送られたデータの保存期間や、学習に使われたかどうかはわかりません。記事には OpenAI のコメントは載っていません。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings",
+    "title": "Mooth says ChatGPT Desktop sent code despite privacy settings",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F176d2cc1-3a6e-4cd9-b62f-5ef051e337f5.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Tencent Cloud、AI エージェントの作業環境を止めて再開できる Cube Sandbox 1.0 を予告。オープンソースで Apache 2.0",
+   "points": [
+    "AI エージェントがコードを動かすための隔離環境 Cube Sandbox の、1.0 の内容を予告。正式版の日付は示していない",
+    "作業環境を一時停止して、対応する別のマシンで再開できる。動かしたままスナップショットを取り、そこから枝分かれもできる",
+    "サンドボックスごとに専用のカーネルを持つ microVM で動く。1つの起動は平均60ミリ秒未満と Tencent は説明"
+   ],
+   "url": "https://ai.info/news/tencent-cloud-previews-cube-sandbox-1-ai-agents",
+   "lines": [
+    {
+     "say": "三本目は、テンセント・クラウドです。エーアイ・エージェントがコードを動かすための環境、キューブ・サンドボックスの、バージョン一の内容を予告しました。",
+     "show": "3本目は、Tencent Cloudです。AIエージェントがコードを動かすための環境、Cube Sandboxの、バージョン1の内容を予告しました。"
+    },
+    {
+     "say": "作業の途中で環境を止めて、別のマシンで再開できるようになります。正式版の日付は示されていません。",
+     "show": "作業の途中で環境を止めて、別のマシンで再開できるようになります。正式版の日付は示されていません。"
+    }
+   ],
+   "details": [
+    "AI.info の12月31日付の記事によると、Tencent Cloud は、AI エージェント向けのサンドボックス基盤 Cube Sandbox の 1.0 の内容を予告しました。Cube Sandbox は2026年4月にオープンソースになったもので、ライセンスは Apache 2.0。正式版の日付は示されていません。",
+    "1.0 では、条件を満たすサンドボックスを一時停止し、状態を同期したうえで、対応する別のノードで再開できます。動かしたままスナップショットを取り、チェックポイントからいくつもの枝を試すこともできます。",
+    "サンドボックスは、RustVMM と KVM を使った microVM で、それぞれが専用のカーネルを持ちます。Tencent の数字では、1つのサンドボックスの起動は平均60ミリ秒未満、スナップショットの作成は平均180.8ミリ秒。数字は同社によるものです。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/tencent-cloud-previews-cube-sandbox-1-ai-agents",
+    "title": "Tencent Cloud's Cube Sandbox 1.0 will keep AI agents' workspaces between steps",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F0438ed0c-339a-4e62-9342-f8030cc5468f.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Moonshot AI、Kimi に生命科学の研究向けプラグインを追加。約20のスキルと、PubMed など10を超えるデータベース",
+   "points": [
+    "12月30日に公開した初期版。文献やデータベースの検索、タンパク質の設計、論文の執筆まで、約20の研究用スキルをまとめた",
+    "PubMed、ClinicalTrials.gov、AlphaFold DB、UniProt など、10を超えるデータベースにつながる",
+    "Moonshot は、難しい科学の課題では Kimi が最先端のモデルに及ばないことがあり、結論を誤ることもあると注意している"
+   ],
+   "url": "https://ai.info/news/moonshot-kimi-life-science-research-plugin",
+   "lines": [
+    {
+     "say": "四本目は、中国のムーンショット・エーアイです。アシスタントのキミに、生命科学の研究向けのプラグインを追加しました。",
+     "show": "4本目は、中国のMoonshot AIです。アシスタントのKimiに、生命科学の研究向けのプラグインを追加しました。"
+    },
+    {
+     "say": "論文の検索から、タンパク質の設計まで、およそ二十のスキルが入っています。つながるデータベースは、十を超えるそうです。",
+     "show": "論文の検索から、タンパク質の設計まで、およそ20のスキルが入っています。つながるデータベースは、10を超えるそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の12月31日付の記事によると、Moonshot AI は12月30日、Kimi の生命科学向けプラグインの初期版を公開しました。約20の研究用スキルをまとめたもので、作業に合わせてアシスタントが必要なスキルを選びます。Kimi Work や Kimi のサイトのほか、API でも使えます。",
+    "PubMed、Open Targets、ClinicalTrials.gov、ChEMBL、RCSB PDB、AlphaFold DB、UniProt など、10を超えるデータベースにつながります。創薬の標的の評価、RNA シーケンスなどの解析、BoltzGen や Chai-1 などを組み合わせたタンパク質の設計、図や原稿の作成に対応します。",
+    "Moonshot は、難しい科学の課題では Kimi がまだ最先端のモデルに及ばないことがあるとしています。また、最も進んだモデルでも大事な点を見落としたり、誤った結論を出したりすることがあると注意しています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/moonshot-kimi-life-science-research-plugin",
+    "title": "Moonshot brings biomedical research workflows to Kimi",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F27ba4874-483a-40f5-a48f-001c7a5c282a.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Lenovo、手元で AI を動かす小型コンピューター AI Host P7 を中国で発売。19,999元で、メモリは合計80GB",
+   "points": [
+    "製品版を12月30日に中国で発売。価格は19,999元。海外での発売日や価格は発表していない",
+    "画面のない小型の本体で、重さは約0.32キロ。Cixin P1 と Houmo M50 の2つのチップを積み、メモリは合計80GB",
+    "Lenovo は、1,250億パラメータまでの MoE モデルを手元で動かせると説明。性能の数字は第三者が測ったものではない"
+   ],
+   "url": "https://ai.info/news/lenovo-p7-local-ai-computer-china-sale",
+   "lines": [
+    {
+     "say": "最後は、レノボです。エーアイを手元で動かす小型コンピューター、エーアイ・ホスト・ピーセブンを、中国で発売しました。価格は、一万九千九百九十九元です。",
+     "show": "最後は、Lenovoです。AIを手元で動かす小型コンピューター、AI Host P7を、中国で発売しました。価格は、19,999元です。"
+    },
+    {
+     "say": "レノボは、千二百五十億パラメータまでのモデルを動かせると説明しています。",
+     "show": "Lenovoは、1,250億パラメータまでのモデルを動かせると説明しています。"
+    }
+   ],
+   "details": [
+    "AI.info の記事によると、Lenovo は AI Host P7 の製品版を12月30日に中国で発売しました。価格は19,999元です。12月31日の時点で、海外での発売日や価格は発表されていません。",
+    "画面のない本体は約148×86×22ミリ、約0.32キロ。OS とアプリを動かす Cixin P1（12コアの Arm の CPU）と、AI の計算を受け持つ Houmo M50 を積み、メモリは合わせて80GB、ストレージは1TB の SSD です。OS は Debian です。",
+    "Lenovo は、MoE 型のモデルなら1,250億パラメータまで手元で動かせるとしています。コーディングツールやエージェントのアプリは、ローカルの API でつなげます。仕様や性能の数字の多くは報道によるもので、第三者が測ったものではありません。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/lenovo-p7-local-ai-computer-china-sale",
+    "title": "Lenovo puts P7 local AI computer on sale in China for 19,999 yuan",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F3cd3a8ba-6ed3-4f07-8fdb-3478b8eb2a59.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ジェミニの、フラッシュのエーピーアイ料金が、二倍になる話です。",
+   "show": "今日の注目は、Geminiの、FlashのAPI料金が、2倍になる話です。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 120.67,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.04,
+   "show": "おはようございます、AIテックラジオです。1月2日、土曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.29,
+   "end": 14.365,
+   "show": "今日は、GoogleのGeminiの、FlashのAPI料金が、1月1日から2倍になる話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 15.415,
+   "end": 24.641,
+   "show": "まずは、Googleです。Gemini 3.8 Flashと、3.6 FlashのAPIの料金が、1月1日から2倍になります。",
+   "part": 1
+  },
+  {
+   "start": 24.891,
+   "end": 35.281,
+   "show": "標準の料金は、入力が100万トークンあたり1.50ドル、出力が7.50ドルです。Googleの料金ページに、予定として載っていました。",
+   "part": 1
+  },
+  {
+   "start": 36.331,
+   "end": 48.491,
+   "show": "次は、ChatGPTのデスクトップ版です。セキュリティ会社のMoothが、学習と分析の設定をオフにしても、手元のコードの変更が、OpenAIに送られていたと報告しました。",
+   "part": 2
+  },
+  {
+   "start": 48.741,
+   "end": 56.442,
+   "show": "調べたのはMac版です。送られたデータが保存されたか、学習に使われたかは、この調査ではわからないそうです。",
+   "part": 2
+  },
+  {
+   "start": 57.492,
+   "end": 66.815,
+   "show": "3本目は、Tencent Cloudです。AIエージェントがコードを動かすための環境、Cube Sandboxの、バージョン1の内容を予告しました。",
+   "part": 3
+  },
+  {
+   "start": 67.065,
+   "end": 74.158,
+   "show": "作業の途中で環境を止めて、別のマシンで再開できるようになります。正式版の日付は示されていません。",
+   "part": 3
+  },
+  {
+   "start": 75.208,
+   "end": 83.144,
+   "show": "4本目は、中国のMoonshot AIです。アシスタントのKimiに、生命科学の研究向けのプラグインを追加しました。",
+   "part": 4
+  },
+  {
+   "start": 83.394,
+   "end": 91.831,
+   "show": "論文の検索から、タンパク質の設計まで、およそ20のスキルが入っています。つながるデータベースは、10を超えるそうです。",
+   "part": 4
+  },
+  {
+   "start": 92.881,
+   "end": 104.455,
+   "show": "最後は、Lenovoです。AIを手元で動かす小型コンピューター、AI Host P7を、中国で発売しました。価格は、19,999元です。",
+   "part": 5
+  },
+  {
+   "start": 104.705,
+   "end": 109.622,
+   "show": "Lenovoは、1,250億パラメータまでのモデルを動かせると説明しています。",
+   "part": 5
+  },
+  {
+   "start": 110.672,
+   "end": 116.24,
+   "show": "今日の注目は、Geminiの、FlashのAPI料金が、2倍になる話です。",
+   "part": 6
+  },
+  {
+   "start": 116.49,
+   "end": 118.623,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.415
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.415,
+   "end": 36.331
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.331,
+   "end": 57.492
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 57.492,
+   "end": 75.208
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 75.208,
+   "end": 92.881
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 92.881,
+   "end": 110.672
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 110.672,
+   "end": 120.673
+  }
+ ],
+ "made_at": "2027-01-02T08:26:01"
+}

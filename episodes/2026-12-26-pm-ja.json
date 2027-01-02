@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-26",
+ "edition": "pm",
+ "title": "Ant、5,600億の Ling-3.3-flash を公開",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月二十六日、土曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月26日、土曜日の夕方です。"
+  },
+  {
+   "say": "この時間は、アント・グループが重みを公開した、リン・サンテンサン・フラッシュなど、五本お届けします。",
+   "show": "この時間は、Ant Groupが重みを公開した、Ling-3.3-flashなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Ant Group の inclusionAI、5,600億パラメータの Ling-3.3-flash の重みを MIT ライセンスで公開。文脈は100万トークン",
+   "points": [
+    "全体で5,600億パラメータ、トークンごとに動くのは250億。文章・画像・動画を入力できる",
+    "文脈は100万トークン。重みは Hugging Face に MIT ライセンスで公開。公開の API はまだない",
+    "Artificial Analysis の指標で41点。前の Ling-3.2-flash の30点から11点上がった"
+   ],
+   "url": "https://mlq.ai/news/ant-releases-open-weight-ling-33-flash-a-560b-model-with-1m-context/",
+   "lines": [
+    {
+     "say": "まずは、アント・グループです。五千六百億パラメータのモデル、リン・サンテンサン・フラッシュの重みを、エムアイティー・ライセンスで公開しました。文脈は百万トークンです。",
+     "show": "まずは、Ant Groupです。5,600億パラメータのモデル、Ling-3.3-flashの重みを、MITライセンスで公開しました。文脈は100万トークンです。"
+    },
+    {
+     "say": "アーティフィシャル・アナリシスの指標では四十一点で、前のモデルから十一点上がったそうです。",
+     "show": "Artificial Analysisの指標では41点で、前のモデルから11点上がったそうです。"
+    }
+   ],
+   "details": [
+    "Ling-3.3-flash は、Ant Group の inclusionAI が Hugging Face に公開した、マルチモーダルの MoE（混合エキスパート）モデルです。全体で5,600億パラメータ、トークンごとに動くのは250億。入力は文章・画像・動画です。モデルカードによると、72層で、512のエキスパートのうち8つがトークンごとに動きます。",
+    "文脈は100万トークン、ライセンスは MIT です。Artificial Analysis によると、公開の API はまだありません。100万トークンの文脈をすべて使って動かすには、141GB 級の GPU（H200、B200 など）が8基要るとされています。",
+    "Artificial Analysis Intelligence Index v5.1.1 は41点で、Ling-3.2-flash の30点から11点上がりました。1,500億パラメータを超える重み公開モデル19のうち2位です。inclusionAI は、AA-Omniscience での幻覚の割合が34.7%から20.8%に下がったなどの数字も挙げていますが、こちらは同社による数字で、第三者の再現はまだありません。"
+   ],
+   "link": {
+    "url": "https://mlq.ai/news/ant-releases-open-weight-ling-33-flash-a-560b-model-with-1m-context/",
+    "title": "Ant's open-weight Ling-3.3-flash ranks No. 2 on Artificial Analysis index",
+    "site": "MLQ.ai",
+    "image": "https://mlq.ai/media/news_images/ant-releases-open-weight-ling-33-flash-a-560b-model-with-1m-context.jpg"
+   }
+  },
+  {
+   "label": "DeepSeek、検索 API に画像検索を追加。言葉から画像を、画像から画像を探せる",
+   "points": [
+    "検索 API に text_to_image と image_to_image の2つのモードを追加。どちらも画像と文章を返す",
+    "料金は成功した1,000回あたり0.75ドル。文章の検索と同じ料金で、利用枠も共通",
+    "入力する画像は JPEG・PNG・GIF・WebP、最大32MiB。画像の一部を切り出して探すこともできる"
+   ],
+   "url": "https://emergent.fm/news/798",
+   "lines": [
+    {
+     "say": "二本目は、ディープシークです。検索のエーピーアイに、画像の検索が加わりました。言葉からも、画像からも、画像を探せます。",
+     "show": "2本目は、DeepSeekです。検索のAPIに、画像の検索が加わりました。言葉からも、画像からも、画像を探せます。"
+    },
+    {
+     "say": "料金は文章の検索と同じで、成功した千回あたり、れーてんななごドルだそうです。",
+     "show": "料金は文章の検索と同じで、成功した1,000回あたり、0.75ドルだそうです。"
+    }
+   ],
+   "details": [
+    "DeepSeek の検索 API（POST /v1/tools/search）に、text_to_image（言葉から画像を探す）と image_to_image（画像から画像を探す）の2つのモードが加わりました。どちらも、画像と文章を返します。",
+    "料金は、成功したリクエスト1,000回あたり0.75ドルです。文章の検索と画像の検索は、同じ料金で、1秒あたりの回数の枠も共通です。結果が空だったとき、タイムアウトしたとき、画像の取得に失敗したときは課金されません。",
+    "入力する画像は、URL か base64 のデータで渡します。形式は JPEG、PNG、GIF（最初のフレームだけ）、WebP で、大きさは最大32MiB、縦横は10〜8,192ピクセルです。0から1の座標で、画像の一部を切り出して指定することもできます。"
+   ],
+   "link": {
+    "url": "https://emergent.fm/news/798",
+    "title": "DeepSeek Search API adds text-to-image and image-to-image search at $0.75/1K",
+    "site": "Emergent.FM",
+    "image": "https://emergent.fm/news/798/card.png?v=2818fc15fef2&size=wide"
+   }
+  },
+  {
+   "label": "BAAI、脳や行動の記録をトークンに変える BrainToken をオープンソースで公開。人・サル・マウスに対応",
+   "points": [
+    "北京智源人工知能研究院（BAAI）が公開。脳と行動の記録を、離散的なトークンに変える",
+    "人・サル・マウスの3種、単一の神経細胞の信号から全脳の fMRI まで8種類の記録を扱う",
+    "コードと重みは Apache 2.0。体系的な評価は進行中で、結果は今後の技術報告で公表するとしている"
+   ],
+   "url": "https://ai.info/news/baai-open-sources-braintoken-neural-recordings",
+   "lines": [
+    {
+     "say": "三本目は、脳の研究です。北京の研究機関、ビーエーエーアイが、脳や行動の記録をトークンに変える仕組み、ブレイン・トークンを、オープンソースで公開しました。",
+     "show": "3本目は、脳の研究です。北京の研究機関、BAAIが、脳や行動の記録をトークンに変える仕組み、BrainTokenを、オープンソースで公開しました。"
+    },
+    {
+     "say": "人とサルとマウスの、脳波やエフエムアールアイなど、八種類の記録を扱えます。",
+     "show": "人とサルとマウスの、脳波やfMRIなど、8種類の記録を扱えます。"
+    }
+   ],
+   "details": [
+    "BrainToken は、北京智源人工知能研究院（BAAI）が公開した、脳と行動の記録を離散的なトークンに変える仕組みです。人、サル、マウス、行動・生理の4つのモデルがあり、パラメータは6億5,000万（行動）から7億8,500万（人）です。",
+    "扱う記録は、単一の神経細胞の信号から全脳の fMRI まで8種類。人は脳波・頭蓋内脳波・脳磁図・fNIRS・fMRI、サルは脳波・頭蓋内脳波・fMRI・スパイク・カルシウム信号、マウスは脳波・スパイク・カルシウムイメージングです。報道によると、学習には約1,000のデータセット、8万6,000の個体、89万9,000時間の記録を使いました。",
+    "コードとモデルの重みは Apache 2.0 で、GitHub で公開されています。発表ずみの3つの解析を、もとの記録と、トークンから復元した記録で行い、同じ結論が得られたとしています。体系的な評価は進行中で、結果は BrainMU 1.0 の技術報告で公表するとしています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/baai-open-sources-braintoken-neural-recordings",
+    "title": "BAAI open-sources BrainToken for cross-species neural recordings",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F353d8a9e-98df-4e03-871a-8cf0f7179f97.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "マスク氏、SpaceX の3.6兆パラメータのモデルの学習は約20日で済むと投稿。GB300 を22万基使用",
+   "points": [
+    "3.6兆パラメータのモデルを、約130兆トークンで学習。期間は約20日とマスク氏が X に投稿",
+    "NVIDIA の GB300 GPU を22万基使用。自社で作った C/C++ のソフトウェアで学習している",
+    "以前の JAX の仕組みでは6か月以上かかったはずだと同氏。論文や成績は公表されていない"
+   ],
+   "url": "https://thecircuitry.to/article/musk-says-spacex-can-train-a-36t-parameter-model-in-about-20-days-my3nkp9n",
+   "lines": [
+    {
+     "say": "四本目は、スペースエックスです。イーロン・マスク氏が、サンテンロク兆パラメータのモデルの学習が、およそ二十日で済むと投稿しました。エヌビディアのジーピーユー、二十二万基を使うそうです。",
+     "show": "4本目は、SpaceXです。イーロン・マスク氏が、3.6兆パラメータのモデルの学習が、およそ20日で済むと投稿しました。NVIDIAのGPU、22万基を使うそうです。"
+    },
+    {
+     "say": "自社で作ったソフトウェアで速くなったとしていますが、論文や成績は公表されていません。",
+     "show": "自社で作ったソフトウェアで速くなったとしていますが、論文や成績は公表されていません。"
+    }
+   ],
+   "details": [
+    "イーロン・マスク氏は12月25日の X への投稿で、SpaceX の3.6兆パラメータのモデルを、約130兆トークンで学習するのに、約20日かかると述べました。ネットワークの一部を2回通す「ループ型」のモデルだとしています。前日の24日には、このモデルの学習が始まったと投稿していました。",
+    "学習には NVIDIA の GB300 GPU を22万基使い、自社で作った C/C++ のソフトウェアで動かしているとしています。学習のネットワーク層には Starlink のソフトウェアを使っており、それなしではこの学習はできなかったとも述べました。",
+    "マスク氏は、以前の JAX の仕組みでは6か月以上かかり、約4万5,000基を超える規模にはできなかったはずだとしています。これは同氏自身の見積もりです。SpaceX は論文やベンチマーク、モデルの成績を公表しておらず、数字はマスク氏の投稿だけに基づいています。"
+   ],
+   "link": {
+    "url": "https://thecircuitry.to/article/musk-says-spacex-can-train-a-36t-parameter-model-in-about-20-days-my3nkp9n",
+    "title": "Musk says SpaceX can train a 3.6T-parameter model in about 20 days",
+    "site": "The Circuitry",
+    "image": "https://thecircuitry.to/topic-heroes/ai.png"
+   }
+  },
+  {
+   "label": "inclusionAI、何時間も続く作業向けのコーディングエージェント Ling-Harness をオープンソースで公開",
+   "points": [
+    "ターミナルで動くコーディングエージェント。何時間も続き、多くのファイルにまたがる作業が対象",
+    "同じ出力の繰り返しで実行を止める仕組み、もとの課題を保つ文脈の圧縮、並行して動くサブエージェントを備える",
+    "ライセンスは MIT。macOS・Linux・Windows 向けの実行ファイルを配布。権限を管理する仕組みは内蔵していない"
+   ],
+   "url": "https://ai.info/news/inclusionai-ling-harness-long-running-coding-agent",
+   "lines": [
+    {
+     "say": "最後は、もう一度アント・グループです。何時間も続くコーディングの作業に向けた、ターミナルで動くエージェント、リン・ハーネスを、オープンソースで公開しました。",
+     "show": "最後は、もう一度Ant Groupです。何時間も続くコーディングの作業に向けた、ターミナルで動くエージェント、Ling-Harnessを、オープンソースで公開しました。"
+    },
+    {
+     "say": "同じ出力の繰り返しを止める仕組みや、並行して動くサブエージェントを備えています。",
+     "show": "同じ出力の繰り返しを止める仕組みや、並行して動くサブエージェントを備えています。"
+    }
+   ],
+   "details": [
+    "Ling-Harness は、Ant Group の inclusionAI が公開した、ターミナルで動くコーディングエージェントです。何時間も続き、多くのファイルやツールの呼び出しにまたがる作業を想定しています。オープンソースの pi プロジェクトから派生したもので、pi とは提携していないとリポジトリに書かれています。",
+    "壊れた出力を直す仕組み、コマンドの出力が同じ内容で繰り返されたときに実行を止める仕組み、もとの課題を残したまま文脈を圧縮する仕組み、並行して動くサブエージェント、読み取り専用で動く検証のループ（任意）などを備えます。対話型のターミナルのほか、ヘッドレス、RPC サーバー、SDK としても使えます。",
+    "ライセンスは MIT です。macOS・Linux・Windows の x64 と arm64 向けに、実行ファイルを配布しています。権限を管理する仕組みは内蔵しておらず、起動した利用者やプロセスの権限で動きます。ベンチマークの成績は公表されていません。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/inclusionai-ling-harness-long-running-coding-agent",
+    "title": "inclusionAI releases Ling-Harness for long-running coding tasks",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F4fc41224-618f-421a-94bf-aa25471fac70.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、アント・グループのリン・サンテンサン・フラッシュでした。五千六百億パラメータの重みが、公開されています。",
+   "show": "今日の注目は、Ant GroupのLing-3.3-flashでした。5,600億パラメータの重みが、公開されています。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 115.06,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.787,
+   "show": "おつかれさまです、AIテックラジオです。12月26日、土曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.037,
+   "end": 13.565,
+   "show": "この時間は、Ant Groupが重みを公開した、Ling-3.3-flashなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.615,
+   "end": 25.431,
+   "show": "まずは、Ant Groupです。5,600億パラメータのモデル、Ling-3.3-flashの重みを、MITライセンスで公開しました。文脈は100万トークンです。",
+   "part": 1
+  },
+  {
+   "start": 25.681,
+   "end": 31.131,
+   "show": "Artificial Analysisの指標では41点で、前のモデルから11点上がったそうです。",
+   "part": 1
+  },
+  {
+   "start": 32.181,
+   "end": 41.568,
+   "show": "2本目は、DeepSeekです。検索のAPIに、画像の検索が加わりました。言葉からも、画像からも、画像を探せます。",
+   "part": 2
+  },
+  {
+   "start": 41.818,
+   "end": 47.13,
+   "show": "料金は文章の検索と同じで、成功した1,000回あたり、0.75ドルだそうです。",
+   "part": 2
+  },
+  {
+   "start": 48.18,
+   "end": 59.423,
+   "show": "3本目は、脳の研究です。北京の研究機関、BAAIが、脳や行動の記録をトークンに変える仕組み、BrainTokenを、オープンソースで公開しました。",
+   "part": 3
+  },
+  {
+   "start": 59.673,
+   "end": 64.889,
+   "show": "人とサルとマウスの、脳波やfMRIなど、8種類の記録を扱えます。",
+   "part": 3
+  },
+  {
+   "start": 65.939,
+   "end": 78.44,
+   "show": "4本目は、SpaceXです。イーロン・マスク氏が、3.6兆パラメータのモデルの学習が、およそ20日で済むと投稿しました。NVIDIAのGPU、22万基を使うそうです。",
+   "part": 4
+  },
+  {
+   "start": 78.69,
+   "end": 84.258,
+   "show": "自社で作ったソフトウェアで速くなったとしていますが、論文や成績は公表されていません。",
+   "part": 4
+  },
+  {
+   "start": 85.308,
+   "end": 95.623,
+   "show": "最後は、もう一度Ant Groupです。何時間も続くコーディングの作業に向けた、ターミナルで動くエージェント、Ling-Harnessを、オープンソースで公開しました。",
+   "part": 5
+  },
+  {
+   "start": 95.873,
+   "end": 101.195,
+   "show": "同じ出力の繰り返しを止める仕組みや、並行して動くサブエージェントを備えています。",
+   "part": 5
+  },
+  {
+   "start": 102.245,
+   "end": 109.883,
+   "show": "今日の注目は、Ant GroupのLing-3.3-flashでした。5,600億パラメータの重みが、公開されています。",
+   "part": 6
+  },
+  {
+   "start": 110.133,
+   "end": 113.013,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.615
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.615,
+   "end": 32.181
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.181,
+   "end": 48.18
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.18,
+   "end": 65.939
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.939,
+   "end": 85.308
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 85.308,
+   "end": 102.245
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.245,
+   "end": 115.063
+  }
+ ],
+ "made_at": "2026-12-26T16:31:33"
+}

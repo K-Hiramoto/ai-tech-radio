@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-10",
+ "title": "Niantic Spatial、現実を3Dにする Vega",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月十日、木曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月10日、木曜日の朝です。"
+  },
+  {
+   "say": "今日は、ナイアンティック・スペーシャルの、現実の場所を立体にするモデル、ベガなど、五本お届けします。",
+   "show": "今日は、Niantic Spatialの、現実の場所を立体にするモデル「Vega」など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Niantic Spatial、画像から現実の場所の3Dモデルと位置の地図を作る Vega を発表",
+   "points": [
+    "画像から、3Dの再構成と、機械が位置を知るための地図を作るモデル",
+    "再構成の速さは、これまでの仕組みの平均15倍だとしている",
+    "早期アクセスの利用者に API で提供。広い提供は1月の予定"
+   ],
+   "url": "https://ai.info/news/niantic-spatial-vega-real-world-mapping-model",
+   "lines": [
+    {
+     "say": "まずは、ナイアンティック・スペーシャルです。画像から、現実の場所の立体モデルと、機械が位置を知るための地図を作るモデル、ベガを発表しました。",
+     "show": "まずは、Niantic Spatialです。画像から、現実の場所の立体モデルと、機械が位置を知るための地図を作るモデル「Vega」を発表しました。"
+    },
+    {
+     "say": "立体にする速さは、これまでの仕組みの、平均十五倍だそうです。まずは早期アクセスの利用者に、エーピーアイで提供します。",
+     "show": "立体にする速さは、これまでの仕組みの平均15倍だそうです。まずは早期アクセスの利用者に、APIで提供します。"
+    }
+   ],
+   "details": [
+    "Niantic Spatial は、Pokémon GO を作った Niantic から分かれた会社です。Vega は、現実の場所で動く機械のために、画像を3Dの再構成と位置の地図に変えます。場面は Gaussian splat で表し、壁、鏡、ガラスなどの面は3Dのメッシュとしても再構成します。同じ重みのまま、スマートフォン、360度カメラ、ドローン、20年前の水中の映像を、学習し直さずに扱えるとしています。",
+    "会社によると、ふつうの入力では、1分のパノラマ動画を約1分で再構成できます。サンフランシスコは、150億個の Gaussian からなる1つの splat として、週末のあいだに再構成したそうです。位置の地図は、数百平方メートルの広さを数秒で作れ、夜に撮った画像や、何年もあとに撮った画像とも照合できるとしています。速さや品質の数字は、いずれも会社の発表によるものです。",
+    "早期アクセスの利用者は、API で使えます。MIT Technology Review によると、広い提供は1月の予定です。同誌によると、ロボット企業 Flexion との試験では、Niantic Spatial のデータで学習したナビゲーションのモデルの成功率が98%で、合成データで学習した場合は94%でした。シンガポール政府や、カリフォルニア州のランチョ・コルドバ市が、早くから使っています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/niantic-spatial-vega-real-world-mapping-model",
+    "title": "Niantic Spatial unveils Vega to map real places for machines",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F3828d027-b0a0-4237-92cd-94f9f9c3cce8.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Cognition、AIが自社のシステムを攻撃して弱点を探す Devin Red Teaming を一般提供",
+   "points": [
+    "AIエージェントが、登録した稼働中のシステムを試し、修正を提案する",
+    "見つけた弱点ごとに、実演の動画、再現の手順、関係するファイルが付く",
+    "2027年1月まで、1つの組織につき1回、包括的なテストが無料"
+   ],
+   "url": "https://ai.info/news/cognition-devin-red-teaming-general-availability",
+   "lines": [
+    {
+     "say": "次は、コグニションです。エーアイのエージェントが、動いているシステムを攻撃して弱点を探す、デビン・レッド・チーミングの、一般提供を始めました。",
+     "show": "次は、Cognitionです。AIのエージェントが、動いているシステムを攻撃して弱点を探す「Devin Red Teaming」の一般提供を始めました。"
+    },
+    {
+     "say": "見つけた弱点には、再現の手順と、修正の案が付きます。二〇二七年一月までは、一つの組織につき一回、無料で試せます。",
+     "show": "見つけた弱点には、再現の手順と修正の案が付きます。2027年1月までは、1つの組織につき1回、無料で試せます。"
+    }
+   ],
+   "details": [
+    "Devin Red Teaming は、Devin の中で動く、自律型のレッドチームのサービスです。エージェントが仕事を分け合い、稼働中のアプリケーションと、渡されたソースコードを調べて、認可の回避、インジェクション、業務ロジックの欠陥などを探します。モデルには、Claude Mythos と SWE-2.1 Cyber を使います。Cognition の発表は12月7日付です。",
+    "見つけた弱点には、実演の動画、再現の手順、関係するコードのファイルが付き、共有できる侵入テストの報告書も作られます。Security Bot が、原因、深刻さ、影響の広がりで整理し、Devin が修正ごとにプルリクエストを開いて、稼働中の対象でもう一度試します。",
+    "調べられるのは、組織が登録した自分のシステムだけで、Devin のチームが所有を確かめてから検査が始まります。エージェントの通信は確かめたドメインに限られ、範囲の外の動きが見つかると自動で止まります。無料のテストは、会社が「1億ドル以上の無料の検査」と呼ぶ取り組みの一部です。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/cognition-devin-red-teaming-general-availability",
+    "title": "Cognition makes Devin Red Teaming generally available",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F912ce5c3-2619-413f-83bb-de412e20b946.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "NVIDIA、NeurIPS に合わせて、エージェント・ロボット・気候のオープンなモデルを紹介",
+   "points": [
+    "Nemotron-Labs-Sigma：ノイズを文章に整えていき、文章をまとまりで作る",
+    "STRATA：約5キロの解像度で、地球全体の大気を24時間ぶん安定して計算",
+    "NVIDIA の研究者は、NeurIPS で150以上の論文・講演・ワークショップを発表"
+   ],
+   "url": "https://ai.info/news/nvidia-open-models-neurips-research",
+   "lines": [
+    {
+     "say": "三本目は、エヌビディアです。学会の、ニューリップスに合わせて、公開しているモデルをまとめて紹介しました。",
+     "show": "3本目は、NVIDIAです。学会のNeurIPSに合わせて、公開しているモデルをまとめて紹介しました。"
+    },
+    {
+     "say": "文章をまとまりごとに作る、ネモトロン・ラボズ・シグマや、およそ五キロの細かさで、地球全体の大気を計算する、ストラータなどです。",
+     "show": "文章をまとまりごとに作る「Nemotron-Labs-Sigma」や、およそ5キロの細かさで地球全体の大気を計算する「STRATA」などです。"
+    }
+   ],
+   "details": [
+    "Nemotron-Labs-Sigma は、80億パラメータ級の文章生成モデルで、1語ずつではなく、ノイズを文章に整えていく形で、文章をまとまりで作ります。NVIDIA によると、数学の推論やコーディングで、1回の処理あたり16トークン以上を作ります。Hugging Face で公開されています。推論モデル群の Nemotron-Cascade は、関連する論文が NeurIPS の最優秀論文賞を受けたそうです。",
+    "STRATA は、ローレンス・バークレー国立研究所、パシフィック・ノースウェスト国立研究所と作った、オープンな大気のモデルです。NVIDIA によると、約5キロの解像度で、地球全体の24時間のシミュレーションを安定して行い、使うエネルギーは約50分の1です。コード、重み、3つのデータセットが公開されています。",
+    "NeurIPS は、シドニーを会場に、アトランタとパリでも関連の催しがあり、12月12日まで開かれます。NVIDIA のブログは12月7日付です。ほかに、エージェントを模擬の利用者で試すオープンソースの枠組み NeMo User Sim、作った動画が物理法則に従っているかを評価する PhyProbe、ロボットの移動向けの20億パラメータのモデル Alpamayo 2 Edge も紹介しています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/nvidia-open-models-neurips-research",
+    "title": "Nvidia showcases open models for agents, robotics and climate at NeurIPS",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F563d8a57-11cc-49ac-83e4-2a5b71be2063.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Shanghai AI Lab、350億パラメータの Sage-Evolve-35B の重みを MIT ライセンスで公開",
+   "points": [
+    "350億パラメータの、mixture-of-experts の言語モデル。MIT ライセンス",
+    "学習後の調整を自動で進める枠組み Sage Evolve 1.0 は、Apache 2.0 で別に公開",
+    "モデルカードでは、14のベンチマークのうち10で、同じ規模のモデルの中で1位"
+   ],
+   "url": "https://ai.info/news/shanghai-ai-lab-sage-evolve-35b-model-weights",
+   "lines": [
+    {
+     "say": "四本目は、上海エーアイ・ラボラトリーです。三百五十億パラメータの言語モデル、セージ・イボルブの重みを、エムアイティー・ライセンスで公開しました。",
+     "show": "4本目は、Shanghai AI Laboratoryです。350億パラメータの言語モデル「Sage-Evolve-35B」の重みを、MITライセンスで公開しました。"
+    },
+    {
+     "say": "学習のあとの調整を、自動で進める仕組みで作ったモデルで、十四のベンチマークのうち、十で、同じ規模のモデルの中で一位だとしています。",
+     "show": "学習のあとの調整を自動で進める仕組みで作ったモデルで、14のベンチマークのうち10で、同じ規模のモデルの中で1位だとしています。"
+    }
+   ],
+   "details": [
+    "Sage-Evolve-35B は、Shanghai AI Laboratory が Hugging Face で公開した、350億パラメータの mixture-of-experts の言語モデルです。もとにしたモデルは Qwen3.5-35B-A3B-Base で、「自己進化」の進め方を確かめるために使ったとしています。OrcaRouter によると、重みのファイルは12月8日に置かれました。技術報告は、これから出すとモデルカードに書かれています。",
+    "Sage Evolve 1.0 は、学習後の調整（ポストトレーニング）を自動で進める枠組みで、モデルとは別に Apache 2.0 で公開されています。4種類のエージェントのコマンドラインツールと、5つのオープンソースの学習の枠組みに対応します。動かすときは、LMDeploy、vLLM、SGLang が使えるそうです。",
+    "OrcaRouter のまとめでは、表の中のどのモデルよりも高かったのは、RULER 128K の97.78、MRCR v2 256K の95.84、IFBench の84.20の3つです。一方、LongBench v2 は66.00で、DeepSeek-V4.1-Flash の68.59に届かず、LiveCodeBench Pro も81.16対86.97で下回りました。ベンチマークの結果は、文章だけのものです。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/shanghai-ai-lab-sage-evolve-35b-model-weights",
+    "title": "Shanghai AI Lab releases Sage-Evolve-35B model weights",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2Fe52fe617-b652-44b8-9043-d9d42485790f.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Ai2、論文や特許を探すための埋め込みモデル SPECTER3 を4つ公開",
+   "points": [
+    "2億7,000万〜40億パラメータの、4つの埋め込みモデル",
+    "入力は最大32,000トークン。SPECTER2 は512だった",
+    "学習データ、評価のコード、ベンチマーク SPECTER-Bench も公開"
+   ],
+   "url": "https://ai.info/news/ai2-specter3-scientific-patent-search",
+   "lines": [
+    {
+     "say": "最後は、エーアイ・ツーです。科学の論文や特許を探すための、埋め込みモデル、スペクター・スリーを、四つ公開しました。",
+     "show": "最後は、Ai2です。科学の論文や特許を探すための埋め込みモデル「SPECTER3」を、4つ公開しました。"
+    },
+    {
+     "say": "一度に読める長さは、最大三万二千トークン。前のスペクター・ツーの、五百十二から、大きく伸びました。",
+     "show": "一度に読める長さは、最大3万2,000トークン。前のSPECTER2の512から、大きく伸びました。"
+    }
+   ],
+   "details": [
+    "SPECTER3 は、2億7,000万から40億パラメータまでの4つのモデルです。いちばん小さいモデルと base は、Microsoft の Harrier（270M と 0.6B）を、large は Octen-Embedding-4B を、late-interaction のモデルは Perplexity の pplx-embed-v2-late-0.6b をもとにしています。Hugging Face のブログで発表されました。",
+    "dense のモデルは最大32,000トークンを受け取れます（学習は4,096トークンまでの入力で行われました）。late-interaction のモデルは8,192トークンまでです。54のテストセットの平均で、SPECTER3-base の nDCG@10 は0.828。SPECTER2 は0.721、Harrier-0.6B は0.792でした。",
+    "SPECTER-Bench は、11の学習タスク、28の開発セット、54のテストセットからなります。臨床の質問応答、引用の推薦、主張の検証は、学習から外して評価に使いました。モデルカードには、SPECTER3-small は eager attention で動かす必要があり、既定の設定では、長さの違う文をまとめて処理すると埋め込みが壊れる、という注意が書かれています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/ai2-specter3-scientific-patent-search",
+    "title": "Ai2 releases SPECTER3 models for scientific and patent search",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2Fc56b48a7-085e-40ca-9f52-016ce0892a97.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ベガ。一分のパノラマ動画なら、およそ一分で立体にできるそうです。",
+   "show": "今日の注目は、Vega。1分のパノラマ動画なら、およそ1分で立体にできるそうです。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 122.02,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.253,
+   "show": "おはようございます、AIテックラジオです。12月10日、木曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.503,
+   "end": 13.394,
+   "show": "今日は、Niantic Spatialの、現実の場所を立体にするモデル「Vega」など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.444,
+   "end": 24.151,
+   "show": "まずは、Niantic Spatialです。画像から、現実の場所の立体モデルと、機械が位置を知るための地図を作るモデル「Vega」を発表しました。",
+   "part": 1
+  },
+  {
+   "start": 24.401,
+   "end": 33.137,
+   "show": "立体にする速さは、これまでの仕組みの平均15倍だそうです。まずは早期アクセスの利用者に、APIで提供します。",
+   "part": 1
+  },
+  {
+   "start": 34.187,
+   "end": 43.915,
+   "show": "次は、Cognitionです。AIのエージェントが、動いているシステムを攻撃して弱点を探す「Devin Red Teaming」の一般提供を始めました。",
+   "part": 2
+  },
+  {
+   "start": 44.165,
+   "end": 54.213,
+   "show": "見つけた弱点には、再現の手順と修正の案が付きます。2027年1月までは、1つの組織につき1回、無料で試せます。",
+   "part": 2
+  },
+  {
+   "start": 55.263,
+   "end": 62.761,
+   "show": "3本目は、NVIDIAです。学会のNeurIPSに合わせて、公開しているモデルをまとめて紹介しました。",
+   "part": 3
+  },
+  {
+   "start": 63.011,
+   "end": 71.939,
+   "show": "文章をまとまりごとに作る「Nemotron-Labs-Sigma」や、およそ5キロの細かさで地球全体の大気を計算する「STRATA」などです。",
+   "part": 3
+  },
+  {
+   "start": 72.989,
+   "end": 83.443,
+   "show": "4本目は、Shanghai AI Laboratoryです。350億パラメータの言語モデル「Sage-Evolve-35B」の重みを、MITライセンスで公開しました。",
+   "part": 4
+  },
+  {
+   "start": 83.693,
+   "end": 93.367,
+   "show": "学習のあとの調整を自動で進める仕組みで作ったモデルで、14のベンチマークのうち10で、同じ規模のモデルの中で1位だとしています。",
+   "part": 4
+  },
+  {
+   "start": 94.417,
+   "end": 102.727,
+   "show": "最後は、Ai2です。科学の論文や特許を探すための埋め込みモデル「SPECTER3」を、4つ公開しました。",
+   "part": 5
+  },
+  {
+   "start": 102.977,
+   "end": 110.55,
+   "show": "一度に読める長さは、最大3万2,000トークン。前のSPECTER2の512から、大きく伸びました。",
+   "part": 5
+  },
+  {
+   "start": 111.6,
+   "end": 117.584,
+   "show": "今日の注目は、Vega。1分のパノラマ動画なら、およそ1分で立体にできるそうです。",
+   "part": 6
+  },
+  {
+   "start": 117.834,
+   "end": 119.967,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.444
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.444,
+   "end": 34.187
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.187,
+   "end": 55.263
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 55.263,
+   "end": 72.989
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 72.989,
+   "end": 94.417
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 94.417,
+   "end": 111.6
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 111.6,
+   "end": 122.017
+  }
+ ],
+ "made_at": "2026-12-10T08:30:24"
+}

@@ -1,0 +1,312 @@
+{
+ "title": "Google、同時に聞いて話す Live Duplex 1",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十七日、木曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月17日、木曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、グーグルの新しい音声モデル、ジェミニ・ライブ・デュープレックス・ワンなど、五本お届けします。",
+   "show": "夕方は、Google の新しい音声モデル Gemini Live Duplex 1 など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google、同時に聞いて話せる音声モデル Gemini Live Duplex 1 と、Gemini Live 1 を公開",
+   "points": [
+    "Gemini Live Duplex 1 は Google 初の全二重モデル。見る・聞く・話すを同時に行い、相手が話し終わるのを待たずに応じる",
+    "Gemini Live 1 は音声エージェント向けの次の世代。70を超える言語と、2,000を超える声に対応",
+    "どちらも Google AI Studio と Live Interactions API で使える。Gemini Live 1 は Gemini アプリのモバイル版にも順次"
+   ],
+   "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。リアルタイムで会話する音声モデルを二つ、公開しました。「ジェミニ・ライブ・デュープレックス・ワン」は、聞きながら同時に話せる、グーグル初のモデルです。",
+     "show": "まずは、Google です。リアルタイムで会話する音声モデルを2つ、公開しました。「Gemini Live Duplex 1」は、聞きながら同時に話せる、Google 初のモデルです。"
+    },
+    {
+     "say": "もう一つの「ジェミニ・ライブ・ワン」は、七十を超える言語に対応します。",
+     "show": "もう1つの「Gemini Live 1」は、70を超える言語に対応します。"
+    }
+   ],
+   "details": [
+    "TestingCatalog の記事（12月16日付）によります。Duplex 1 は主に英語に最適化されています。許可すれば、話しているあいだもカメラや画面を見続けます。Artificial Analysis の Speech-to-Speech Index で1位、Full-Duplex-Bench v1.5 で平均88.4%だそうです。",
+    "Gemini Live 1 は同じ指標で3位。Sierra の Tau-Bench 3.0 Voice では、多言語での作業の達成率が、前のモデルの79.2%から88.0%に上がったとのことです。",
+    "どちらも Gemini 4 Live の土台を引き継いでいます。キャッシュされた入力トークンは95%引きです。音声にはすべて、聞こえない SynthID の透かしが入ります。"
+   ],
+   "link": {
+    "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/",
+    "title": "Google releases Gemini Live Duplex 1 and Gemini Live 1",
+    "site": "TestingCatalog",
+    "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-37.webp"
+   }
+  },
+  {
+   "label": "Meta、画像と動画の生成モデル Muse Image 2 と Muse Video 2 を API で提供。動画は音つきで最長30秒",
+   "points": [
+    "Meta Model API と Muse Code で使える。モデル ID は muse-image-2.0 と muse-video-2.0",
+    "Muse Video 2 は、文章・参照画像・動画・音声から、音つきの動画を作る。4〜30秒、720p、縦横比は6種類",
+    "Muse Image 2 は、参照画像に合わせた生成と、頼んだ部分だけの編集ができる"
+   ],
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+   "lines": [
+    {
+     "say": "続いて、メタです。画像を作る「ミューズ・イメージ・ツー」と、動画を作る「ミューズ・ビデオ・ツー」を、開発者向けの API で使えるようにしました。",
+     "show": "続いて、Meta です。画像を作る「Muse Image 2」と、動画を作る「Muse Video 2」を、開発者向けの API で使えるようにしました。"
+    },
+    {
+     "say": "動画は音つきで、四秒から三十秒。手元の動画の続きを作ることもできます。",
+     "show": "動画は音つきで、4秒から30秒。手元の動画の続きを作ることもできます。"
+    }
+   ],
+   "details": [
+    "Meta の開発者向けブログ（12月15日付）によります。コーディングエージェントから使うための、画像生成と動画生成のスキルも用意されています。",
+    "縦横比は 21:9 から 9:16 までです。参照をもとに、人物・商品・スタイルをそろえられます。参照を使って、同じ人物をもう一度登場させることもできます。",
+    "Muse Image 2 は、Muse Image 1 より、写実性、事実の正確さ（インフォグラフィックを含む）、人物の一貫性が上がったとのことです。"
+   ],
+   "link": {
+    "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+    "title": "Start creating with Muse Image 2 and Muse Video 2",
+    "site": "Meta for Developers",
+    "image": "https://dev.meta.ai/media/1026"
+   }
+  },
+  {
+   "label": "Perplexity、チームで Web を調べるモデル Hydra 1 Flash の重みを公開。高い設定で Opus 5.5 並み、コストは5分の1未満と説明",
+   "points": [
+    "複数のエージェントが、共有の掲示板でやり取りしながら調べる。1体が作業を分け、最後の答えを出す",
+    "3,210億パラメータの GLM-5.3-Flash が土台。土台は固定し、LoRA アダプターだけを強化学習で学習",
+    "重みは Hugging Face で、実行用のハーネスと対話型の CLI は GitHub で公開"
+   ],
+   "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+   "lines": [
+    {
+     "say": "三本目は、パープレキシティです。チームを組んでウェブを調べるモデル、「ハイドラ・ワン・フラッシュ」の重みを公開しました。",
+     "show": "3本目は、Perplexity です。チームを組んで Web を調べるモデル「Hydra 1 Flash」の重みを公開しました。"
+    },
+    {
+     "say": "複数のエージェントが、連絡を取りながら調べます。調査の評価では、クロード・オーパス・ごーてんごに並び、コストはごぶんのいち未満だそうです。",
+     "show": "複数のエージェントが、連絡を取りながら調べます。調査の評価では、Claude Opus 5.5 に並び、コストは5分の1未満だそうです。"
+    }
+   ],
+   "details": [
+    "Perplexity のブログ（12月16日付）によります。各エージェントは、サンドボックスの中で短いプログラムを動かして、検索やページの取得をします。学習は最大4体のチームで行い、8体と16体でも評価しました。",
+    "最後の学習には、NVIDIA GB300 の GPU 1,000基を約5日間使い、2,000億を超えるトークンを学習したとのことです。ツール呼び出しのエラー率は、土台のモデルの約6%から1%未満に下がりました。",
+    "評価 WANDR で、高い設定では Claude Opus 5.5 に5分の1未満のコストで、最大の設定では3分の1未満のコストで並ぶ、と Perplexity は説明しています。"
+   ],
+   "link": {
+    "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+    "title": "Hydra: Multi-agent reinforcement learning for research",
+    "site": "Perplexity",
+    "image": "https://cdn.sanity.io/images/aqo64vfr/production/8df36c817071ebff6ac59e83355648328a683360-2400x1260.png?w=1200&h=630&fm=jpg&q=80&fit=crop"
+   }
+  },
+  {
+   "label": "LangChain、エージェントの作業の記録を評価するモデル raven-1 を公開。Opus 5.5 の9割の精度で、コストは約450分の1と説明",
+   "points": [
+    "数百万トークンにおよぶ作業の記録を読み、いくつもの評価の問いに一度に答える",
+    "答えの根拠になったメッセージやツール呼び出しの、正確な位置を返す",
+    "LangSmith の Online Evaluators に組み込み。OpenRouter でも使える。2026年12月31日まで無料"
+   ],
+   "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+   "lines": [
+    {
+     "say": "四本目は、ラングチェーンです。エージェントの作業の記録を評価する専用のモデル、「レイブン・ワン」を公開しました。",
+     "show": "4本目は、LangChain です。エージェントの作業の記録を評価する専用のモデル「raven-1」を公開しました。"
+    },
+    {
+     "say": "数百万トークンの長い記録も読めます。精度はクロード・オーパス・ごーてんごの九割で、コストは、およそ四百五十分の一だそうです。",
+     "show": "数百万トークンの長い記録も読めます。精度は Claude Opus 5.5 の9割で、コストは、およそ450分の1だそうです。"
+    }
+   ],
+   "details": [
+    "LangChain のブログ（12月16日付）によります。LangChain は、こうしたモデルを「トラジェクトリーモデル」と呼んでいます。社内のサンプルでは、最も長い記録は660万トークンでした。",
+    "LangSmith のメッセージ、OpenAI の Chat Completions と Responses、Anthropic の Messages、ATIF の形式を読めます。顧客の記録は学習に使っていないとのことです。",
+    "料金は、1リクエスト0.00075ドルと、入力100万トークンあたり0.0025ドル。20万トークンを超えた分は、通常の20%で計算します。図では、スコアは77.3、記録1,000件あたり1.14ドルです。"
+   ],
+   "link": {
+    "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "site": "LangChain",
+    "image": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b22180ea963d192e57cae9e_6b2217f9418ab06d41c33397_raven-1-cover.png"
+   }
+  },
+  {
+   "label": "ByteDance の TRAE、匿名で提供していたモデル Kuka-T の正体は Coze-2.2-Turbo と公表",
+   "points": [
+    "Kuka-T は、12月3日から TRAE の中で使えた、匿名のコーディング向けモデル",
+    "12月16日、TRAE が、Volcano Ark の Coze-2.2-Turbo だと明らかにした",
+    "Seed モデルが土台で、コーディングとエージェントの作業向けに調整。Volcano Ark に coze-2-2-turbo の ID で掲載"
+   ],
+   "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+   "lines": [
+    {
+     "say": "最後は、バイトダンスです。開発ツールのトレイで、名前を伏せて提供されていたモデル、「クカティー」の正体が、「コーズ・にーてんに・ターボ」だと公表されました。",
+     "show": "最後は、ByteDance です。開発ツールの TRAE で、名前を伏せて提供されていたモデル「Kuka-T」の正体が、「Coze-2.2-Turbo」だと公表されました。"
+    },
+    {
+     "say": "コーディングとエージェントの作業に向けて調整したモデルだそうです。",
+     "show": "コーディングとエージェントの作業に向けて調整したモデルだそうです。"
+    }
+   ],
+   "details": [
+    "Pandaily の記事（12月17日付）によります。記事は、中国のメディア IT Home の報道をもとにしています。",
+    "TRAE のすべての利用者が、2週間、無料で試せました。TRAE の文書によると、無料の期間は北京時間の12月17日12時までです。",
+    "IT Home によると、企業の本番での利用に向けたモデルで、データ分析、コードの開発、エージェントの作業、トークンの効率が上がったとされています。"
+   ],
+   "link": {
+    "url": "https://pandaily.com/bytedance-trae-kuka-t-volcano-ark-coze-2-2-turbo",
+    "title": "ByteDance's TRAE Reveals Anonymous Model Kuka-T Is Volcano Ark's Coze-2.2-Turbo",
+    "site": "Pandaily",
+    "image": "https://cms-image.pandaily.com/1/kuka_t_8c04ca0376.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、グーグルのジェミニ・ライブ・デュープレックス・ワン。聞きながら同時に話せる、音声モデルでした。",
+   "show": "夕方の注目は、Google の Gemini Live Duplex 1。聞きながら同時に話せる、音声モデルでした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-17",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 123.11,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.819,
+   "show": "おつかれさまです、AIテックラジオです。12月17日、木曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.069,
+   "end": 13.799,
+   "show": "夕方は、Google の新しい音声モデル Gemini Live Duplex 1 など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.849,
+   "end": 28.247,
+   "show": "まずは、Google です。リアルタイムで会話する音声モデルを2つ、公開しました。「Gemini Live Duplex 1」は、聞きながら同時に話せる、Google 初のモデルです。",
+   "part": 1
+  },
+  {
+   "start": 28.497,
+   "end": 34.737,
+   "show": "もう1つの「Gemini Live 1」は、70を超える言語に対応します。",
+   "part": 1
+  },
+  {
+   "start": 35.787,
+   "end": 49.547,
+   "show": "続いて、Meta です。画像を作る「Muse Image 2」と、動画を作る「Muse Video 2」を、開発者向けの API で使えるようにしました。",
+   "part": 2
+  },
+  {
+   "start": 49.797,
+   "end": 55.343,
+   "show": "動画は音つきで、4秒から30秒。手元の動画の続きを作ることもできます。",
+   "part": 2
+  },
+  {
+   "start": 56.393,
+   "end": 65.172,
+   "show": "3本目は、Perplexity です。チームを組んで Web を調べるモデル「Hydra 1 Flash」の重みを公開しました。",
+   "part": 3
+  },
+  {
+   "start": 65.422,
+   "end": 74.499,
+   "show": "複数のエージェントが、連絡を取りながら調べます。調査の評価では、Claude Opus 5.5 に並び、コストは5分の1未満だそうです。",
+   "part": 3
+  },
+  {
+   "start": 75.549,
+   "end": 83.816,
+   "show": "4本目は、LangChain です。エージェントの作業の記録を評価する専用のモデル「raven-1」を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 84.066,
+   "end": 92.877,
+   "show": "数百万トークンの長い記録も読めます。精度は Claude Opus 5.5 の9割で、コストは、およそ450分の1だそうです。",
+   "part": 4
+  },
+  {
+   "start": 93.927,
+   "end": 105.937,
+   "show": "最後は、ByteDance です。開発ツールの TRAE で、名前を伏せて提供されていたモデル「Kuka-T」の正体が、「Coze-2.2-Turbo」だと公表されました。",
+   "part": 5
+  },
+  {
+   "start": 106.187,
+   "end": 109.803,
+   "show": "コーディングとエージェントの作業に向けて調整したモデルだそうです。",
+   "part": 5
+  },
+  {
+   "start": 110.853,
+   "end": 117.925,
+   "show": "夕方の注目は、Google の Gemini Live Duplex 1。聞きながら同時に話せる、音声モデルでした。",
+   "part": 6
+  },
+  {
+   "start": 118.175,
+   "end": 121.055,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.849
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.849,
+   "end": 35.787
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.787,
+   "end": 56.393
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.393,
+   "end": 75.549
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 75.549,
+   "end": 93.927
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 93.927,
+   "end": 110.853
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 110.853,
+   "end": 123.105
+  }
+ ],
+ "made_at": "2026-12-17T16:24:40"
+}

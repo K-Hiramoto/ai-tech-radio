@@ -1,0 +1,312 @@
+{
+ "title": "Lumine 2、サイバーパンク2077をクリア",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月七日、月曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月7日、月曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、大作ゲームを最後まで遊びきるエーアイ、ルミネ・ツーの話など、五本お届けします。",
+   "show": "夕方は、大作ゲームを最後まで遊びきるAI、Lumine 2 の話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Lumine Research、画面を見て大作ゲームをクリアするAI「Lumine 2」を公開",
+   "points": [
+    "画面を見て、キーボードとマウスを操作するだけ。ゲームの内部には触れない",
+    "Cyberpunk 2077 を約24時間でエンディングまで進めたと報告",
+    "90億パラメータ。重み・データ・学習の手順を Apache 2.0 で公開"
+   ],
+   "url": "https://alphasignal.ai/paper/lumine-research-s-lumine-2-beats-cyberpunk-2077-faster-than-most-humans",
+   "lines": [
+    {
+     "say": "まずは、ルミネ・リサーチの、ゲームを遊ぶエーアイ、ルミネ・ツーです。画面を見て、キーボードとマウスを動かすだけで、サイバーパンク・にーぜろななななを、およそ二十四時間でクリアしたそうです。",
+     "show": "まずは、Lumine Research の、ゲームを遊ぶAI、Lumine 2 です。画面を見て、キーボードとマウスを動かすだけで、Cyberpunk 2077 を、およそ24時間でクリアしたそうです。"
+    },
+    {
+     "say": "九十億パラメータのモデルで、重みやデータは、アパッチ・にーてんぜろで公開されています。",
+     "show": "90億パラメータのモデルで、重みやデータは、Apache 2.0 で公開されています。"
+    }
+   ],
+   "details": [
+    "AlphaSignal の記事（12月7日）です。Lumine 2 は、Lumine Research のオープンソースのエージェントで、Qwen3.5-9B をもとにした90億パラメータのモデルです。720p の画面を1秒に5枚読み取り、OS のキーボードとマウスの操作として入力を送ります。ゲームのメモリや内部の API には触れず、ゲームのコードも書き換えません。",
+    "開発者の報告では、Cyberpunk 2077 で43のクエストを経てエンディングの1つに到達（記事の中で23.7時間と約24時間の2つの表記があります）。Marvel's Spider-Man 2 は、メインの33ミッションをすべて完了。学習に使っていない拡張版 Phantom Liberty も22.9時間で終えたとしています。いずれも開発者による数字で、第三者の検証はまだありません。",
+    "文脈は、前の版の3万2,000トークンから12万8,000トークンに広がりました。RTX 5090 1枚で、ゲームと同時に動きます。学習には134本のゲーム、約1万時間ぶんを使用。重み、データ、学習の手順、推論エンジンは Apache 2.0 で、8,788時間のデータセットは CC BY 4.0 で、Hugging Face に公開されています。記事によると、つまずきは、記憶や計画、何時間も前に覚えたルールのところに集まっていました。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/paper/lumine-research-s-lumine-2-beats-cyberpunk-2077-faster-than-most-humans",
+    "title": "Lumine Research's Lumine 2 Beats Cyberpunk 2077 Faster Than Most Humans",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/lumine-research-s-lumine-2-beats-cyberpunk-2077-faster-than-most-humans/v2/card.jpg"
+   }
+  },
+  {
+   "label": "ISTA の DASLab、Qwen4-35B を約15GBに圧縮。RTX 3060 で動く",
+   "points": [
+    "Qwen4-35B-A3B を、重み1つあたり2.75〜3.50ビットに量子化した GGUF を公開",
+    "15.54GB の版で、元のモデルの平均スコアの99.6%を保つと発表",
+    "RTX 3060（12GB）で動作。別に約41GBのテーブルのファイルが要る"
+   ],
+   "url": "https://alphasignal.ai/model/ista-s-daslab-squeezes-qwen4-35b-into-15-gb-running-on-a-300-gpu",
+   "lines": [
+    {
+     "say": "二本目は、研究室の、アイ・エス・ティー・エー・ダス・ラボです。アリババのクウェン・フォー・さんじゅうごビーを、およそ十五ギガバイトまで小さくしました。",
+     "show": "2本目は、研究室の、ISTA DASLab です。Alibaba の Qwen4-35B を、およそ15GBまで小さくしました。"
+    },
+    {
+     "say": "品質は、元の九十九・六パーセントを保ち、アール・ティー・エックス・さんぜんろくじゅうでも動く、と発表しています。",
+     "show": "品質は、元の99.6%を保ち、RTX 3060 でも動く、と発表しています。"
+    }
+   ],
+   "details": [
+    "AlphaSignal の記事（12月7日）です。ISTA の DASLab が、Alibaba の Qwen4-35B-A3B を量子化した GGUF 形式のファイルを、Hugging Face で公開しました。重み1つあたり2.75〜3.50ビットの版があり、テンソルごとにビット数を変える GSQ と RCO という手法を使っています。llama.cpp で動きます。",
+    "IQ3_XXS という版は、本体が15.54GB（平均で約3.25ビット）。3つのベンチマークの平均で、元の BF16 のモデルの99.6%のスコアを保つとしています。記事には、個々のベンチマークの名前や点数は書かれていません。",
+    "公開元の数字では、RTX 3060（VRAM 12GB）とメモリ16GBの構成で、約105万トークンの文脈いっぱいのとき毎秒約33トークン、約26万トークンのとき毎秒約47トークンで生成します。ただし、15.54GB には、別に読み込む約41GBの n-gram テーブルが含まれていません。速さは SSD や CPU にも左右され、第三者の検証はまだありません。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/model/ista-s-daslab-squeezes-qwen4-35b-into-15-gb-running-on-a-300-gpu",
+    "title": "ISTA's DASLab Squeezes Qwen4-35B Into 15 GB Running on a $300 GPU",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/ista-s-daslab-squeezes-qwen4-35b-into-15-gb-running-on-a-300-gpu/v2/card.jpg"
+   }
+  },
+  {
+   "label": "キオクシア、視覚AIの「どこを見て判断したか」をわかりやすくする技術",
+   "points": [
+    "高い認識の精度と、判断の根拠の説明しやすさを両立する技術を開発と発表",
+    "注目する場所を決める「アテンションヘッド」ごとに、役割を分担させる",
+    "論文が NeurIPS 2026 に採択。同社として初めて"
+   ],
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news041.html",
+   "lines": [
+    {
+     "say": "三本目は、キオクシアです。画像を見分けるエーアイが、どこに注目して判断したのかを、人が見てわかるようにする技術を開発した、と発表しました。",
+     "show": "3本目は、キオクシアです。画像を見分けるAIが、どこに注目して判断したのかを、人が見てわかるようにする技術を開発した、と発表しました。"
+    },
+    {
+     "say": "論文は、国際学会のニューリップスに採択され、十二月八日に、シドニーで発表する予定です。",
+     "show": "論文は、国際学会の NeurIPS に採択され、12月8日に、シドニーで発表する予定です。"
+    }
+   ],
+   "details": [
+    "EE Times Japan の記事（12月7日）です。キオクシアは12月4日、高い精度の視覚認識と、AIの判断の根拠を人が理解できる「説明可能性」を両立する、「視野特化型視覚AIモデル技術」を開発したと発表しました。",
+    "これまでの技術では、注目する場所を決める複数の「アテンションヘッド」のそれぞれの役割がはっきりせず、AIが何に注目して判断したのかを読み取りにくい、という課題がありました。同社は、ヘッドごとに注目する領域を多様にし、専門化させる独自の最適化の技術を開発。それぞれが別の対象や特徴を分担してとらえるので、複雑な対象を見分けられ、注目した場所も直感的に見えるようになる、としています。",
+    "関連する論文は、AI・機械学習の国際学会 NeurIPS 2026 に採択されました。同社の論文が採択されるのは初めてです。12月8日（現地時間）に、オーストラリアのシドニーで成果を発表する予定です。記事には、精度などの具体的な数字は書かれていません。"
+   ],
+   "link": {
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news041.html",
+    "title": "キオクシア AIの高精度視覚認識と説明可能性を両立する新技術：NeurIPS 2026に論文初採択",
+    "site": "EE Times Japan",
+    "image": "https://image.itmedia.co.jp/ee/articles/2612/07/cover_news041.jpg"
+   }
+  },
+  {
+   "label": "ETH Zurich など、関係者の意見書から交渉の合意点を計算する手法",
+   "points": [
+    "文章で書かれた立場を数字に直し、つり合った合意が成り立つかを確かめる",
+    "鶏肉の食中毒菌の基準づくりで検証。84の選好のうち75を自動で抽出",
+    "GPT-5.5 のエージェント4体の交渉は、28回のうち13回で合意点に到達"
+   ],
+   "url": "https://alphasignal.ai/paper/eth-zurich-turns-stakeholder-position-papers-into-ai-bargaining-models",
+   "lines": [
+    {
+     "say": "四本目は、イー・ティー・エイチ・チューリッヒなどの研究です。立場のちがう関係者の意見書から、交渉の落としどころを計算する手法を示しました。",
+     "show": "4本目は、ETH Zurich などの研究です。立場のちがう関係者の意見書から、交渉の落としどころを計算する手法を示しました。"
+    },
+    {
+     "say": "エーアイのエージェント四体に交渉させると、二十八回のうち十三回で、理論上の合意点に達したそうです。",
+     "show": "AIのエージェント4体に交渉させると、28回のうち13回で、理論上の合意点に達したそうです。"
+    }
+   ],
+   "details": [
+    "AlphaSignal の記事（12月7日）です。ETH Zurich と、ドイツ連邦リスク評価研究所（BfR）の研究者による arXiv の論文を紹介しています。文章で書かれた関係者の立場を、数字で表した効用に直し、つり合った合意が数学的に成り立つかを確かめ、行きづまりを解くのに必要な最小の変更を見積もる、という流れです。合意点の基準には、ナッシュ交渉解を使います。",
+    "題材は、鶏肉のカンピロバクターについての微生物の基準です。関係者は、対面のセミナーですでに合意に達していました。自動の抽出で、参加者の84の選好のうち75を取り出せました。ところが、記録された選好からは、成り立つナッシュ交渉解が見つからず、実際の合意と、表明された選好が食いちがっていることがわかったといいます。",
+    "OpenAI Agents SDK で作った GPT-5.5 のエージェント4体による実験では、選好を最小限だけ調整したあと、28回のうち13回でナッシュ交渉解に達しました。失敗した回の原因は、相手の情報が足りないことではなく、進行役の影響や、連合ができたことにあったとしています。検証は、この1つの事例だけです。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/paper/eth-zurich-turns-stakeholder-position-papers-into-ai-bargaining-models",
+    "title": "ETH Zurich Turns Stakeholder Position Papers Into AI Bargaining Models",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/eth-zurich-turns-stakeholder-position-papers-into-ai-bargaining-models/v2/card.jpg"
+   }
+  },
+  {
+   "label": "東京科学大学、言葉だけから「においの地図」を作る手法",
+   "points": [
+    "GPT-4o-mini が書いたにおいの説明文を、ベクトルにして2次元の地図に並べる",
+    "分子の構造や、物理的な測定のデータは使わない",
+    "人の評価との相関は最高で0.345。人のパネルにはまだ届かない"
+   ],
+   "url": "https://alphasignal.ai/paper/gpt-4o-mini-now-maps-human-smell-perception-using-only-words",
+   "lines": [
+    {
+     "say": "最後は、東京科学大学の研究です。ジーピーティー・フォーオー・ミニに、においを言葉で説明させ、その文章だけから、においの地図を作りました。",
+     "show": "最後は、東京科学大学の研究です。GPT-4o-mini に、においを言葉で説明させ、その文章だけから、においの地図を作りました。"
+    },
+    {
+     "say": "分子の構造は使っていません。ただ、精度は、人の評価にはまだ届かない、としています。",
+     "show": "分子の構造は使っていません。ただ、精度は、人の評価にはまだ届かない、としています。"
+    }
+   ],
+   "details": [
+    "AlphaSignal の記事（12月6日）です。東京科学大学（Institute of Science Tokyo）の研究者による arXiv のプレプリントを紹介しています。GPT-4o-mini が、においの名前について言葉の説明を書き、その説明を文のベクトルにして、2次元の「においの地図」に並べる手法です。ねらいは、においを使うバーチャルリアリティや、香りづくりの自動化だとしています。",
+    "分子の構造や、物理的な測定のデータは使いません。評価には、1985年の Dravnieks のにおいのアトラスを使いました。160種類のにおい物質を、120人のパネルが146の表現で評価したデータです。",
+    "3つの方法を比べ、説明の下書きと、感覚の評価を、2つのエージェントで分担する OptGenSE が、人のデータとの相関（マンテル相関）0.345で最も良い結果でした。記事によると、コードやモデルは公開されておらず、主な結果は GPT-4o-mini だけのもの。性能は、人のパネルを大きく下回っています。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/paper/gpt-4o-mini-now-maps-human-smell-perception-using-only-words",
+    "title": "GPT-4o-mini Now Maps Human Smell Perception Using Only Words",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/gpt-4o-mini-now-maps-human-smell-perception-using-only-words/v2/card.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、ルミネ・ツー。画面を見るだけで、大作ゲームを最後まで進めるエーアイが、オープンに公開された、という話です。",
+   "show": "夕方の注目は、Lumine 2。画面を見るだけで、大作ゲームを最後まで進めるAIが、オープンに公開された、という話です。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-07",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 124.44,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.456,
+   "show": "おつかれさまです、AIテックラジオです。12月7日、月曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.706,
+   "end": 13.234,
+   "show": "夕方は、大作ゲームを最後まで遊びきるAI、Lumine 2 の話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.284,
+   "end": 26.615,
+   "show": "まずは、Lumine Research の、ゲームを遊ぶAI、Lumine 2 です。画面を見て、キーボードとマウスを動かすだけで、Cyberpunk 2077 を、およそ24時間でクリアしたそうです。",
+   "part": 1
+  },
+  {
+   "start": 26.865,
+   "end": 32.582,
+   "show": "90億パラメータのモデルで、重みやデータは、Apache 2.0 で公開されています。",
+   "part": 1
+  },
+  {
+   "start": 33.632,
+   "end": 45.419,
+   "show": "2本目は、研究室の、ISTA DASLab です。Alibaba の Qwen4-35B を、およそ15GBまで小さくしました。",
+   "part": 2
+  },
+  {
+   "start": 45.669,
+   "end": 54.906,
+   "show": "品質は、元の99.6%を保ち、RTX 3060 でも動く、と発表しています。",
+   "part": 2
+  },
+  {
+   "start": 55.956,
+   "end": 66.313,
+   "show": "3本目は、キオクシアです。画像を見分けるAIが、どこに注目して判断したのかを、人が見てわかるようにする技術を開発した、と発表しました。",
+   "part": 3
+  },
+  {
+   "start": 66.563,
+   "end": 73.614,
+   "show": "論文は、国際学会の NeurIPS に採択され、12月8日に、シドニーで発表する予定です。",
+   "part": 3
+  },
+  {
+   "start": 74.664,
+   "end": 83.784,
+   "show": "4本目は、ETH Zurich などの研究です。立場のちがう関係者の意見書から、交渉の落としどころを計算する手法を示しました。",
+   "part": 4
+  },
+  {
+   "start": 84.034,
+   "end": 91.085,
+   "show": "AIのエージェント4体に交渉させると、28回のうち13回で、理論上の合意点に達したそうです。",
+   "part": 4
+  },
+  {
+   "start": 92.135,
+   "end": 102.204,
+   "show": "最後は、東京科学大学の研究です。GPT-4o-mini に、においを言葉で説明させ、その文章だけから、においの地図を作りました。",
+   "part": 5
+  },
+  {
+   "start": 102.454,
+   "end": 108.939,
+   "show": "分子の構造は使っていません。ただ、精度は、人の評価にはまだ届かない、としています。",
+   "part": 5
+  },
+  {
+   "start": 109.989,
+   "end": 119.259,
+   "show": "夕方の注目は、Lumine 2。画面を見るだけで、大作ゲームを最後まで進めるAIが、オープンに公開された、という話です。",
+   "part": 6
+  },
+  {
+   "start": 119.509,
+   "end": 122.389,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.284
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.284,
+   "end": 33.632
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.632,
+   "end": 55.956
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 55.956,
+   "end": 74.664
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 74.664,
+   "end": 92.135
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 92.135,
+   "end": 109.989
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.989,
+   "end": 124.439
+  }
+ ],
+ "made_at": "2026-12-07T16:31:10"
+}

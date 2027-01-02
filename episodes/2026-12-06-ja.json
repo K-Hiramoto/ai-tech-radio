@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-06",
+ "title": "OpenBMB、手元で動く MiniCPM5 を公開",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月六日、日曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月6日、日曜日の朝です。"
+  },
+  {
+   "say": "今日は、オープン・ビーエムビーが、小さくても賢いモデル、ミニ・シーピーエム・ファイブを公開した話など、四本お届けします。",
+   "show": "今日は、OpenBMBが、小さくても賢いモデル「MiniCPM5」を公開した話など、4本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenBMB、動かすのは約25億パラメータの MiniCPM5-15B-A2.5B を Apache 2.0 で公開",
+   "points": [
+    "全体は150億パラメータ。トークンごとに働くのは約25億（OpenBMB の表記）",
+    "Artificial Analysis の指標で11点。働くパラメータが40億未満のオープンなモデルで首位",
+    "文字だけを扱う推論モデル。文脈は約52万トークン、ライセンスは Apache 2.0"
+   ],
+   "url": "https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters",
+   "lines": [
+    {
+     "say": "まずは、オープン・ビーエムビーです。新しいオープンなモデル、ミニ・シーピーエム・ファイブを公開しました。全体は百五十億パラメータですが、一度に働くのは、およそ二十五億だけです。",
+     "show": "まずは、OpenBMBです。新しいオープンなモデル「MiniCPM5-15B-A2.5B」を公開しました。全体は150億パラメータですが、一度に働くのは、およそ25億だけです。"
+    },
+    {
+     "say": "外部の評価では、働くパラメータが四十億未満のオープンなモデルの中で、首位の成績だそうです。ライセンスは、アパッチ・にーてんぜろです。",
+     "show": "外部の評価では、働くパラメータが40億未満のオープンなモデルの中で、首位の成績だそうです。ライセンスは、Apache 2.0です。"
+    }
+   ],
+   "details": [
+    "AlphaSignal が伝えました。OpenBMB は、清華大学の自然言語処理のグループと ModelBest が立ち上げた組織です。MiniCPM5-15B-A2.5B は、エキスパートの一部だけを働かせる、疎な MoE の推論モデルで、保存されているパラメータは150億。OpenBMB は働くパラメータを25億と表記し、Artificial Analysis は、1トークンあたり約28億と見積もっています。",
+    "Artificial Analysis の Intelligence Index v5.0.2 で11点。働くパラメータが40億未満のオープンなモデルで、最も高い点です。OpenBMB 自身は、SWE-Bench Pro 52.2、Terminal-Bench 50.2、AIME 2026 95.8 と発表しています。一方、Artificial Analysis が測った Terminal-Bench 4.1 は0.0%で、記事は、版や測り方が違うので直接は比べられないとしています。",
+    "扱うのは文字だけで、文脈は524,288トークン。ライセンスは Apache 2.0 です。学習の途中の段階のものや、先読み用の小さなモデルも合わせて公開されました。vLLM、SGLang、llama.cpp で動かせます。iOS のデモは、実行時に約9GBのメモリを使うとのことです。答えの最初のトークンが出るまでに、OpenBMB のエンドポイントで28秒かかる、という注意点も挙げられています。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters",
+    "title": "OpenBMB's MiniCPM5 Tops All Open Models Running Under 4B Active Parameters",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters/v2/card.jpg"
+   }
+  },
+  {
+   "label": "Sakana AI、グラフを扱うニューラルネットを1つの枠組みにまとめる HilbNets",
+   "points": [
+    "グラフ畳み込みなど、4種類のネットワークを、同じ枠組みの特別な場合として説明",
+    "「そろえてから比べる」。となりの信号を、学習した変換でそろえてから比べる",
+    "PyTorch のコードを MIT ライセンスで公開。論文は NeurIPS 2026 の Spotlight"
+   ],
+   "url": "https://alphasignal.ai/news/sakana-ai-s-hilbnets-unify-every-major-graph-neural-network-under-one-framework",
+   "lines": [
+    {
+     "say": "続いて、サカナ・エーアイです。グラフを扱うニューラルネットを、ひとつの数学の枠組みにまとめる、ヒルブ・ネッツを発表しました。",
+     "show": "続いて、Sakana AIです。グラフを扱うニューラルネットを、1つの数学の枠組みにまとめる「HilbNets」を発表しました。"
+    },
+    {
+     "say": "となりどうしの信号を、そろえてから比べる、という考え方です。コードは、エムアイティー・ライセンスで公開されています。",
+     "show": "となりどうしの信号を、そろえてから比べる、という考え方です。コードは、MITライセンスで公開されています。"
+    }
+   ],
+   "details": [
+    "AlphaSignal が伝えました。論文の題は「Consistent Geometric Deep Learning via Hilbert Bundles and Cellular Sheaves」で、NeurIPS 2026 の Spotlight です。グラフ畳み込み、層（sheaf）、ゲージ同変、時空間グラフの各ネットワークが、ノードに置く空間と、信号を運ぶ変換の選び方によって、同じ枠組みの特別な場合として現れます。",
+    "ノードは、ベクトルだけでなく、関数や分布の空間をまるごと持てます。となりの信号は、学習した「平行移動」でそろえてから比べます。交通の予測（METR-LA）では、変換の部分だけを替えて比べ、60分先の誤差が、ふつうのグラフ畳み込みの4.608から、3.938（mph）まで下がりました。",
+    "PyTorch のコードと、論文の表や図を再現するスクリプトが、MIT ライセンスで公開されています。ただし、約470万パラメータの STAEformer のほうが精度は高く、著者たちは、予測で最高の性能だとは主張していません。理論が前提とする条件と、実際の道路網は違う、という注意点もあります。"
+   ],
+   "link": {
+    "url": "https://alphasignal.ai/news/sakana-ai-s-hilbnets-unify-every-major-graph-neural-network-under-one-framework",
+    "title": "Sakana AI's HilbNets Unify Every Major Graph Neural Network Under One Framework",
+    "site": "AlphaSignal",
+    "image": "https://alphasignal.ai/api/news/preview/sakana-ai-s-hilbnets-unify-every-major-graph-neural-network-under-one-framework/v2/card.jpg"
+   }
+  },
+  {
+   "label": "Apple の研究者、画像と文の「理解」と「生成」を1つの表現で学ぶ CoRe",
+   "points": [
+    "画像と文それぞれに1つの表現。理解にも、生成にも、同じ表現を使う",
+    "3億8,300万パラメータ。学習済みの言語モデルや VAE を使わず、ゼロから学習",
+    "理解だけを学ばせた場合より、ImageNet の精度も、画像生成の指標も良い"
+   ],
+   "url": "https://arxiv.org/pdf/2611.31397",
+   "lines": [
+    {
+     "say": "三本目は、アップルの研究です。画像と文を、理解することと、作ること。その両方を、ひとつの表現で学ぶモデル、コアの論文が公開されました。",
+     "show": "3本目は、Appleの研究です。画像と文を、理解することと、作ること。その両方を、1つの表現で学ぶモデル「CoRe」の論文が公開されました。"
+    },
+    {
+     "say": "モデルは、三億八千三百万パラメータ。理解だけを学ばせた場合よりも、理解の成績が少し上がったそうです。",
+     "show": "モデルは、3億8,300万パラメータ。理解だけを学ばせた場合よりも、理解の成績が少し上がったそうです。"
+    }
+   ],
+   "details": [
+    "論文の題は「CoRe: Jointly Learning Contextual Representations for Understanding and Generation」。著者は、Apple の研究者たちと、Apple でのインターン中にこの研究を行ったイリノイ大学（UIUC）の学生です。画像と文のそれぞれに1つの表現を学び、それを、理解のために読み、もう一方を生成する条件にし、自分自身を生成する場としても使います。",
+    "モデルは3億8,300万パラメータで、CC12M というデータで学習。推論のときに、学習済みの言語モデルも、テキストエンコーダーも、VAE も使いません。",
+    "ImageNet のゼロショットの精度は50.63%で、対照学習だけの場合は49.51%。文から画像を作る課題では、COCO-30K の FID が10.10で、比較対象の12.44より良い値です。著者たちは、小さな規模の、条件をそろえた研究だとしていて、数を数える指示や位置の指示は苦手で、指示への従い方は、学習済みの言語エンコーダーを使うシステムに及ばないとも書いています。"
+   ],
+   "link": {
+    "url": "https://arxiv.org/pdf/2611.31397",
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "site": "arXiv"
+   }
+  },
+  {
+   "label": "香港中文大と IBM Research の論文、無害な「ステアリング」がAIの安全性を下げると報告",
+   "points": [
+    "無害なデータで作ったステアリングでも、有害な依頼に応じる率が上がる",
+    "Llama-3 で、有害な依頼への成功率が2%から38.5%に",
+    "有害な例も混ぜて作る対策 STEER-BIND で、36%から5%に。予備的な結果"
+   ],
+   "url": "https://arxiv.org/html/2602.04896",
+   "lines": [
+    {
+     "say": "最後は、エーアイの安全性の研究です。モデルの内部の状態に手を加えて、ふるまいを調整する、ステアリングという方法。無害な目的で使っても、安全性が下がることがある、という論文です。",
+     "show": "最後は、AIの安全性の研究です。モデルの内部の状態に手を加えて、ふるまいを調整する「ステアリング」という方法。無害な目的で使っても、安全性が下がることがある、という論文です。"
+    },
+    {
+     "say": "香港中文大学と、アイビーエム・リサーチの研究者によるもので、あるモデルでは、有害な依頼に応じる割合が、二パーセントから、三十八・五パーセントに上がったそうです。",
+     "show": "香港中文大学と、IBM Researchの研究者によるもので、あるモデルでは、有害な依頼に応じる割合が、2%から、38.5%に上がったそうです。"
+    }
+   ],
+   "details": [
+    "論文の題は「Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models」。2026年2月6日付のプレプリントです。試したのは、無害な依頼を断りにくくするステアリングと、JSON の出力を整えるステアリングの2つ。どちらも、無害なデータだけで作ったものです。",
+    "400件の有害な依頼（HarmBench）で、Llama-3-8B-Instruct は、断りにくくするステアリングにより、成功率が2%から38.5%に。Llama-2-7B-Chat は、JSON のステアリングで、0%から11.5%に上がりました。既存の攻撃と組み合わせると、Llama-2 で77%から94.25%になるなど、攻撃の効き目も強まっています。",
+    "対策として、ステアリングを作るときに有害な例も混ぜる STEER-BIND を提案。Llama-3 で、36%を5%に下げましたが、著者たちは予備的な結果だとしています。判定は自動の分類器によるもので、一部の実験は50件と小さい、という限界もあります。"
+   ],
+   "link": {
+    "url": "https://arxiv.org/html/2602.04896",
+    "title": "Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models",
+    "site": "arXiv"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、オープン・ビーエムビーのミニ・シーピーエム・ファイブ。働く部分を小さくおさえたモデルが、自由なライセンスで公開されました。",
+   "show": "今日の注目は、OpenBMBのMiniCPM5。働く部分を小さくおさえたモデルが、自由なライセンスで公開されました。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 119.16,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.296,
+   "show": "おはようございます、AIテックラジオです。12月6日、日曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.546,
+   "end": 15.826,
+   "show": "今日は、OpenBMBが、小さくても賢いモデル「MiniCPM5」を公開した話など、4本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 16.876,
+   "end": 30.305,
+   "show": "まずは、OpenBMBです。新しいオープンなモデル「MiniCPM5-15B-A2.5B」を公開しました。全体は150億パラメータですが、一度に働くのは、およそ25億だけです。",
+   "part": 1
+  },
+  {
+   "start": 30.555,
+   "end": 39.857,
+   "show": "外部の評価では、働くパラメータが40億未満のオープンなモデルの中で、首位の成績だそうです。ライセンスは、Apache 2.0です。",
+   "part": 1
+  },
+  {
+   "start": 40.907,
+   "end": 49.28,
+   "show": "続いて、Sakana AIです。グラフを扱うニューラルネットを、1つの数学の枠組みにまとめる「HilbNets」を発表しました。",
+   "part": 2
+  },
+  {
+   "start": 49.53,
+   "end": 57.306,
+   "show": "となりどうしの信号を、そろえてから比べる、という考え方です。コードは、MITライセンスで公開されています。",
+   "part": 2
+  },
+  {
+   "start": 58.356,
+   "end": 69.385,
+   "show": "3本目は、Appleの研究です。画像と文を、理解することと、作ること。その両方を、1つの表現で学ぶモデル「CoRe」の論文が公開されました。",
+   "part": 3
+  },
+  {
+   "start": 69.635,
+   "end": 77.251,
+   "show": "モデルは、3億8,300万パラメータ。理解だけを学ばせた場合よりも、理解の成績が少し上がったそうです。",
+   "part": 3
+  },
+  {
+   "start": 78.301,
+   "end": 91.752,
+   "show": "最後は、AIの安全性の研究です。モデルの内部の状態に手を加えて、ふるまいを調整する「ステアリング」という方法。無害な目的で使っても、安全性が下がることがある、という論文です。",
+   "part": 4
+  },
+  {
+   "start": 92.002,
+   "end": 104.002,
+   "show": "香港中文大学と、IBM Researchの研究者によるもので、あるモデルでは、有害な依頼に応じる割合が、2%から、38.5%に上がったそうです。",
+   "part": 4
+  },
+  {
+   "start": 105.052,
+   "end": 114.727,
+   "show": "今日の注目は、OpenBMBのMiniCPM5。働く部分を小さくおさえたモデルが、自由なライセンスで公開されました。",
+   "part": 5
+  },
+  {
+   "start": 114.977,
+   "end": 117.11,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.876
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.876,
+   "end": 40.907
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 40.907,
+   "end": 58.356
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 58.356,
+   "end": 78.301
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 78.301,
+   "end": 105.052
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 105.052,
+   "end": 119.16
+  }
+ ],
+ "made_at": "2026-12-06T08:37:46"
+}

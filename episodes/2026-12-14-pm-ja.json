@@ -1,0 +1,312 @@
+{
+ "title": "韓国、無料の国産AIサービスを15日に開始",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十四日、月曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月14日、月曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、韓国政府の無料のエーアイサービスなど、五本お届けします。",
+   "show": "夕方は、韓国政府の無料の AI サービスなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "韓国政府、国産モデルを使う無料のAIサービス「AI for All」を15日に開始",
+   "points": [
+    "韓国の科学技術情報通信部が、SKテレコム、KT、カカオとともに、無料のAIサービス「AI for All」の詳細を発表",
+    "提供は15日の午前10時から。アプリ、Web、電話、メッセンジャーなどで使える",
+    "12月15日から30日までの16日間は公開の試験期間。正確さ、偏り、安全性について意見を集める"
+   ],
+   "url": "https://www.thedailystar.net/business/news/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-4360526",
+   "lines": [
+    {
+     "say": "まずは、韓国です。政府が、国産のエーアイモデルを使った無料のサービス、「エーアイ・フォー・オール」を、あす十五日に始めると発表しました。",
+     "show": "まずは、韓国です。政府が、国産の AI モデルを使った無料のサービス「AI for All」を、あす15日に始めると発表しました。"
+    },
+    {
+     "say": "エスケー・テレコム、ケーティー、カカオの三社と一緒に提供し、公共サービスの申請にもつながるそうです。",
+     "show": "SKテレコム、KT、カカオの3社と一緒に提供し、公共サービスの申請にもつながるそうです。"
+    }
+   ],
+   "details": [
+    "ロイターの記事（The Daily Star 掲載、12月14日付）です。ChatGPT など海外のサービスに代わる国産の選択肢という位置づけで、株価などのリアルタイムの情報、場所に応じたおすすめ、公共サービスの給付を探して申請する機能があるとしています。",
+    "SKテレコムのエージェントは、利用者の承認と本人確認のうえで、電話をかける、公的な証明書を取る、高速鉄道の切符を予約するといったことができます。カカオのサービスは自社の Kanana と LG AI Research の EXAONE を使い、KT は不動産、金融、福祉など7つの分野のエージェントを用意します。",
+    "裵慶勲（ペ・ギョンフン）科学技術情報通信相は今月、有料の海外サービスの9割近い性能に達したと述べましたが、比べた相手や基準は示していません。記事によると、Artificial Analysis の指数では、もとになるモデルは8〜11点、首位の Anthropic のモデルは65点です。"
+   ],
+   "link": {
+    "url": "https://www.thedailystar.net/business/news/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-4360526",
+    "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+    "site": "The Daily Star",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2025/06/22/ai_0.jpg"
+   }
+  },
+  {
+   "label": "国連の科学パネル、子どもへのAIのリスクを10の分野にまとめた報告書を公表",
+   "points": [
+    "国連の科学パネルが、AIが子どもに与えうる害を10の分野に整理した報告書を、日曜日に公表",
+    "プライバシーの侵害、性的搾取、やめられない使い方、チャットボットへの感情的な依存、教育への害、商業的な搾取などを挙げる",
+    "拘束力のあるルールは提案せず、加盟国が採り入れられる枠組みを示した"
+   ],
+   "url": "https://insideai.news/news/ai-policy-and-regulation/un-ai-child-safety-report/17063/",
+   "lines": [
+    {
+     "say": "続いて、国連です。科学パネルが、エーアイが子どもに与えうるリスクを、十の分野にまとめた報告書を公表しました。",
+     "show": "続いて、国連です。科学パネルが、AI が子どもに与えうるリスクを、10の分野にまとめた報告書を公表しました。"
+    },
+    {
+     "say": "プライバシーの侵害や、チャットボットへの感情的な依存などを挙げていて、今の安全策はエスエヌエス向けで、エーアイには合っていないとしています。",
+     "show": "プライバシーの侵害や、チャットボットへの感情的な依存などを挙げていて、今の安全策は SNS 向けで、AI には合っていないとしています。"
+    }
+   ],
+   "details": [
+    "Inside AI の記事（12月14日付）です。パネルは、子ども向けの AI の安全規制の手がかりにするために集められたもので、AI は医療、娯楽、教育など、これまでのどの技術よりも子どもの生活の広い部分に届いているとしています。",
+    "記事が挙げる数字では、米国の10代の約64%がチャットボットを使っていて（Pew Research Center）、欧州と中南米の9〜16歳の約70%が生成AIを使ったことがあります。米国の10代の70%以上が AI コンパニオンを使ったことがあるそうです。",
+    "報告書は、AI が「利用の広がりだけでなく、子どもにとって意味のある恩恵」をもたらすことを求めています。記事は、パネルのメンバーとしてソニア・リビングストン氏の名前を挙げています。"
+   ],
+   "link": {
+    "url": "https://insideai.news/news/ai-policy-and-regulation/un-ai-child-safety-report/17063/",
+    "title": "UN Panel Flags 10 AI Risks to Children in New Report",
+    "site": "Inside AI",
+    "image": "https://insideai.news/wp-content/uploads/2026/12/2026-12-14-10-07-00-social.webp"
+   }
+  },
+  {
+   "label": "Mozilla、OpenAI の GPT-6 Cyber で Firefox のバグを約3週間に146件発見",
+   "points": [
+    "Mozilla は、GPT-6 Cyber を使った約3週間の試験で、今の Firefox のコードから146件のバグを見つけた",
+    "146件のうち17件は深刻度が「高」",
+    "見つけた内容は、Firefox を実際にクラッシュさせるテストなどで確かめ、別のエージェントと人のエンジニアが点検する"
+   ],
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+   "lines": [
+    {
+     "say": "三本目は、モジラです。オープン・エーアイのセキュリティ向けモデル、ジーピーティー・シックス・サイバーを使い、ファイアフォックスのバグを、およそ三週間で百四十六件見つけたそうです。",
+     "show": "3本目は、Mozilla です。OpenAI のセキュリティ向けモデル GPT-6 Cyber を使い、Firefox のバグを、およそ3週間で146件見つけたそうです。"
+    },
+    {
+     "say": "このうち十七件は、深刻度が高いものでした。",
+     "show": "このうち17件は、深刻度が高いものでした。"
+    }
+   ],
+   "details": [
+    "OpenAI が12月11日付で公開した導入事例です。Mozilla は、Codex SDK を薄い Python のプログラムで包んだエージェントの仕組みを作り、対象ごとに、Firefox のソースコードとファジングの道具を入れた仮想マシンで動かしています。",
+    "2023年に直した深刻度の高いバグをもとに198の対象を作って似たバグを探す調査では、新しいバグが14件見つかり、うち3件は深刻度が高いものでした。",
+    "仕組みは修正案とテストケースも作り、ブラウザのエンジニアが評価して、別のエンジニアが修正を点検します。Mozilla のブライアン・グリンステッド氏は、2025年のおよそ8倍のバグを見つけていると述べています。"
+   ],
+   "link": {
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "site": "OpenAI",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
+   }
+  },
+  {
+   "label": "米 NIST、AIリスク管理の枠組みの改訂版「SI RMF 2.0」の草案を公開。意見を募集",
+   "points": [
+    "2023年の AI Risk Management Framework 1.0 の後継となる草案。組織が任意で使う指針",
+    "全体の構成は変えず、エージェント型や生成型など、変わっていく仕組みへの対応を加えた",
+    "意見の募集は60日間で、2027年2月8日まで"
+   ],
+   "url": "https://www.nist.gov/node/1914251",
+   "lines": [
+    {
+     "say": "四本目は、アメリカのニストです。エーアイのリスク管理の枠組みを改訂する草案を公開し、意見を募集しています。",
+     "show": "4本目は、アメリカの NIST です。AI のリスク管理の枠組みを改訂する草案を公開し、意見を募集しています。"
+    },
+    {
+     "say": "全体の構成はそのままで、エージェント型のエーアイなどへの対応を加えました。募集は、来年二月八日までです。",
+     "show": "全体の構成はそのままで、エージェント型の AI などへの対応を加えました。募集は、来年2月8日までです。"
+    }
+   ],
+   "details": [
+    "NIST の12月9日付の発表です。草案の名前は Super Intelligence Risk Management Framework（SI RMF 2.0）。NIST は、大統領令14434に従い、発表の中で「artificial intelligence」の代わりに「super intelligence」という言葉を使うとしています。",
+    "1.0 と互換性があり、今の利用者は大きな変更をしなくてよいとしています。4つの中核の機能と72のサブカテゴリーは 1.0 のままです。",
+    "3年あまりの利用者の意見と、2025年のホワイトハウスの AI Action Plan を受けた改訂で、読みやすく使いやすくしたとしています。12月15日には、公開のウェビナーが開かれます。"
+   ],
+   "link": {
+    "url": "https://www.nist.gov/node/1914251",
+    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "site": "NIST",
+    "image": "https://www.nist.gov/themes/custom/nist_www/img/homepage/nist_mark.png"
+   }
+  },
+  {
+   "label": "Google、TensorFlow 2.22 を公開。今後はセキュリティと重大なバグの修正が中心に",
+   "points": [
+    "TensorFlow 2.22 は、Python 3.14 への対応や、NVIDIA 向けの tensorflow-cuda13 パッケージなどを含む",
+    "今後の TensorFlow は、セキュリティの修正、重大なバグの修正、依存するソフトの更新に力を絞る",
+    "新しい生成AIの開発には Keras 3、JAX、TorchTPU を、端末の上で動かす機械学習には LiteRT を勧めている"
+   ],
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "lines": [
+    {
+     "say": "最後は、グーグルです。機械学習のフレームワーク、テンソルフローの、バージョン二・二二を公開しました。",
+     "show": "最後は、Google です。機械学習のフレームワーク TensorFlow の、バージョン2.22を公開しました。"
+    },
+    {
+     "say": "今後は、セキュリティや重大なバグの修正に力を絞るとしていて、新しい生成エーアイの開発には、ケラス・スリーやジャックスなどを勧めています。",
+     "show": "今後は、セキュリティや重大なバグの修正に力を絞るとしていて、新しい生成 AI の開発には、Keras 3 や JAX などを勧めています。"
+    }
+   ],
+   "details": [
+    "Google for Developers Blog の12月9日付の記事です。2.22 には、cuDNN 9.10 / 9.12 への更新と、Intel oneDNN v3.14.1 も含まれます。",
+    "今後も、必要に応じてマイナーリリースやパッチリリースを出し、新しい Python のバージョンにも対応するとしています。オープンソースのコミュニティからの重大なバグの修正も、引き続き受け付けます。",
+    "記事は、本番環境で使っている人のために、TensorFlow は安定性を提供し続けるとしています。TensorFlow Lite の代わりには LiteRT を使うよう案内しています。"
+   ],
+   "link": {
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "title": "What's new in TensorFlow 2.22",
+    "site": "Google for Developers Blog",
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、韓国。国産モデルを使った無料のエーアイサービスを、あすから始める、という発表でした。",
+   "show": "夕方の注目は、韓国。国産モデルを使った無料の AI サービスを、あすから始める、という発表でした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-14",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 114.97,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.701,
+   "show": "おつかれさまです、AIテックラジオです。12月14日、月曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.951,
+   "end": 11.922,
+   "show": "夕方は、韓国政府の無料の AI サービスなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 12.972,
+   "end": 23.863,
+   "show": "まずは、韓国です。政府が、国産の AI モデルを使った無料のサービス「AI for All」を、あす15日に始めると発表しました。",
+   "part": 1
+  },
+  {
+   "start": 24.113,
+   "end": 31.131,
+   "show": "SKテレコム、KT、カカオの3社と一緒に提供し、公共サービスの申請にもつながるそうです。",
+   "part": 1
+  },
+  {
+   "start": 32.181,
+   "end": 40.373,
+   "show": "続いて、国連です。科学パネルが、AI が子どもに与えうるリスクを、10の分野にまとめた報告書を公表しました。",
+   "part": 2
+  },
+  {
+   "start": 40.623,
+   "end": 49.722,
+   "show": "プライバシーの侵害や、チャットボットへの感情的な依存などを挙げていて、今の安全策は SNS 向けで、AI には合っていないとしています。",
+   "part": 2
+  },
+  {
+   "start": 50.772,
+   "end": 62.399,
+   "show": "3本目は、Mozilla です。OpenAI のセキュリティ向けモデル GPT-6 Cyber を使い、Firefox のバグを、およそ3週間で146件見つけたそうです。",
+   "part": 3
+  },
+  {
+   "start": 62.649,
+   "end": 65.945,
+   "show": "このうち17件は、深刻度が高いものでした。",
+   "part": 3
+  },
+  {
+   "start": 66.995,
+   "end": 74.909,
+   "show": "4本目は、アメリカの NIST です。AI のリスク管理の枠組みを改訂する草案を公開し、意見を募集しています。",
+   "part": 4
+  },
+  {
+   "start": 75.159,
+   "end": 82.818,
+   "show": "全体の構成はそのままで、エージェント型の AI などへの対応を加えました。募集は、来年2月8日までです。",
+   "part": 4
+  },
+  {
+   "start": 83.868,
+   "end": 91.431,
+   "show": "最後は、Google です。機械学習のフレームワーク TensorFlow の、バージョン2.22を公開しました。",
+   "part": 5
+  },
+  {
+   "start": 91.681,
+   "end": 100.993,
+   "show": "今後は、セキュリティや重大なバグの修正に力を絞るとしていて、新しい生成 AI の開発には、Keras 3 や JAX などを勧めています。",
+   "part": 5
+  },
+  {
+   "start": 102.043,
+   "end": 109.787,
+   "show": "夕方の注目は、韓国。国産モデルを使った無料の AI サービスを、あすから始める、という発表でした。",
+   "part": 6
+  },
+  {
+   "start": 110.037,
+   "end": 112.917,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.972
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.972,
+   "end": 32.181
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.181,
+   "end": 50.772
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.772,
+   "end": 66.995
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 66.995,
+   "end": 83.868
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 83.868,
+   "end": 102.043
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.043,
+   "end": 114.967
+  }
+ ],
+ "made_at": "2026-12-14T16:25:42"
+}

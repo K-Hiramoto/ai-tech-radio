@@ -1,0 +1,312 @@
+{
+ "title": "MAI Code 2.1、Astra並みでコスト10分の1",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十一日、金曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月11日、金曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、マイクロソフトのコーディング向けモデルの評価など、五本お届けします。",
+   "show": "夕方は、Microsoft のコーディング向けモデルの評価など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Microsoft の MAI Code 2.1、コーディングの評価で GPT-6.2 Astra と同点。コストは約10分の1",
+   "points": [
+    "Artificial Analysis の Coding Agent Index で53点。Codex と組み合わせた GPT-6.2 Astra と同じ点数",
+    "1つのタスクにかかるコストは、GPT-6.2 Astra の約10分の1と評価",
+    "API は入力100万トークン0.5ドル、出力2.5ドル。GitHub Copilot と Microsoft Foundry で「近く」提供"
+   ],
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+   "lines": [
+    {
+     "say": "まずは、マイクロソフトです。評価会社のアーティフィシャル・アナリシスが、エムエーアイ・コード・にーてんいちのコーディング性能を、オープンエーアイのジーピーティー・ろくてんに・アストラ並みだと報告しました。",
+     "show": "まずは、Microsoft です。評価会社の Artificial Analysis が、MAI Code 2.1 のコーディング性能を、OpenAI の GPT-6.2 Astra 並みだと報告しました。"
+    },
+    {
+     "say": "指標の点数は、どちらも五十三点。一方で、タスクあたりのコストは、およそ十分の一だそうです。",
+     "show": "指標の点数は、どちらも53点。一方で、タスクあたりのコストは、およそ10分の1だそうです。"
+    }
+   ],
+   "details": [
+    "ITmedia AI＋ の記事（12月11日付）です。米国の Artificial Analysis が12月10日（米国時間）に報告しました。53点は、MAI Code 2.1 を GitHub Copilot と組み合わせたときの点数です。Gemini 4 Neon、Claude Fable 5.2、Claude Opus 5.5 の点数には届いていません。",
+    "Artificial Analysis は、タスクあたりのコストを、Gemini 4 Neon や Claude Fable 5.2 などと比べても、ずっと低いと評価しています。記事によると、MAI Code 2.1 は、Microsoft が11月17日に発表した MAI Code 2 の更新版とみられます。",
+    "API の料金は、Artificial Analysis によるとプロモーション価格で、そのあとの料金は発表されていません。Microsoft は公式の X で、GitHub Copilot と Microsoft Foundry で「近く」提供すると投稿しました。日付は示されていません。"
+   ],
+   "link": {
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+    "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
+    "site": "ITmedia AI＋",
+    "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003940/10014421/2048"
+   }
+  },
+  {
+   "label": "Google DeepMind、細胞の中の信号を予測する AlphaFold Kinome を公開。予測は1億5,000万件以上",
+   "points": [
+    "たんぱく質のどの場所に、どのキナーゼ（酵素）が働くかの予測。ヒトなど6つの生物種で、1億5,000万件以上",
+    "学習に使っていないヒトの部位で、知られているキナーゼは、おおむね上位12位以内に。実験のスクリーニングでは上位33位以内",
+    "予測は、これから確かめるための候補。AlphaFold Database で公開"
+   ],
+   "url": "https://www.aiaffairs.com/technology/google-deepmind-alphafold-kinome-cell-signals-six-species/",
+   "lines": [
+    {
+     "say": "続いて、グーグル・ディープマインドです。たんぱく質のスイッチを切り替える酵素、キナーゼの働きを予測する、アルファフォールド・キノームを公開しました。",
+     "show": "続いて、Google DeepMind です。たんぱく質のスイッチを切り替える酵素、キナーゼの働きを予測する、AlphaFold Kinome を公開しました。"
+    },
+    {
+     "say": "ヒトなど六つの生物種について、一億五千万けんを超える予測が、公開されたそうです。",
+     "show": "ヒトなど6つの生物種について、1億5,000万件を超える予測が、公開されたそうです。"
+    }
+   ],
+   "details": [
+    "AI Affairs の記事（12月10日付）です。公開は12月10日。キナーゼは、たんぱく質にリン酸の目印を付けて、働きを切り替える酵素です。モデルは AlphaFold 3 をもとにしていて、キナーゼと、相手のたんぱく質の全長、必要な補因子をまとめて立体で扱い、候補のキナーゼに順位と確信度を付けます。",
+    "試験では、活性のあるヒトのセリン・スレオニンキナーゼ372個すべてに順位を付けました。短いたんぱく質の断片を使う実験のスクリーニングでは、知られているキナーゼは上位33位以内でした。部位ごとに5段階の信頼度が付き、上の4段階が、登録されているヒトの部位のおよそ80%にあたります。",
+    "Google DeepMind によると、知られているリン酸化の部位の95%以上で、どのキナーゼが働くのかは分かっていません。予測は確かめられた結果ではなく、試すための候補です。EMBL の欧州バイオインフォマティクス研究所とともに、AlphaFold Database で公開されています。"
+   ],
+   "link": {
+    "url": "https://www.aiaffairs.com/technology/google-deepmind-alphafold-kinome-cell-signals-six-species/",
+    "title": "Google DeepMind publishes AlphaFold Kinome predictions for six species",
+    "site": "AI Affairs",
+    "image": "https://www.aiaffairs.com/wp-content/uploads/2026/12/google-deepmind-alphafold-kinome-cell-signals-six-species.jpg"
+   }
+  },
+  {
+   "label": "Black Forest Labs、画像生成と同じ「拡散」で文章を作る初の言語モデル Flung 8B を公開",
+   "points": [
+    "80億パラメータ。ノイズから文章を作る拡散の方式で、128トークンのかたまりごとに生成する",
+    "同じくらいの大きさの公開された拡散モデルと並ぶか、上回る成績。自己回帰の OLMo 3 7B には及ばない",
+    "重みは Hugging Face で公開。ライセンスは非商用の CC BY-NC 4.0。研究向け"
+   ],
+   "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+   "lines": [
+    {
+     "say": "三本目は、画像生成のフラックスで知られる、ブラック・フォレスト・ラボです。初めての言語モデル、フラング・エイトビーを公開しました。",
+     "show": "3本目は、画像生成の FLUX で知られる Black Forest Labs です。初めての言語モデル Flung 8B を公開しました。"
+    },
+    {
+     "say": "一語ずつ順に書くのではなく、画像と同じように、ノイズから文章を作る方式です。重みは、商用でない利用に限って公開されています。",
+     "show": "1語ずつ順に書くのではなく、画像と同じように、ノイズから文章を作る方式です。重みは、商用でない利用に限って公開されています。"
+    }
+   ],
+   "details": [
+    "The Decoder の記事（12月10日付）です。名前は Flux と Language を合わせたものです。いくつもの位置を同時に書き直しながら文章を作り、いちばん速い設定では、1回の処理で平均して最大6.5トークンを出します。公開データセットの約1兆トークンで一から学習していて、借りたのは Qwen3 のトークナイザーだけです。",
+    "成績は同社によるものです。数学、コーディング、指示に従うテストで、LLaDA などと並ぶか上回りました。iLLaDA 8B は難しい数学と対話で上ですが、学習データがずっと多いとのこと。Sigma 8B は中くらいの速さでは数学とコーディングで上回りますが、速くすると大きく落ち、Flung のほうが落ち方が小さいそうです。",
+    "1つの GPU で動きます。学習は、ほとんどが英語の文章とコードです。記事は、主に考え方を確かめるためのモデルだとしています。同社は、この方式を、文章と画像の両方を扱うマルチモーダルのモデルに広げる考えです。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+    "site": "The Decoder",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png"
+   }
+  },
+  {
+   "label": "Meta FAIR、5種類の脳の計測データを1つで扱う Universal Brain Model を公開",
+   "points": [
+    "iEEG、EEG、fMRI、MEG、fNIRS の5種類に対応。公開されている記録11万3,100時間、約3万8,100人ぶんで学習",
+    "74のタスクのベンチマークで、5種類すべての計測方法で、ほかの60のモデルを抑えて1位",
+    "コードは MIT ライセンス。重みは小さい4つだけを非商用で公開。患者の診断には向かないとしている"
+   ],
+   "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+   "lines": [
+    {
+     "say": "四本目は、メタの研究部門、フェアです。脳波やエフエムアールアイなど、五種類の脳の計測データを一つで扱う、ユニバーサル・ブレイン・モデルを公開しました。",
+     "show": "4本目は、Meta の研究部門 FAIR です。脳波や fMRI など、5種類の脳の計測データを1つで扱う Universal Brain Model を公開しました。"
+    },
+    {
+     "say": "学習に使ったのは、十一万三千百時間ぶん。研究者は、患者の診断には向かない、としています。",
+     "show": "学習に使ったのは、11万3,100時間ぶん。研究者は、患者の診断には向かない、としています。"
+    }
+   ],
+   "details": [
+    "The Decoder の記事（12月10日付）です。Jean-Rémi King 氏が率いる Brain & AI チームによるもので、記録は526の研究から集めています。学習では、脳のデータの75%を隠して当てさせます。いちばん大きいモデルは、エンコーダが3億800万パラメータです。",
+    "ベンチマークは、5種類の計測に広げた NeuralBench で、99の公開データセットを使います。MEG から打った文を読み取る課題では、文字の正解率が71%（Brain2Qwerty v1 は63%）、睡眠の段階の判定は79%（比べたモデルは69%）でした。",
+    "公開された重みは160万〜8,500万パラメータの4つで、Hugging Face にあります。3億800万パラメータのモデルは、まだ公開されていません。fMRI から性格を予測したり、ADHD、自閉症、認知症を見分けたりする課題では成績が悪く、臨床のテストはすべて過去のデータによるものです。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+    "title": "Meta brings the foundation model approach behind modern AI to brain research",
+    "site": "The Decoder",
+    "image": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg"
+   }
+  },
+  {
+   "label": "スイスの Weight Space Labs、5万個のAIモデルの重みで学習した「Theta」を発表",
+   "points": [
+    "Hugging Face の300万を超えるモデルから5万個を選び、その重みを学習データにした",
+    "ネットワークを約半分の大きさに圧縮して、元に戻せる。ただし精度はいくらか下がる",
+    "2億、10億、30億パラメータの3つを Hugging Face で公開"
+   ],
+   "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+   "lines": [
+    {
+     "say": "最後は、スイスのスタートアップ、ウェイト・スペース・ラボです。五万個のエーアイモデルの重みを学習データにしたモデル、シータを発表しました。",
+     "show": "最後は、スイスのスタートアップ Weight Space Labs です。5万個のAIモデルの重みを学習データにしたモデル Theta を発表しました。"
+    },
+    {
+     "say": "ニューラルネットワークを、およそ半分の大きさに圧縮して、元に戻せるそうです。ただ、精度はいくらか下がります。",
+     "show": "ニューラルネットワークを、およそ半分の大きさに圧縮して、元に戻せるそうです。ただ、精度はいくらか下がります。"
+    }
+   ],
+   "details": [
+    "The Decoder の記事（12月10日付）です。ザンクト・ガレンの会社で、Theta を「ニューラルネットワークのための最初の基盤モデル」と呼んでいます。5万個は、ダウンロード数、いいねの数、説明の質をもとにした独自の点数で選びました。言語、画像、音声、時系列、強化学習などのモデルが入っていて、とても大きな言語モデルは除かれています。",
+    "画像を見分ける ResNet-50 は、ふつうはテスト画像の4枚に3枚を当てますが、Theta で圧縮すると5枚に3枚になり、少し調整すると約3分の2まで戻ります。教えなくても、モデルを働きごとに分けられるそうです。小さいほうの Theta では、使えない結果になる画像のネットワークもあります。",
+    "いちばん大きい30億パラメータのものは、NVIDIA H100 を8基積んだサーバー1台で、約10日かけて学習しました。コードの例は GitHub にあります。言葉での説明から、動く新しいネットワークを作れるという証拠は、まだ示されていません。それが長い目での目標だそうです。"
+   ],
+   "link": {
+    "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+    "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+    "site": "The Decoder",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、マイクロソフトのモデル。同じ点数で、コストはおよそ十分の一、という評価でした。",
+   "show": "夕方の注目は、Microsoft のモデル。同じ点数で、コストはおよそ10分の1、という評価でした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-11",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 119.83,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.84,
+   "show": "おつかれさまです、AIテックラジオです。12月11日、金曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.09,
+   "end": 12.349,
+   "show": "夕方は、Microsoft のコーディング向けモデルの評価など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.399,
+   "end": 24.705,
+   "show": "まずは、Microsoft です。評価会社の Artificial Analysis が、MAI Code 2.1 のコーディング性能を、OpenAI の GPT-6.2 Astra 並みだと報告しました。",
+   "part": 1
+  },
+  {
+   "start": 24.955,
+   "end": 32.166,
+   "show": "指標の点数は、どちらも53点。一方で、タスクあたりのコストは、およそ10分の1だそうです。",
+   "part": 1
+  },
+  {
+   "start": 33.216,
+   "end": 42.603,
+   "show": "続いて、Google DeepMind です。たんぱく質のスイッチを切り替える酵素、キナーゼの働きを予測する、AlphaFold Kinome を公開しました。",
+   "part": 2
+  },
+  {
+   "start": 42.853,
+   "end": 48.933,
+   "show": "ヒトなど6つの生物種について、1億5,000万件を超える予測が、公開されたそうです。",
+   "part": 2
+  },
+  {
+   "start": 49.983,
+   "end": 58.644,
+   "show": "3本目は、画像生成の FLUX で知られる Black Forest Labs です。初めての言語モデル Flung 8B を公開しました。",
+   "part": 3
+  },
+  {
+   "start": 58.894,
+   "end": 68.505,
+   "show": "1語ずつ順に書くのではなく、画像と同じように、ノイズから文章を作る方式です。重みは、商用でない利用に限って公開されています。",
+   "part": 3
+  },
+  {
+   "start": 69.555,
+   "end": 80.083,
+   "show": "4本目は、Meta の研究部門 FAIR です。脳波や fMRI など、5種類の脳の計測データを1つで扱う Universal Brain Model を公開しました。",
+   "part": 4
+  },
+  {
+   "start": 80.333,
+   "end": 87.927,
+   "show": "学習に使ったのは、11万3,100時間ぶん。研究者は、患者の診断には向かない、としています。",
+   "part": 4
+  },
+  {
+   "start": 88.977,
+   "end": 98.289,
+   "show": "最後は、スイスのスタートアップ Weight Space Labs です。5万個のAIモデルの重みを学習データにしたモデル Theta を発表しました。",
+   "part": 5
+  },
+  {
+   "start": 98.539,
+   "end": 106.23,
+   "show": "ニューラルネットワークを、およそ半分の大きさに圧縮して、元に戻せるそうです。ただ、精度はいくらか下がります。",
+   "part": 5
+  },
+  {
+   "start": 107.28,
+   "end": 114.651,
+   "show": "夕方の注目は、Microsoft のモデル。同じ点数で、コストはおよそ10分の1、という評価でした。",
+   "part": 6
+  },
+  {
+   "start": 114.901,
+   "end": 117.781,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.399
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.399,
+   "end": 33.216
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.216,
+   "end": 49.983
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.983,
+   "end": 69.555
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.555,
+   "end": 88.977
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 88.977,
+   "end": 107.28
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 107.28,
+   "end": 119.831
+  }
+ ],
+ "made_at": "2026-12-11T16:19:46"
+}

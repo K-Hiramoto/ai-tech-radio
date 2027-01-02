@@ -1,0 +1,312 @@
+{
+ "title": "DeNA、相づちも聞き取る音声認識AIを公開",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十一月三十日、月曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。11月30日、月曜日の夕方です。"
+  },
+  {
+   "say": "この時間は、ディー・エヌ・エーが公開した、相づちも聞き取る音声認識のモデルなど、五本です。",
+   "show": "この時間は、DeNA が公開した、相づちも聞き取る音声認識のモデルなど、5本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "DeNA、相づちも文字にできる日本語の音声認識モデル3つを公開",
+   "points": [
+    "音声対話向けの日本語の音声認識モデル3つを、Hugging Face で公開",
+    "NVIDIA などの既存のモデルに、追加の学習をしたもの",
+    "1つは、相づちの誤り率が 54.8% から 17.3% に"
+   ],
+   "url": "https://gigazine.net/news/20261130-dena-ai-asr/",
+   "lines": [
+    {
+     "say": "まずは、ディー・エヌ・エー。日本語の音声を文字にするモデル三つを、ハギング・フェイスで公開しました。「うん」「ええ」といった短い相づちを、取りこぼしにくくしたものです。",
+     "show": "まずは、DeNA。日本語の音声を文字にするモデル3つを、Hugging Face で公開しました。「うん」「ええ」といった短い相づちを、取りこぼしにくくしたものです。"
+    },
+    {
+     "say": "ギガジンによると、エヌビディアなどのモデルに追加の学習をしたもので、一つは、相づちの誤り率が、五十四点八パーセントから、十七点三パーセントに下がったそうです。",
+     "show": "GIGAZINE によると、NVIDIA などのモデルに追加の学習をしたもので、1つは、相づちの誤り率が、54.8% から 17.3% に下がったそうです。"
+    }
+   ],
+   "details": [
+    "GIGAZINE の11月30日の記事によると、DeNA は、音声対話向けに追加の学習をした日本語の音声認識モデル3つを、Hugging Face で公開しました。「うん」「ううん」「えっ？」のような短い相づちを聞き取ることと、雑音だけの音声から、ありもしない文章を書き起こしてしまうのを防ぐことがねらいです。DeNA は11月26日に X で告知し、エンジニアリングのブログでも紹介しています。",
+    "もとになったのは、NVIDIA の nemotron-3.5-asr-streaming-0.6b（リアルタイム向け）と parakeet-tdt_ctc-0.6b-ja、Third Intelligence の Haas-ja-v1.0 の3つです。それぞれに追加の学習をしていて、ライセンスは、もとのモデルのものを引き継ぐと記事は書いています。",
+    "記事によると、nemotron-3.5 をもとにしたモデルでは、相づちの誤り率が、もとのモデルの 54.8% から 17.3% に下がりました。parakeet と Haas をもとにしたモデルでは、雑音だけのファイルから文章を書き起こしてしまうふるまいが、ゼロになったとしています。"
+   ],
+   "link": {
+    "url": "https://gigazine.net/news/20261130-dena-ai-asr/",
+    "title": "日本語の「うん」「ええ」などの相づちも正しく文字起こしできるAIをDeNAが無償公開、既存の文字起こしAIに追加学習を施したモデル",
+    "site": "GIGAZINE",
+    "image": "https://i.gzn.jp/img/2026/11/30/dena-ai-asr/00.jpg"
+   }
+  },
+  {
+   "label": "米 College Board にサイバー攻撃。AIの道具が使われたとの見方",
+   "points": [
+    "SAT や AP を運営する College Board が、サイバー攻撃を調査",
+    "攻撃にはAIの道具が使われたと、College Board はみている",
+    "アカウントの作成と、CSS Profile の提出に使うシステムに侵入"
+   ],
+   "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/",
+   "lines": [
+    {
+     "say": "次は、アメリカのカレッジ・ボード。大学進学の試験、エスエーティーを運営する団体で、サイバー攻撃を受けたと公表し、調べを進めています。",
+     "show": "次は、アメリカの College Board。大学進学の試験、SAT を運営する団体で、サイバー攻撃を受けたと公表し、調べを進めています。"
+    },
+    {
+     "say": "ワシントン・エグザミナーによると、攻撃にはエーアイの道具が使われたと、団体はみています。アカウントの作成と、学資援助の申請に使うシステムに、侵入されたそうです。",
+     "show": "Washington Examiner によると、攻撃にはAIの道具が使われたと、団体はみています。アカウントの作成と、学資援助の申請に使うシステムに、侵入されたそうです。"
+    }
+   ],
+   "details": [
+    "Washington Examiner の11月28日の記事によると、SAT や AP の試験を運営する College Board が、サイバー攻撃を受け、調査しています。College Board は、金曜日に出したセキュリティの更新情報で、この侵入を明らかにしました。",
+    "記事によると、College Board は、この攻撃がAIの道具を使って行われたとみています。記事には、そう判断した理由や、流出したデータの中身、影響を受けた人数は書かれていません。",
+    "侵入されたのは、College Board の新しいアカウントを作るシステムと、CSS Profile の申請を出すシステムです。CSS Profile は、多くの大学や奨学金のプログラムが、独自の学資援助を決めるのに使っている書式です。"
+   ],
+   "link": {
+    "url": "https://www.washingtonexaminer.com/policy/education/4816974/college-board-investigate-ai-cyberattack/",
+    "title": "College Board data breach: AI hack hits CSS Profile accounts",
+    "site": "Washington Examiner",
+    "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/College-Board-logo.jpg?resize=1200,683"
+   }
+  },
+  {
+   "label": "Sakana AI、防衛と情報の分野の子会社 Sakana Defense を設立",
+   "points": [
+    "11月27日、防衛・情報分野の子会社 Sakana Defense の設立を明らかに",
+    "代表は、共同創業者で社長の Ren Ito 氏",
+    "外からのアクセスを限り、情報を厳しく管理する体制に"
+   ],
+   "url": "https://asiadaily.org/news/21157/",
+   "lines": [
+    {
+     "say": "三本目は、サカナ・エーアイ。防衛と情報の分野を専門にする子会社、サカナ・ディフェンスを作ったと、十一月二十七日に明らかにしました。",
+     "show": "3本目は、Sakana AI。防衛と情報の分野を専門にする子会社、Sakana Defense を作ったと、11月27日に明らかにしました。"
+    },
+    {
+     "say": "アジア・デイリーによると、代表は、共同創業者で社長の、レン・イトウ氏。外からのアクセスを限って、情報を厳しく管理する体制を作るとしています。",
+     "show": "Asia Daily によると、代表は、共同創業者で社長の Ren Ito 氏。外からのアクセスを限って、情報を厳しく管理する体制を作るとしています。"
+    }
+   ],
+   "details": [
+    "Asia Daily の11月28日の記事によると、Sakana AI は11月27日、防衛と情報の分野の仕事を担う子会社 Sakana Defense を設立したと明らかにしました。安全保障の事業に本格的に入ることをめざすとしています。記事によると、Sakana AI の従業員は約100人です。",
+    "新しい会社の代表は、Sakana AI の共同創業者で社長の Ren Ito 氏です。記事は、Sakana Defense の顧客や契約、製品、提供の時期は挙げていません。",
+    "記事によると、Sakana Defense は、外からのアクセスを限り、情報を慎重に管理します。防衛省と自衛隊が求める、厳しい情報保護の体制を作るとしています。記事は、防衛省が、情報の分析や指揮統制にAIを使いたいと考えていると書いています。"
+   ],
+   "link": {
+    "url": "https://asiadaily.org/news/21157/",
+    "title": "Sakana AI Creates Defense Unit as Japan Pursues Homegrown Intelligence AI",
+    "site": "Asia Daily",
+    "image": "https://asiadaily.org/media/uploads/2026/11/21157-1263374387-1200x675.webp"
+   }
+  },
+  {
+   "label": "Google DeepMind のトップ、「次の Gemini の実験をAIエージェントが動かしている」",
+   "points": [
+    "Kavukcuoglu 氏が、11月19日のポッドキャストで発言",
+    "AIエージェントが、次の Gemini の実験を動かし、計算資源の一部も管理",
+    "どの実験か、どれだけの計算資源かは、明かされていない"
+   ],
+   "url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+   "lines": [
+    {
+     "say": "四本目は、グーグル・ディープマインド。トップのコライ・カブクチュオール氏が、次のジェミニのための実験を、エーアイのエージェントが動かしていると話しました。",
+     "show": "4本目は、Google DeepMind。トップの Koray Kavukcuoglu 氏が、次の Gemini のための実験を、AIのエージェントが動かしていると話しました。"
+    },
+    {
+     "say": "シャタードによると、十一月十九日のポッドキャストでの発言です。どの実験なのか、計算資源のどれだけを任せているのかは、明かされていません。",
+     "show": "Shattered によると、11月19日のポッドキャストでの発言です。どの実験なのか、計算資源のどれだけを任せているのかは、明かされていません。"
+    }
+   ],
+   "details": [
+    "Shattered の11月29日の記事によると、Google DeepMind を率いる Koray Kavukcuoglu 氏は、11月19日のポッドキャストで、AIが自分自身の改良を助ける「再帰的な自己改善」が、最近の性能の伸びと、Gemini を出す間隔が短くなったことにつながっていると話しました。記事は、ここ数か月で、Gemini の最先端のモデルが4つ出たと書いています。",
+    "記事によると、同氏は、AIのエージェントが次の Gemini のモデルのための実験を動かし、DeepMind の計算資源の一部も管理していると話しました。記事は、完全な自己改善には「ほど遠い」とされている、とも伝えています。",
+    "記事によると、どの Gemini にエージェントの作業が関わっているのか、エージェントがどれだけの計算資源を管理しているのか、伸びのうちどれだけがエージェントによるものかは、明かされていません。人による確認のしくみについても、公表されたものはないとしています。"
+   ],
+   "link": {
+    "url": "https://shattered.io/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29/",
+    "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases",
+    "site": "Shattered",
+    "image": "https://shattered.io/wp-content/uploads/2026/11/deepmind-kavukcuoglu-self-improving-ai-four-gemini-versions-nov-29-img13.webp"
+   }
+  },
+  {
+   "label": "TSMC、AIエージェントが設計ルールを読める AI Design Kit を紹介",
+   "points": [
+    "11月27日、ミュンヘンの催しで AI Design Kit（ADK）を紹介",
+    "設計ルールや実装の知識を、AIエージェントが直接読める形に。最初は A14",
+    "デジタル設計の効率は3〜5倍、アナログと RF は最大6倍の見込み"
+   ],
+   "url": "https://nglobenews.com/en/article/taiwan-tsmc-ai-design-kit-a14-2026-11-28",
+   "lines": [
+    {
+     "say": "最後は、ティーエスエムシー。半導体の設計ルールを、エーアイのエージェントが直接読める形にまとめた、エーアイ・デザイン・キットを、二十七日にミュンヘンで紹介しました。",
+     "show": "最後は、TSMC。半導体の設計ルールを、AIのエージェントが直接読める形にまとめた AI Design Kit を、27日にミュンヘンで紹介しました。"
+    },
+    {
+     "say": "エヌ・グローブによると、最初の対象は、エー・フォーティーンという製造プロセス。デジタル設計の効率が、三倍から五倍になる見込みだとしています。",
+     "show": "N Globe によると、最初の対象は、A14 という製造プロセス。デジタル設計の効率が、3倍から5倍になる見込みだとしています。"
+    }
+   ],
+   "details": [
+    "N Globe の11月28日の記事によると、TSMC は11月27日、ドイツのミュンヘンで開いた 2026 Europe Open Innovation Platform（OIP）Ecosystem Workshop で、AI Design Kit（ADK）を紹介しました。会場では、Cadence と Synopsys の設計用のエージェントと言語モデル、ADK を組み合わせ、1つの自然な言葉の指示から、A14 向けの配置と配線の手順を自動で作ってみせたそうです。TSMC は、これまで技術者が数週間かけていた作業だとしています。",
+    "ADK は、配線の間隔やセルの高さ、実装の指針といった、先端プロセスの設計ルールと知識を、AIエージェントが直接読める形にまとめたものです。最初に対応するのは A14 です。記事によると、扱うのは物理的な実装だけで、PDK の代わりになるものではなく、これまでどおり Cadence、Synopsys、Siemens EDA の設計ソフトが要ります。",
+    "TSMC は、デジタル設計の効率が3〜5倍、アナログと RF の設計の効率が最大6倍になり、チップの開発にかかる期間が約18か月から12か月以下になると見込んでいます。記事は、これらは見込みで、測った結果は示されていないと書いています。ADK そのものを、いつから使えるかは示されていません。"
+   ],
+   "link": {
+    "url": "https://nglobenews.com/en/article/taiwan-tsmc-ai-design-kit-a14-2026-11-28",
+    "title": "TSMC unveils AI Design Kit to let AI agents handle physical design for its A14 node｜N環球",
+    "site": "N Globe",
+    "image": "https://nglobenews.com/story-media/taiwan-tsmc-ai-design-kit-a14-2026-11-28.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "この時間の注目は、ディー・エヌ・エーの音声認識モデル。三つとも、ハギング・フェイスで公開されています。",
+   "show": "この時間の注目は、DeNA の音声認識モデル。3つとも、Hugging Face で公開されています。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 136.47,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.968,
+   "show": "おつかれさまです、AIテックラジオです。11月30日、月曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.218,
+   "end": 13.533,
+   "show": "この時間は、DeNA が公開した、相づちも聞き取る音声認識のモデルなど、5本です。",
+   "part": 0
+  },
+  {
+   "start": 14.583,
+   "end": 24.961,
+   "show": "まずは、DeNA。日本語の音声を文字にするモデル3つを、Hugging Face で公開しました。「うん」「ええ」といった短い相づちを、取りこぼしにくくしたものです。",
+   "part": 1
+  },
+  {
+   "start": 25.211,
+   "end": 36.678,
+   "show": "GIGAZINE によると、NVIDIA などのモデルに追加の学習をしたもので、1つは、相づちの誤り率が、54.8% から 17.3% に下がったそうです。",
+   "part": 1
+  },
+  {
+   "start": 37.728,
+   "end": 47.659,
+   "show": "次は、アメリカの College Board。大学進学の試験、SAT を運営する団体で、サイバー攻撃を受けたと公表し、調べを進めています。",
+   "part": 2
+  },
+  {
+   "start": 47.909,
+   "end": 59.471,
+   "show": "Washington Examiner によると、攻撃にはAIの道具が使われたと、団体はみています。アカウントの作成と、学資援助の申請に使うシステムに、侵入されたそうです。",
+   "part": 2
+  },
+  {
+   "start": 60.521,
+   "end": 70.207,
+   "show": "3本目は、Sakana AI。防衛と情報の分野を専門にする子会社、Sakana Defense を作ったと、11月27日に明らかにしました。",
+   "part": 3
+  },
+  {
+   "start": 70.457,
+   "end": 80.921,
+   "show": "Asia Daily によると、代表は、共同創業者で社長の Ren Ito 氏。外からのアクセスを限って、情報を厳しく管理する体制を作るとしています。",
+   "part": 3
+  },
+  {
+   "start": 81.971,
+   "end": 91.261,
+   "show": "4本目は、Google DeepMind。トップの Koray Kavukcuoglu 氏が、次の Gemini のための実験を、AIのエージェントが動かしていると話しました。",
+   "part": 4
+  },
+  {
+   "start": 91.511,
+   "end": 101.229,
+   "show": "Shattered によると、11月19日のポッドキャストでの発言です。どの実験なのか、計算資源のどれだけを任せているのかは、明かされていません。",
+   "part": 4
+  },
+  {
+   "start": 102.279,
+   "end": 113.297,
+   "show": "最後は、TSMC。半導体の設計ルールを、AIのエージェントが直接読める形にまとめた AI Design Kit を、27日にミュンヘンで紹介しました。",
+   "part": 5
+  },
+  {
+   "start": 113.547,
+   "end": 122.955,
+   "show": "N Globe によると、最初の対象は、A14 という製造プロセス。デジタル設計の効率が、3倍から5倍になる見込みだとしています。",
+   "part": 5
+  },
+  {
+   "start": 124.005,
+   "end": 131.291,
+   "show": "この時間の注目は、DeNA の音声認識モデル。3つとも、Hugging Face で公開されています。",
+   "part": 6
+  },
+  {
+   "start": 131.541,
+   "end": 134.421,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.583
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.583,
+   "end": 37.728
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 37.728,
+   "end": 60.521
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 60.521,
+   "end": 81.971
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 81.971,
+   "end": 102.279
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 102.279,
+   "end": 124.005
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 124.005,
+   "end": 136.471
+  }
+ ],
+ "made_at": "2026-11-30T16:26:32"
+}

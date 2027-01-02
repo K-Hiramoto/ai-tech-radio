@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-09",
+ "title": "Google、画像AIのNano Banana 3を公開",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月九日、水曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月9日、水曜日の朝です。"
+  },
+  {
+   "say": "今日は、グーグルの新しい画像モデル、ナノ・バナナ・スリーなど、五本お届けします。",
+   "show": "今日は、Googleの新しい画像モデル「Nano Banana 3」など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google、画像をレイヤーに分けて編集できる Nano Banana 3 を公開",
+   "points": [
+    "1枚の画像を、背景・物・文字のレイヤーに分け、隠れていた部分も補う",
+    "背景の透明化、16進のカラーコードでの色の指定、フォントの指定に対応",
+    "Gemini アプリや Google 検索で、12月8日から世界で提供を開始"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。画像モデルの、ナノ・バナナ・スリーを公開しました。画像を、背景、物、文字のレイヤーに分けて、別々に直せます。",
+     "show": "まずは、Googleです。画像モデルの「Nano Banana 3」を公開しました。画像を、背景・物・文字のレイヤーに分けて、別々に直せます。"
+    },
+    {
+     "say": "背景を透明にすることもできます。ジェミニのアプリや、グーグル検索で、きのうから使えます。",
+     "show": "背景を透明にすることもできます。Geminiのアプリや、Google検索で、きのうから使えます。"
+    }
+   ],
+   "details": [
+    "Google が12月8日に公式ブログで発表しました。タップや落書き、言葉で物を選ぶと、ほかの部分はそのままに、その物だけを編集できます。レイヤーに分けるときは、それぞれの後ろに隠れていた部分をモデルが補います。何度かに分けて頼んでも構図が崩れにくく、人物や製品を場面が変わっても同じ見た目に保てるとしています。",
+    "背景の透明化は、ステッカーやアイコン、ロゴ向けの機能で、すでにある画像から被写体だけを取り出すこともできます。API と Google Flow では SVG で出力でき、文字をあとから編集できます。画像は 1K と 2K で作られ、4K と 8K まで拡大できます。画像の中の文字を別の言語に訳すこともできます。",
+    "Gemini アプリ、Google 検索、Gemini Notebook では、だれでも使えます（一部の製品では18歳以上）。Google AI Pro と Ultra の契約者は、Google Pics や、ドキュメント、スライド、ドライブでも使えます。開発者向けには、Gemini API の有料枠や Google AI Studio で提供。作ったり編集したりした画像には、SynthID の透かしと C2PA の来歴情報が入ります。料金は、発表には書かれていません。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "site": "Google",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png"
+   }
+  },
+  {
+   "label": "Alibaba、1回で最長45秒の動画を作るモデル HappyWan を発表",
+   "points": [
+    "1回の生成で、最長45秒の動画を作れる",
+    "参考にする素材は最大70件（画像50、動画10、音声10）",
+    "API の料金は、480P で1秒あたり0.3元から。1080P は1.2元"
+   ],
+   "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+   "lines": [
+    {
+     "say": "続いて、アリババです。動画を作るモデル、ハッピー・ワンを発表しました。一回の生成で、最長四十五秒の動画を作れます。",
+     "show": "続いて、Alibabaです。動画を作るモデル「HappyWan」を発表しました。1回の生成で、最長45秒の動画を作れます。"
+    },
+    {
+     "say": "参考にする画像や動画、音声は、合わせて七十件まで渡せるそうです。エーピーアイの料金は、一秒あたり、れいてんさんげん、からです。",
+     "show": "参考にする画像や動画、音声は、合わせて70件まで渡せるそうです。APIの料金は、1秒あたり0.3元からです。"
+    }
+   ],
+   "details": [
+    "TechNode が12月8日に伝えました。HappyWan は、Alibaba の ATH Multimodal Generation Lab が開発した、次の世代の動画生成モデルです。これまでの動画モデル Wan と HappyHorse をもとに、モデルの構造を作り直したものだとしています。",
+    "Alibaba によると、1回の生成で参考にできる素材は最大70件で、内訳は、画像が50、動画が10、音声が10です。記事には、ほかのモデルと比べた評価の数字や、重みを公開するかどうかは書かれていません。",
+    "標準の API の料金は、1秒あたり、480P が0.3元（約0.045ドル）、720P が0.6元（約0.09ドル）、1080P が1.2元（約0.18ドル）。45秒の 1080P の動画は、54元（約8.1ドル）になります。"
+   ],
+   "link": {
+    "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+    "title": "Alibaba unveils HappyWan AI video model with up to 45 seconds of video generation in a single run · TechNode",
+    "site": "TechNode",
+    "image": "https://technode.com/wp-content/uploads/2026/12/happywan-1.png"
+   }
+  },
+  {
+   "label": "OpenAI・Microsoft・NVIDIA・Notion、エージェントの「文脈」を持ち運べるようにする取り組み",
+   "points": [
+    "4社が12月7日に共同の書簡を公開。作業部会への参加を呼びかけ",
+    "好みや仕事の進め方、信頼する情報源などを、共通の形式で別のエージェントへ",
+    "会話の履歴と記憶は対象外。MCP や AGENTS.md など、今ある規格を広げる"
+   ],
+   "url": "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/",
+   "lines": [
+    {
+     "say": "三本目です。オープンエーアイ、マイクロソフト、エヌビディア、ノーションの四社が、インターオペラブル・コンテキストという取り組みを始めました。",
+     "show": "3本目です。OpenAI、Microsoft、NVIDIA、Notionの4社が、「Interoperable Context」という取り組みを始めました。"
+    },
+    {
+     "say": "利用者の好みや、仕事の進め方などを、別のエーアイ・エージェントでも使えるようにするものです。会話の履歴と記憶は、対象に入っていません。",
+     "show": "利用者の好みや、仕事の進め方などを、別のAIエージェントでも使えるようにするものです。会話の履歴と記憶は、対象に入っていません。"
+    }
+   ],
+   "details": [
+    "Unite.AI が伝えました。4社は12月7日に共同の書簡を公開しました。内容は、規格についての約束と、作業部会への参加の呼びかけです。ほかの会社も、連絡すれば参加できるとしています。日程や、新しい規格の発表はありません。",
+    "対象は、利用者の習慣や好み、信頼する情報源、仕事の進め方、望む出力の例といった情報です。作業部会の中心の仕事は、くり返し使える知識や成果物を、エージェントの間で持ち運べるようにすること。一方で、非公開の内部の状態や、モデルやシステムの独自の情報には、線を引くとしています。",
+    "約束は3つです。文脈をやりとりできる規格への対応を広げること、すでにある規格は採り入れて広げること、足りない部分は一緒に新しく作ること。記事は、広く使われている規格として、MCP、AGENTS.md、Agent Skills、Agent Plugins を挙げています。"
+   ],
+   "link": {
+    "url": "https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/",
+    "title": "OpenAI, Microsoft, NVIDIA and Notion Commit to Interoperable Agent Context",
+    "site": "Unite.AI",
+    "image": "https://www.unite.ai/wp-content/uploads/2026/12/openai-commits-to-interoperable-context-standards-for-ai-agents.jpg"
+   }
+  },
+  {
+   "label": "Vidu S3、1080p の動画をリアルタイムで作る3つのモデル。重みも公開へ",
+   "points": [
+    "キャラクターとの対話、動画の編集、ゲームの3つのモデル",
+    "どれも、一般向けの GPU で 1080p の動画をリアルタイムに出力",
+    "12月7日から、重みを Hugging Face、コードを GitHub で公開するとしている"
+   ],
+   "url": "https://arxiv.org/abs/2612.05429",
+   "lines": [
+    {
+     "say": "四本目は、動画をその場で作るモデル、ヴィドゥ・エス・スリーです。キャラクターとの対話、動画の編集、ゲームの、三つのモデルがあります。",
+     "show": "4本目は、動画をその場で作るモデル「Vidu S3」です。キャラクターとの対話、動画の編集、ゲームの、3つのモデルがあります。"
+    },
+    {
+     "say": "どれも、一般向けのジーピーユーで、千八十ピーの動画をリアルタイムに出せるとしています。重みも公開するそうです。",
+     "show": "どれも、一般向けのGPUで、1080pの動画をリアルタイムに出せるとしています。重みも公開するそうです。"
+    }
+   ],
+   "details": [
+    "論文は arXiv に12月3日に投稿され、7日に改訂されました。著者は38人です。S3-Avatar は、声や文の指示、参考の画像から、キャラクターの動画を作ります。配信の途中で、動く、物を持つ、服や背景を変える、といった指示を出せます。S3-Editing は、入ってくる動画に、服の着せ替え、画風の変換、背景や被写体の差し替え、部分的な編集、視覚効果をかけます。",
+    "3つのモデルは、どれも大きな Mixture-of-Experts の構造を土台にしています。1秒あたりのコマ数は、論文の概要には書かれていません。3つとも、左目用と右目用の映像を同期して出すことができ、立体的な表示に対応します。",
+    "S3-Game は、ゲームの説明文から、遊べる世界を作ります。エージェントがゲームのコードを書いて更新し、簡素な画面を描きます。それを、動画のモデルが、選んだ画風の映像にリアルタイムで変えます。重みは Hugging Face の GensPI/Vidu-S3、コードは GitHub の shengshu-ai/Vidu-S3 に置くとしています。重みとコードのライセンスは、概要のページには書かれていません。"
+   ],
+   "link": {
+    "url": "https://arxiv.org/abs/2612.05429",
+    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "site": "arXiv"
+   }
+  },
+  {
+   "label": "NeurIPS 2026 の Sejnowski-Hinton 賞、「破滅的忘却」を防ぐ論文に",
+   "points": [
+    "受賞は「Overcoming catastrophic forgetting in neural networks」",
+    "前の課題に大事な重みの学習を遅くして、新しい課題を学んでも忘れにくくする",
+    "著者は Demis Hassabis 氏、Raia Hadsell 氏ら14人。12月10日に会場で紹介"
+   ],
+   "url": "https://neurips.cc/virtual/2026/award/180677",
+   "lines": [
+    {
+     "say": "最後は、国際会議のニューリプスです。今年の、セジノウスキー・ヒントン賞に、ニューラルネットが前に学んだことを忘れる問題に取り組んだ論文が選ばれました。",
+     "show": "最後は、国際会議の「NeurIPS」です。今年のSejnowski-Hinton賞に、ニューラルネットが前に学んだことを忘れる問題に取り組んだ論文が選ばれました。"
+    },
+    {
+     "say": "前の課題に大事な重みは、ゆっくり学ばせる、という方法です。著者は、デミス・ハサビスさんら、十四人です。",
+     "show": "前の課題に大事な重みは、ゆっくり学ばせる、という方法です。著者は、Demis Hassabisさんら、14人です。"
+    }
+   ],
+   "details": [
+    "NeurIPS 2026 の公式サイトの受賞のページに載っています。論文の題は「Overcoming catastrophic forgetting in neural networks」。ニューラルネットは、課題を順番に学んでも、前の課題を忘れずにいられる、と主張する論文です。",
+    "方法は、前の課題にとって大事な重みほど、学習を遅くするというものです。手書きの数字を見分ける MNIST の課題を順番に学ばせる実験と、Atari 2600 のゲームをいくつか続けて学ばせる実験で確かめています。",
+    "著者は、James Kirkpatrick、Razvan Pascanu、Neil Rabinowitz、Joel Veness、Guillaume Desjardins、Andrei A. Rusu、Kieran Milan、John Quan、Tiago Ramalho、Agnieszka Grabska-Barwinska、Demis Hassabis、Claudia Clopath、Dharshan Kumaran、Raia Hadsell の各氏。会場での紹介は、現地の時間で12月10日の午後1時30分からです。"
+   ],
+   "link": {
+    "url": "https://neurips.cc/virtual/2026/award/180677",
+    "title": "Sejnowski - Hinton Award | NeurIPS 2026",
+    "site": "NeurIPS"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、ナノ・バナナ・スリー。作った画像には、シンス・アイディーの透かしが入ります。",
+   "show": "今日の注目は、Nano Banana 3。作った画像には、SynthIDの透かしが入ります。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 119.98,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.424,
+   "show": "おはようございます、AIテックラジオです。12月9日、水曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.674,
+   "end": 12.21,
+   "show": "今日は、Googleの新しい画像モデル「Nano Banana 3」など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.26,
+   "end": 23.671,
+   "show": "まずは、Googleです。画像モデルの「Nano Banana 3」を公開しました。画像を、背景・物・文字のレイヤーに分けて、別々に直せます。",
+   "part": 1
+  },
+  {
+   "start": 23.921,
+   "end": 30.363,
+   "show": "背景を透明にすることもできます。Geminiのアプリや、Google検索で、きのうから使えます。",
+   "part": 1
+  },
+  {
+   "start": 31.413,
+   "end": 40.544,
+   "show": "続いて、Alibabaです。動画を作るモデル「HappyWan」を発表しました。1回の生成で、最長45秒の動画を作れます。",
+   "part": 2
+  },
+  {
+   "start": 40.794,
+   "end": 50.863,
+   "show": "参考にする画像や動画、音声は、合わせて70件まで渡せるそうです。APIの料金は、1秒あたり0.3元からです。",
+   "part": 2
+  },
+  {
+   "start": 51.913,
+   "end": 60.959,
+   "show": "3本目です。OpenAI、Microsoft、NVIDIA、Notionの4社が、「Interoperable Context」という取り組みを始めました。",
+   "part": 3
+  },
+  {
+   "start": 61.209,
+   "end": 70.745,
+   "show": "利用者の好みや、仕事の進め方などを、別のAIエージェントでも使えるようにするものです。会話の履歴と記憶は、対象に入っていません。",
+   "part": 3
+  },
+  {
+   "start": 71.795,
+   "end": 81.267,
+   "show": "4本目は、動画をその場で作るモデル「Vidu S3」です。キャラクターとの対話、動画の編集、ゲームの、3つのモデルがあります。",
+   "part": 4
+  },
+  {
+   "start": 81.517,
+   "end": 89.25,
+   "show": "どれも、一般向けのGPUで、1080pの動画をリアルタイムに出せるとしています。重みも公開するそうです。",
+   "part": 4
+  },
+  {
+   "start": 90.3,
+   "end": 100.433,
+   "show": "最後は、国際会議の「NeurIPS」です。今年のSejnowski-Hinton賞に、ニューラルネットが前に学んだことを忘れる問題に取り組んだ論文が選ばれました。",
+   "part": 5
+  },
+  {
+   "start": 100.683,
+   "end": 108.609,
+   "show": "前の課題に大事な重みは、ゆっくり学ばせる、という方法です。著者は、Demis Hassabisさんら、14人です。",
+   "part": 5
+  },
+  {
+   "start": 109.659,
+   "end": 115.547,
+   "show": "今日の注目は、Nano Banana 3。作った画像には、SynthIDの透かしが入ります。",
+   "part": 6
+  },
+  {
+   "start": 115.797,
+   "end": 117.93,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.26
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.26,
+   "end": 31.413
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.413,
+   "end": 51.913
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 51.913,
+   "end": 71.795
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.795,
+   "end": 90.3
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 90.3,
+   "end": 109.659
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 109.659,
+   "end": 119.98
+  }
+ ],
+ "made_at": "2026-12-09T08:25:27"
+}

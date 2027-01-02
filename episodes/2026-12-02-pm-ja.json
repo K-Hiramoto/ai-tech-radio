@@ -1,0 +1,311 @@
+{
+ "title": "Claude、Apple Watchアプリを公開",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月二日、水曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月2日、水曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、クロードがアップル・ウォッチで使えるようになった話など、五本お届けします。",
+   "show": "夕方は、Claude が Apple Watch で使えるようになった話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Anthropic、Claude の Apple Watch アプリを公開",
+   "points": [
+    "12月1日、Apple Watch 向けの Claude アプリを公開",
+    "声で話すのが基本。前の会話の続きや、モデルの切り替えもできる",
+    "無料プランを含む、すべてのプランで使える。watchOS 26 が必要"
+   ],
+   "url": "https://theoutpost.ai/news-story/claude-now-answers-from-your-wrist-as-anthropic-ships-an-apple-watch-app-34406/",
+   "lines": [
+    {
+     "say": "まずは、アンソロピックです。クロードの、アップル・ウォッチ向けのアプリを公開しました。時計に話しかけて使う作りです。",
+     "show": "まずは、Anthropic です。Claude の、Apple Watch 向けのアプリを公開しました。時計に話しかけて使う作りです。"
+    },
+    {
+     "say": "前の会話の続きも、時計からできます。無料のプランを含む、すべてのプランで使えるそうです。",
+     "show": "前の会話の続きも、時計からできます。無料のプランを含む、すべてのプランで使えるそうです。"
+    }
+   ],
+   "details": [
+    "The Outpost が TechCrunch と 9to5Mac の報道をもとに伝えています。公開は12月1日。別のアプリとして入れるのではなく、iPhone の Claude アプリの更新として届きます。",
+    "アプリを開くと音声モードになり、ミュートと、終了の赤いボタンがあります。画面には、Claude が聞いているか、考えているか、話しているかが出ます。これまでの会話は時計に並び、文脈を保ったまま再開できます。モデルの切り替えや、言語・速さ・声の設定も時計からでき、文字盤のコンプリケーションから音声の会話を始められます。リマインダー、位置情報、カレンダーも使え、設定で変えられます。",
+    "Anthropic は、無料プランを含むすべてのプランで使えるとしています。watchOS 26 と、最新の Claude アプリを入れた iPhone が必要です。利用の上限についての記載は、記事にありません。"
+   ],
+   "link": {
+    "url": "https://theoutpost.ai/news-story/claude-now-answers-from-your-wrist-as-anthropic-ships-an-apple-watch-app-34406/",
+    "title": "Claude now answers from your wrist as Anthropic ships an Apple Watch app",
+    "site": "The Outpost",
+    "image": "https://cdn.theoutpost.ai/files/article_559554_Getty_Images_2295579000_1796184535019_114417873e.jpg"
+   }
+  },
+  {
+   "label": "Google DeepMind、細胞の反応を予測する CellGemma を公開",
+   "points": [
+    "細胞が薬や遺伝子の操作にどう反応するかを予測する、オープンなモデル",
+    "Gemma 4 E4B がもと。5億6,400万を超える細胞の状態で学習",
+    "Apache 2.0 で公開。ワークステーションの GPU 1つで動く"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "lines": [
+    {
+     "say": "二本目は、グーグル・ディープマインドです。人の細胞が、薬などにどう反応するかを予測するモデル、セル・ジェマを公開しました。",
+     "show": "2本目は、Google DeepMind です。人の細胞が、薬などにどう反応するかを予測するモデル、CellGemma を公開しました。"
+    },
+    {
+     "say": "がんの研究で、試す薬をしぼりこむのに使います。ワークステーションのジーピーユーひとつで動き、重みは、アパッチ・にーてんゼロで公開されています。",
+     "show": "がんの研究で、試す薬をしぼりこむのに使います。ワークステーションの GPU 1つで動き、重みは Apache 2.0 で公開されています。"
+    }
+   ],
+   "details": [
+    "CellGemma は、候補となる治療に人の細胞がどう反応するかを予測し、薬や遺伝子の標的を計算機の上でふるいにかけるためのモデルです。低分子の薬、サイトカイン、CRISPR による遺伝子の操作、患者の腫瘍のデータにある実際の治療の、4種類を扱います。",
+    "Gemma 4 E4B の構造をもとに、5億6,400万を超える細胞の状態で学習しました。大きさは、昨年の 27B のモデルの6分の1。Google によると、32の評価のすべてで集団の平均を上回ったのは、比べた中でこのモデルだけでした。",
+    "約2万の遺伝子と1万5,000の薬を対象に、100万回を超える仮想の実験を行い、選んだ薬を実験室で確かめたところ、甲状腺がんの細胞株で、CAR-T 細胞療法が効きやすくなる変化が見られたとしています。重みは Hugging Face にあり、Google Colab と Google AI Studio でも使えます。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "site": "Google Blog"
+   }
+  },
+  {
+   "label": "NVIDIA と SpaceX、軌道で動かすAI計算機 Kyber Galaxy を発表",
+   "points": [
+    "Vera Rubin を宇宙向けに作り直した Kyber Galaxy。SpaceX と共同で設計",
+    "Rubin GPU 72基と Vera CPU 36基。大きさは地上版の3分の1",
+    "SpaceX の衛星に組みこむ。打ち上げの時期と費用は示さず"
+   ],
+   "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit",
+   "lines": [
+    {
+     "say": "三本目は、エヌビディアです。エーアイ用の計算機を、宇宙の軌道で動かせるようにした、カイバー・ギャラクシーを発表しました。スペースエックスと共同で設計しています。",
+     "show": "3本目は、NVIDIA です。AI用の計算機を、宇宙の軌道で動かせるようにした Kyber Galaxy を発表しました。SpaceX と共同で設計しています。"
+    },
+    {
+     "say": "ジーピーユー七十二基をのせ、大きさは地上のものの三分の一だそうです。最初の打ち上げの時期は、示されていません。",
+     "show": "GPU 72基をのせ、大きさは地上のものの3分の1だそうです。最初の打ち上げの時期は、示されていません。"
+    }
+   ],
+   "details": [
+    "The Next Web によると、NVIDIA は12月1日、ワシントン DC で開いた GTC で発表しました。新しい基盤 NVIDIA Space Computing の一部で、地球の低い軌道を回る、太陽光だけで動く SpaceX の衛星に組みこまれます。",
+    "Vera Rubin NVL72 にあたる、Rubin GPU 72基と Vera CPU 36基をのせます。NVIDIA は、地上版と同じ計算の密度を3分の1の大きさで実現したとしています。ケーブルをなくし、放射線に耐え、荷電粒子による誤りから復旧できる作りで、液体の冷却と、軌道で開く放熱板で熱を宇宙に逃がします。",
+    "最初の打ち上げの時期と費用は、明らかにしていません。両社は、ほかの宇宙企業も使える参照設計を定めるとしています。開発者は、地上と軌道で同じ CUDA のソフトウェアを使えます。"
+   ],
+   "link": {
+    "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit",
+    "title": "Nvidia and SpaceX design Kyber Galaxy to put Vera Rubin AI chips in orbit",
+    "site": "The Next Web",
+    "image": "https://media.thenextweb.com/2026/12/satellite-orbiting-earth-north-america-night-lights.jpg"
+   }
+  },
+  {
+   "label": "AWS、AIが見落とすバグを数学で見つける Project C2",
+   "points": [
+    "言語モデルと、数学で動作を証明する自動推論を組み合わせる",
+    "22のオープンソースで、800を超えるバグを発見",
+    "まずは、限られた数の顧客に提供"
+   ],
+   "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+   "lines": [
+    {
+     "say": "四本目は、エーダブリューエスです。エーアイのモデルでも見落とす、まれなバグを見つける仕組み、プロジェクト・シーツーを発表しました。",
+     "show": "4本目は、AWS です。AIのモデルでも見落とす、まれなバグを見つける仕組み、Project C2 を発表しました。"
+    },
+    {
+     "say": "言語モデルに、数学の証明を組み合わせます。二十二のオープンソースのソフトで試し、はっぴゃくを超えるバグが見つかったそうです。",
+     "show": "言語モデルに、数学の証明を組み合わせます。22のオープンソースのソフトで試し、800を超えるバグが見つかったそうです。"
+    }
+   ],
+   "details": [
+    "正式な名前は Project Code Confidence です。コードと文書を読んで「どう動くべきか」をつかみ、実際の作りがそのとおりに動くことを証明しようとします。食い違いが出たら、理解を直してやり直すか、本物のバグとして扱います。数学の道具のひとつとして、定理証明の Lean を使います。",
+    "バグが見つかると、実際の実装で再現するテストを作り、深刻さを評価し、修正を作って、その正しさも証明します。AWS は、22のオープンソースのプロジェクトで、競合状態やスレッド安全性の問題など800を超えるバグを見つけ、修正を管理者に伝えたとしています。Amazon Aurora、DynamoDB、EBS にも使っています。",
+    "まず限られた数の顧客に開放し、順に広げる計画です。AIや自動推論の専門知識は要らないとしています。価格の記載はありません。"
+   ],
+   "link": {
+    "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+    "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+    "site": "About Amazon",
+    "image": "https://assets.aboutamazon.com/3e/69/91a386ab4d9a86afca2513707cac/ai-nerosymbo-hero1-amazon-news-1.jpeg"
+   }
+  },
+  {
+   "label": "Ai2、40億パラメータの調査エージェント DR Tulu 2 を公開",
+   "points": [
+    "Web を調べて答えをまとめる、オープンな調査エージェント。4B パラメータ",
+    "本物の Web ではなく、模擬の検索環境で強化学習",
+    "検索の費用は、4,548ドルから17ドル52セントに"
+   ],
+   "url": "https://allenai.org/blog/dr-tulu2",
+   "lines": [
+    {
+     "say": "五本目は、研究所のエーアイ・ツーです。ウェブを調べて答えをまとめるエージェント、ディーアール・トゥル・ツーを公開しました。四十億パラメータの小さなモデルです。",
+     "show": "5本目は、研究所の Ai2 です。Web を調べて答えをまとめるエージェント、DR Tulu 2 を公開しました。40億パラメータの小さなモデルです。"
+    },
+    {
+     "say": "本物のウェブのかわりに、模擬の検索環境で学習させました。検索にかかる費用は、四千五百ドルあまりから、十七ドルほどに下がったそうです。",
+     "show": "本物の Web のかわりに、模擬の検索環境で学習させました。検索にかかる費用は、4,500ドルあまりから、17ドルほどに下がったそうです。"
+    }
+   ],
+   "details": [
+    "12月1日の公開です。Qwen3.5-4B をもとに、蒸留を使わず、強化学習で直接学習させました。検索の課題と模擬の検索環境を自動で作る枠組み DR-Anything も、あわせて公開しています。モデルの重み、手法、学習の基盤、模擬の環境が公開されています。",
+    "1回の学習でおよそ1,000万回の検索が要ります。Ai2 の実験では、検索 API の費用は本物の Web で4,548ドル、模擬の環境で17ドル52セントでした。検索の待ち時間も、平均186秒から0.8秒に縮んだとしています。学習は、一般の Web、科学、金融の3つの環境の順に行いました。",
+    "Ai2 によると、10の指標のうち9つで、オープンな調査エージェントの最高を更新しました。10の指標の平均は49.3で、もとのモデルの30.8から上がり、Qwen3.5-397B-A17B の50.2に0.9ポイント差まで近づいたとしています。"
+   ],
+   "link": {
+    "url": "https://allenai.org/blog/dr-tulu2",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "site": "Ai2",
+    "image": "https://www.datocms-assets.com/64837/1796102047-00_hero_yuvphcg1dbpa.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、クロード。アップル・ウォッチに話しかけて、使えるようになりました。",
+   "show": "夕方の注目は、Claude。Apple Watch に話しかけて、使えるようになりました。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-02",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 118.79,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.435,
+   "show": "おつかれさまです、AIテックラジオです。12月2日、水曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.685,
+   "end": 12.21,
+   "show": "夕方は、Claude が Apple Watch で使えるようになった話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.26,
+   "end": 21.1,
+   "show": "まずは、Anthropic です。Claude の、Apple Watch 向けのアプリを公開しました。時計に話しかけて使う作りです。",
+   "part": 1
+  },
+  {
+   "start": 21.35,
+   "end": 27.771,
+   "show": "前の会話の続きも、時計からできます。無料のプランを含む、すべてのプランで使えるそうです。",
+   "part": 1
+  },
+  {
+   "start": 28.821,
+   "end": 37.163,
+   "show": "2本目は、Google DeepMind です。人の細胞が、薬などにどう反応するかを予測するモデル、CellGemma を公開しました。",
+   "part": 2
+  },
+  {
+   "start": 37.413,
+   "end": 47.077,
+   "show": "がんの研究で、試す薬をしぼりこむのに使います。ワークステーションの GPU 1つで動き、重みは Apache 2.0 で公開されています。",
+   "part": 2
+  },
+  {
+   "start": 48.127,
+   "end": 59.188,
+   "show": "3本目は、NVIDIA です。AI用の計算機を、宇宙の軌道で動かせるようにした Kyber Galaxy を発表しました。SpaceX と共同で設計しています。",
+   "part": 3
+  },
+  {
+   "start": 59.438,
+   "end": 67.331,
+   "show": "GPU 72基をのせ、大きさは地上のものの3分の1だそうです。最初の打ち上げの時期は、示されていません。",
+   "part": 3
+  },
+  {
+   "start": 68.381,
+   "end": 76.691,
+   "show": "4本目は、AWS です。AIのモデルでも見落とす、まれなバグを見つける仕組み、Project C2 を発表しました。",
+   "part": 4
+  },
+  {
+   "start": 76.941,
+   "end": 85.154,
+   "show": "言語モデルに、数学の証明を組み合わせます。22のオープンソースのソフトで試し、800を超えるバグが見つかったそうです。",
+   "part": 4
+  },
+  {
+   "start": 86.204,
+   "end": 96.743,
+   "show": "5本目は、研究所の Ai2 です。Web を調べて答えをまとめるエージェント、DR Tulu 2 を公開しました。40億パラメータの小さなモデルです。",
+   "part": 5
+  },
+  {
+   "start": 96.993,
+   "end": 106.913,
+   "show": "本物の Web のかわりに、模擬の検索環境で学習させました。検索にかかる費用は、4,500ドルあまりから、17ドルほどに下がったそうです。",
+   "part": 5
+  },
+  {
+   "start": 107.963,
+   "end": 113.605,
+   "show": "夕方の注目は、Claude。Apple Watch に話しかけて、使えるようになりました。",
+   "part": 6
+  },
+  {
+   "start": 113.855,
+   "end": 116.735,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.26
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.26,
+   "end": 28.821
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.821,
+   "end": 48.127
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.127,
+   "end": 68.381
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 68.381,
+   "end": 86.204
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 86.204,
+   "end": 107.963
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 107.963,
+   "end": 118.785
+  }
+ ],
+ "made_at": "2026-12-02T16:30:14"
+}

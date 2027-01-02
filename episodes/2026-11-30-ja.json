@@ -1,0 +1,310 @@
+{
+ "title": "Samsung、初の人型ロボットをCESで公開へ",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十一月三十日、月曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。11月30日、月曜日の朝です。"
+  },
+  {
+   "say": "今日は、サムスンが、初めての人型ロボットを、シーイーエスで公開すると報じられた話など、五本お届けします。",
+   "show": "今日は、Samsungが、初めての人型ロボットを、CESで公開すると報じられた話など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Samsung、初の人型ロボットを CES 2027 で公開へとの報道",
+   "points": [
+    "試作機を取締役会に披露し、CES 2027 で公開する予定と Reuters が報道",
+    "工場などで、ものを確実に扱える手の器用さに力を入れる",
+    "手には、折りたたみスマートフォンと同じ精密な加工と組み立ての技術"
+   ],
+   "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+   "lines": [
+    {
+     "say": "まずは、サムスンです。初めての人型ロボットを、シーイーエス二千二十七で公開する予定だと、ロイターが報じました。",
+     "show": "まずは、Samsungです。初めての人型ロボットを、CES 2027で公開する予定だと、Reutersが報じました。"
+    },
+    {
+     "say": "試作機は、すでに取締役会に披露されたそうです。工場などで、ものを確実に扱える、手の器用さに、力を入れていると伝えられています。",
+     "show": "試作機は、すでに取締役会に披露されたそうです。工場などで、ものを確実に扱える、手の器用さに、力を入れていると伝えられています。"
+    }
+   ],
+   "details": [
+    "Engadget が11月29日に、Reuters の報道として伝えました。Samsung は最近、初めての人型ロボットの試作機を取締役会に見せ、CES 2027 で公開する予定だそうです。記事は報道をもとにしたもので、Samsung 自身の発表ではありません。",
+    "記事によると、Samsung は、工場や製造の現場で、ものを確実に扱えるロボットに力を入れています。Samsung は今年、ロボットの部門「Robotics eXperience（RX）」を作っています。記事は、競合として Tesla の Optimus、Unitree、Boston Dynamics を挙げています。",
+    "Korea JoongAng Daily の報道として、Galaxy の折りたたみスマートフォンに使われているのと同じ、精密な加工と組み立ての技術を、ロボットの手に使っていると伝えています。人に近い器用さを出すためだそうです。"
+   ],
+   "link": {
+    "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+    "title": "Samsung will reportedly reveal its first humanoid robot at CES - Engadget",
+    "site": "Engadget",
+    "image": "https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/l-intro-1795973327.jpg"
+   }
+  },
+  {
+   "label": "Adobe、ブラックフライデーはAI経由の客の購入率が68%高い",
+   "points": [
+    "AIのサービスから小売サイトに来た人は、購入に至る割合が68%高い",
+    "AI経由の訪問は、前の年の2倍に",
+    "オンラインの売上は131億ドル。前の年より11.1%増えて過去最高"
+   ],
+   "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+   "lines": [
+    {
+     "say": "続いて、アドビの調査です。アメリカのブラックフライデーで、エーアイのサービスから小売サイトを訪れた人は、ほかの経路の人より、購入に至る割合が、六十八パーセント高かったそうです。",
+     "show": "続いて、Adobeの調査です。アメリカのブラックフライデーで、AIのサービスから小売サイトを訪れた人は、ほかの経路の人より、購入に至る割合が、68%高かったそうです。"
+    },
+    {
+     "say": "エーアイ経由の訪問は、前の年の二倍に。オンラインの売上は、百三十一億ドルで、過去最高だったと発表されています。",
+     "show": "AI経由の訪問は、前の年の2倍に。オンラインの売上は、131億ドルで、過去最高だったと発表されています。"
+    }
+   ],
+   "details": [
+    "CMSWire が、Adobe Analytics が11月28日に出したブラックフライデー（11月27日）の確定値として伝えました。AIのチャットやブラウザのリンクから小売サイトに来た訪問は、ほかの経路より購入に至る割合が68%高く、去年のブラックフライデーの38%から広がりました。1回の訪問あたりの売上は126%多かったそうです。",
+    "アメリカの小売サイトへのAI経由の訪問は、前の年より100%増えました。Adobe の9月の予測は95%増でした。去年のブラックフライデーは805%増だったので、伸びは落ち着いてきています。",
+    "オンラインの支出は131億ドルで、前の年より11.1%増えました。Adobe の当初の予測は129億ドルでした。記事は、Adobe が、全体のうちAI経由の訪問が占める割合を明かしていないこと、小売サイトやアプリに組み込まれたアシスタントは数に入っていないことにも触れています。"
+   ],
+   "link": {
+    "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+    "title": "Adobe Black Friday Data Shows Chatbot Shoppers Outbuy Everyone Else",
+    "site": "CMSWire",
+    "image": "https://www.cmswire.com/-/media/8045765d653e45a99c96c0992fa2eae3.ashx?mw=1200"
+   }
+  },
+  {
+   "label": "米国の規制と蒸留への対策で、中国のAIモデル開発に遅れとの報道",
+   "points": [
+    "Z.AI の GLM-5.5 は11月に出る予定だったが、まだ出ていない",
+    "Moonshot の Kimi K4 は、2027年の半ばごろにずれ込むおそれ",
+    "11月19日に発効した米商務省の規則が、海外のデータセンターの利用を制限"
+   ],
+   "url": "https://www.devdiscourse.com/article/international/4012458-exclusive-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say",
+   "lines": [
+    {
+     "say": "三本目は、中国のエーアイ開発です。アメリカの半導体の規制と、蒸留への対策で、開発が遅れていると、ロイターが関係者の話として報じました。",
+     "show": "3本目は、中国のAI開発です。アメリカの半導体の規制と、蒸留への対策で、開発が遅れていると、Reutersが関係者の話として報じました。"
+    },
+    {
+     "say": "ズィー・エーアイは、ジーエルエム・ごーてんごを、十一月に出す予定でしたが、まだ出ていません。ムーンショットの、キミ・ケーフォーも、来年の半ばごろに、ずれ込むおそれがあるそうです。",
+     "show": "Z.AIは、GLM-5.5を、11月に出す予定でしたが、まだ出ていません。Moonshotの、Kimi K4も、来年の半ばごろに、ずれ込むおそれがあるそうです。"
+    }
+   ],
+   "details": [
+    "Reuters が、事情を知る2人の話として報じました。GLM-5.5 は約3兆パラメータのモデルで、蒸留を防ぐ対策が遅れの一因だそうです。年内の公開を目指していましたが、新しい規制で、2027年の第1四半期かそれ以降になるおそれがあるとしています。Z.AI は、取材にすぐには回答していません。",
+    "Moonshot は、海外の事業者から計算資源を借りて学習しています。関係者によると、海外の計算資源を使えなくなれば、ふだん6か月の公開の間隔が、12か月かそれ以上に延びると社内で見ているそうです。別の関係者によると、ヨーロッパでの調達を増やし、中国のチップメーカーにも声をかける計画です。",
+    "規則は、海外のデータセンターで、Nvidia の H100 でおよそ750個分を超える計算資源を使う取り決めに、許可を求めるものです。蒸留は、ほかのモデルの出力で学習させる方法です。Anthropic は9月に、蒸留が疑われる約2億件のやりとりを確認したと述べています。"
+   ],
+   "link": {
+    "url": "https://www.devdiscourse.com/article/international/4012458-exclusive-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say",
+    "title": "EXCLUSIVE-US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+    "site": "Devdiscourse（Reuters）"
+   }
+  },
+  {
+   "label": "マスク氏、「Google が SpaceX の計算資源をもっと借りたがっている」",
+   "points": [
+    "マスク氏が X に、Google が追加で借りることに関心を示したと投稿",
+    "Google は6月に、月9億2,000万ドルを払う契約を結んでいる",
+    "追加の話し合いがあるかどうかは、確認されていない"
+   ],
+   "url": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex",
+   "lines": [
+    {
+     "say": "四本目は、スペースエックスです。イーロン・マスク氏が、グーグルは、計算資源をもっと借りることに、関心を示していると、エックスに投稿しました。",
+     "show": "4本目は、SpaceXです。イーロン・マスク氏が、Googleは、計算資源をもっと借りることに、関心を示していると、Xに投稿しました。"
+    },
+    {
+     "say": "グーグルは、すでに、月に九億二千万ドルを支払う契約を結んでいます。追加の話し合いがあるかどうかは、確認できていないと、記事は伝えています。",
+     "show": "Googleは、すでに、月に9億2,000万ドルを支払う契約を結んでいます。追加の話し合いがあるかどうかは、確認できていないと、記事は伝えています。"
+    }
+   ],
+   "details": [
+    "TNW が11月29日に伝えました。マスク氏は土曜日の早い時間に、Google と Anthropic を比べた利用者への返信で、「どちらが多く買うかはわからないが、Google は、もっと計算資源を借りることに関心を示している」と書きました。くわしい説明はありませんでした。",
+    "記事によると、Google は6月に、2026年10月から2029年6月まで、月9億2,000万ドルを支払うことで合意しました。対象は、約11万個の Nvidia の GPU などです。Google は当時、Gemini Enterprise の需要にこたえるための「短期のつなぎ」と説明していました。",
+    "根拠は、マスク氏の投稿だけです。Bloomberg が最初に報じ、Google は、営業時間外に送られた問い合わせに回答しなかったそうです。TNW も、両社が追加の容量について話し合っているかどうかは、独自に確認できていないとしています。"
+   ],
+   "link": {
+    "url": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex",
+    "title": "Musk says Google wants more SpaceX computing power",
+    "site": "TNW",
+    "image": "https://media.thenextweb.com/2026/10/elon-musk-us-flags-new-golden-age-summit-white-house.jpg"
+   }
+  },
+  {
+   "label": "ドイツの社会裁判所、AIで書かれた訴えが件数の急増に拍車",
+   "points": [
+    "ベルリンの社会裁判所は、扱う件数が去年より28%増えた",
+    "ノルトライン・ヴェストファーレン州では、急ぎの案件が約1,400件から3,600件に",
+    "ヘッセン州の司法大臣は、急ぎの申し立てに15ユーロの手数料を提案"
+   ],
+   "url": "https://startupfortune.com/germanys-social-courts-say-ai-drafted-lawsuits-are-adding-to-a-case-surge/",
+   "lines": [
+    {
+     "say": "最後は、ドイツの裁判所です。社会裁判所で、エーアイで書かれたとみられる訴えが、件数の増加に拍車をかけていると報じられました。",
+     "show": "最後は、ドイツの裁判所です。社会裁判所で、AIで書かれたとみられる訴えが、件数の増加に拍車をかけていると報じられました。"
+    },
+    {
+     "say": "ベルリンでは、扱う件数が、去年より二十八パーセント増えました。ヘッセン州の司法大臣は、急ぎの申し立てに、十五ユーロの手数料をかける案を出しています。",
+     "show": "ベルリンでは、扱う件数が、去年より28%増えました。ヘッセン州の司法大臣は、急ぎの申し立てに、15ユーロの手数料をかける案を出しています。"
+    }
+   ],
+   "details": [
+    "Startup Fortune が、Deutsche Welle などの報道をまとめて伝えました。ベルリンの社会裁判所の広報を務める判事は、件数の増加について「一部はきっとAIのため」と話しています。今年、失業給付の制裁が厳しくなったことも、影響している可能性があるそうです。",
+    "ノルトライン・ヴェストファーレン州の8つの社会裁判所では、急ぎの案件が、2025年の第1四半期から2026年の第1四半期のあいだに、約1,400件から3,600件に増えました。ポツダムの社会裁判所には、800ページの訴えが届いたそうです。所長は、AIで書かれた訴えは見分けやすいが、それでもすべてに対応しなければならないと話しています。",
+    "手数料の案は、ハンブルクでの司法大臣の会議では採用されませんでした。作業部会が、2027年の春までに対策を提言します。福祉団体の VdK は、社会裁判所の手続きが無料であることは守るべき原則だとして、反対しています。"
+   ],
+   "link": {
+    "url": "https://startupfortune.com/germanys-social-courts-say-ai-drafted-lawsuits-are-adding-to-a-case-surge/",
+    "title": "Germany's social courts say AI-drafted lawsuits are adding to a case surge - Startup Fortune",
+    "site": "Startup Fortune",
+    "image": "https://startupfortune.com/wp-content/uploads/2026/11/vdk-marcus-howe-christian-heinz.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、サムスン。初めての人型ロボットを、シーイーエスで公開すると報じられました。",
+   "show": "今日の注目は、Samsung。初めての人型ロボットを、CESで公開すると報じられました。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "ja",
+ "seconds": 136.9,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.819,
+   "show": "おはようございます、AIテックラジオです。11月30日、月曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 7.069,
+   "end": 14.962,
+   "show": "今日は、Samsungが、初めての人型ロボットを、CESで公開すると報じられた話など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 16.012,
+   "end": 24.225,
+   "show": "まずは、Samsungです。初めての人型ロボットを、CES 2027で公開する予定だと、Reutersが報じました。",
+   "part": 1
+  },
+  {
+   "start": 24.475,
+   "end": 34.438,
+   "show": "試作機は、すでに取締役会に披露されたそうです。工場などで、ものを確実に扱える、手の器用さに、力を入れていると伝えられています。",
+   "part": 1
+  },
+  {
+   "start": 35.488,
+   "end": 48.32,
+   "show": "続いて、Adobeの調査です。アメリカのブラックフライデーで、AIのサービスから小売サイトを訪れた人は、ほかの経路の人より、購入に至る割合が、68%高かったそうです。",
+   "part": 2
+  },
+  {
+   "start": 48.57,
+   "end": 57.391,
+   "show": "AI経由の訪問は、前の年の2倍に。オンラインの売上は、131億ドルで、過去最高だったと発表されています。",
+   "part": 2
+  },
+  {
+   "start": 58.441,
+   "end": 69.492,
+   "show": "3本目は、中国のAI開発です。アメリカの半導体の規制と、蒸留への対策で、開発が遅れていると、Reutersが関係者の話として報じました。",
+   "part": 3
+  },
+  {
+   "start": 69.742,
+   "end": 81.315,
+   "show": "Z.AIは、GLM-5.5を、11月に出す予定でしたが、まだ出ていません。Moonshotの、Kimi K4も、来年の半ばごろに、ずれ込むおそれがあるそうです。",
+   "part": 3
+  },
+  {
+   "start": 82.365,
+   "end": 92.787,
+   "show": "4本目は、SpaceXです。イーロン・マスク氏が、Googleは、計算資源をもっと借りることに、関心を示していると、Xに投稿しました。",
+   "part": 4
+  },
+  {
+   "start": 93.037,
+   "end": 103.319,
+   "show": "Googleは、すでに、月に9億2,000万ドルを支払う契約を結んでいます。追加の話し合いがあるかどうかは、確認できていないと、記事は伝えています。",
+   "part": 4
+  },
+  {
+   "start": 104.369,
+   "end": 113.596,
+   "show": "最後は、ドイツの裁判所です。社会裁判所で、AIで書かれたとみられる訴えが、件数の増加に拍車をかけていると報じられました。",
+   "part": 5
+  },
+  {
+   "start": 113.846,
+   "end": 124.982,
+   "show": "ベルリンでは、扱う件数が、去年より28%増えました。ヘッセン州の司法大臣は、急ぎの申し立てに、15ユーロの手数料をかける案を出しています。",
+   "part": 5
+  },
+  {
+   "start": 126.032,
+   "end": 132.464,
+   "show": "今日の注目は、Samsung。初めての人型ロボットを、CESで公開すると報じられました。",
+   "part": 6
+  },
+  {
+   "start": 132.714,
+   "end": 134.847,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.012
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.012,
+   "end": 35.488
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.488,
+   "end": 58.441
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 58.441,
+   "end": 82.365
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 82.365,
+   "end": 104.369
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 104.369,
+   "end": 126.032
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 126.032,
+   "end": 136.897
+  }
+ ],
+ "made_at": "2026-11-30T08:26:48"
+}

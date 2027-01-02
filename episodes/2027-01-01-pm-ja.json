@@ -1,0 +1,312 @@
+{
+ "date": "2027-01-01",
+ "edition": "pm",
+ "title": "River、2.66兆の公開モデルを発表",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。一月一日、金曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。1月1日、金曜日の夕方です。"
+  },
+  {
+   "say": "この時間は、四人のチームが作ったという、二兆パラメータを超える公開モデルなど、五本お届けします。",
+   "show": "この時間は、4人のチームが作ったという、2兆パラメータを超える公開モデルなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "River AI、2.66兆パラメータの River-1-Base の重みを公開。4人のチームが約60日で作ったと説明",
+   "points": [
+    "River-1-Base は、指示に従う学習をする前のベースモデル。合計2.66兆パラメータで、トークンごとに働くのは528億。コンテキストは100万トークン",
+    "River によると、4人のチームが約60日で作った。2,304基の NVIDIA GB300 で15.42兆トークンを学習し、費用は試算で約750万ドル",
+    "商用利用や再配布を認める独自のライセンス。数字は River の投稿によるもので、知識を問うテストでは比較相手に届かなかった"
+   ],
+   "url": "https://ai.info/news/river-1-base-open-weight-model-release",
+   "lines": [
+    {
+     "say": "まずは、大きな公開モデルです。リバー・エーアイが、にーてんろくろく兆パラメータのモデル、リバー・ワン・ベースの重みを公開しました。",
+     "show": "まずは、大きな公開モデルです。River AI が、2.66兆パラメータのモデル River-1-Base の重みを公開しました。"
+    },
+    {
+     "say": "四人のチームが、およそ六十日で作ったと説明しています。学習の費用は、試算でおよそ七百五十万ドルだそうです。",
+     "show": "4人のチームが、約60日で作ったと説明しています。学習の費用は、試算で約750万ドルだそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の記事によると、River AI は12月31日付の投稿で、River-1-Base の重みを Hugging Face で公開しました。指示に従う学習をする前のベースモデルで、コード、数学、科学、長い文脈の作業に重点を置いています。合計2.66兆パラメータの Mixture-of-Experts で、トークンごとに働くのは528億です。62層で、層ごとに1,536のエキスパートから16を選びます。コンテキストは100万トークン、チェックポイントは4.96 TiB で254個に分かれています。",
+    "River によると、4人のチームが約60日で作りました。学習したのは15.42兆トークンで、2,304基の NVIDIA GB300 を約138万 GPU 時間使いました。費用の約750万ドルは、1 GPU 時間あたり5.45ドルという例の料金で計算した試算で、確かめられた価格ではありません。学習には Rust と CUDA で書いたエンジンを使ったとしています。",
+    "ライセンスは River Open Model License で、商用利用、研究、追加学習、再配布を認めます。派生したモデルを配るときは、名前に「River」を入れる必要があります。River の比較では、DeepSeek-V4-Pro-Base に対して、MATH が82.18%対71.24%、SWE-bench Verified が59.91%対44.40%でした。一方、SimpleQA と TriviaQA では届いていません。記事は、確かめた情報源が River 自身の投稿だけだと断っています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/river-1-base-open-weight-model-release",
+    "title": "River releases 2.66-trillion-parameter open-weight model",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F1c1fa5d1-7c63-42d2-80a6-3dfeb638e2ca.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "China Telecom の AI 部門、2,850億パラメータの Xing4.1-Flash の重みを Apache 2.0 で公開。学習は Ascend 910C を8,192基",
+   "points": [
+    "コーディングと複雑なエージェントの作業向け。合計2,850億パラメータで、トークンごとに働くのは170億。コンテキストは100万トークン",
+    "学習には Ascend 910C を8,192基と、フレームワークの MindSpore を使った。PyTorch 用に変換した重みも配る",
+    "Terminal-Bench 4.1 は50で、比較した DeepSeek と GLM を上回る。DeepSWE や MMLU-Pro では下回り、すべてで上ではない"
+   ],
+   "url": "https://ai.info/news/china-telecom-xing41-flash-open-weights",
+   "lines": [
+    {
+     "say": "続いて、中国の通信会社です。チャイナ・テレコムのエーアイ部門が、二千八百五十億パラメータのモデル、シン・よんてんいち・フラッシュの重みを公開しました。",
+     "show": "続いて、中国の通信会社です。China Telecom の AI 部門が、2,850億パラメータのモデル Xing4.1-Flash の重みを公開しました。"
+    },
+    {
+     "say": "ライセンスは、アパッチ・にーてんゼロです。学習には、アセンドのチップを、八千百九十二基使ったそうです。",
+     "show": "ライセンスは Apache 2.0 です。学習には、Ascend のチップを8,192基使ったそうです。"
+    }
+   ],
+   "details": [
+    "AI.info の記事によると、公開したのは China Telecom の AI 部門（China Telecom Artificial Intelligence Technology）です。Xing4.1-Flash は Xing 4 シリーズの更新で、コーディングと複雑なエージェントの作業向けとされています。合計2,850億パラメータの Mixture-of-Experts で、トークンごとに働くのは170億、コンテキストは100万トークンです。Hugging Face のリポジトリは12月30日に現れたと伝えられています。",
+    "学習には Ascend 910C を8,192基と、フレームワークの MindSpore を使ったとしています。重みは MindSpore の形式のほか、PyTorch の safetensors に変換したものも用意され、Transformers、SGLang、vLLM で読み込めます。45層で、深さより幅を優先した設計は、Ascend のチップに合わせたものだと説明しています。",
+    "開発元の比較では、Terminal-Bench 4.1 が50で、DeepSeek-V4.1-Flash-1017 の32.3、GLM-5.3 の40.9を上回りました。社内の評価による SWE-Bench ProMax は65.6です。一方、DeepSWE v1.1 は73.5で DeepSeek の74.3を下回り、MMLU-Pro も86.8で2つのモデルを下回りました。記事は、一部の点数が社内の評価で、順位表の結果ではないと区別しています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/china-telecom-xing41-flash-open-weights",
+    "title": "China Telecom posts 285-billion-parameter Xing4.1-Flash weights",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F74e3ea72-eeca-4f8e-bb0b-543df58ec49e.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Meta、撮った動画のカメラの動きと時間の流れを変えて作り直すモデル Spacetimer を公開。研究用の非商用ライセンス",
+   "points": [
+    "元の動画、カメラの道筋、どの瞬間をどのコマに出すかの指定を入力にする。逆再生、スローモーション、止めた瞬間を回り込む映像が作れる",
+    "Hugging Face の表記は310億パラメータ。論文は12月29日付で、NVIDIA の Cosmos 3 Super をもとにしている。小さい Nano 版もある",
+    "入力も出力も81コマの480p。元の動画に映っていない部分は、ない物や文字を作ってしまうことがある"
+   ],
+   "url": "https://ai.info/news/meta-spacetimer-video-reshooting-31b",
+   "lines": [
+    {
+     "say": "次は、動画のモデルです。メタが、撮ったあとの動画のカメラの動きと、時間の流れを変えて作り直すモデル、スペースタイマーを公開しました。",
+     "show": "次は、動画のモデルです。Meta が、撮ったあとの動画のカメラの動きと、時間の流れを変えて作り直すモデル Spacetimer を公開しました。"
+    },
+    {
+     "say": "止めた瞬間を、カメラが回り込むような映像も作れます。ライセンスは、研究用の非商用です。",
+     "show": "止めた瞬間を、カメラが回り込むような映像も作れます。ライセンスは、研究用の非商用です。"
+    }
+   ],
+   "details": [
+    "AI.info の記事によると、Spacetimer は、すでにある動画を、見かけのカメラの道筋と時間の進み方を変えて作り直します。入力は、元の動画、求めるカメラの道筋、そして出力の各コマに元のどの瞬間を出すかを決めるタイムマップです。組み合わせると、逆再生、スローモーション、止めてから再開する映像が作れます。入力も出力も、81コマの480pです。",
+    "Hugging Face のリポジトリは310億パラメータと表記しています。12月29日に投稿された論文は、640億パラメータのバックボーンのうち約310億を学習したと説明していて、記事はこの食い違いを指摘しています。大きいほうは NVIDIA の Cosmos 3 Super をもとに、80基の GB300 で約42時間学習しました。小さい Spacetimer-Nano もあります。リポジトリにあるのは追加学習で変えた部分だけで、NVIDIA のもとの重みは別に取る必要があります。ライセンスは Meta の FAIR の非商用の研究ライセンスです。",
+    "論文によると、合成と実写の多視点のデータで、試した公開ずみの手法と同等かそれ以上でした。注意点として、元の動画に映っていない部分は、ない物や文字を作るなど、誤ることがあります。カメラを大きく動かして元の視点との重なりが少なくなると、品質が落ちます。Meta は、人物の特定や、実在の人をだましたり装ったりする内容を、用途から除いています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/meta-spacetimer-video-reshooting-31b",
+    "title": "Meta's Spacetimer reshoots video with new camera paths and timing",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F4aface95-3724-4d61-a80c-57875e157200.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "Ant Group、1曲まるごとの歌を作る GroovaMusic の重みを公開。利用は非商用の学術研究に限る",
+   "points": [
+    "12月30日に公開。曲調の指定と構成つきの歌詞から、48kHz ステレオで1曲を作る Producer の重みと推論コード",
+    "歌詞や曲調を考える Composer と、エージェントの部分は含まない",
+    "GroovaMusic Academic Research License で、商用利用と本番での運用は禁止"
+   ],
+   "url": "https://ai.info/news/ant-group-groovamusic-song-model-weights",
+   "lines": [
+    {
+     "say": "続いて、音楽です。アント・グループが、一曲まるごとの歌を作るモデル、グルーバ・ミュージックの重みを公開しました。",
+     "show": "続いて、音楽です。Ant Group が、1曲まるごとの歌を作るモデル GroovaMusic の重みを公開しました。"
+    },
+    {
+     "say": "曲調の指定と歌詞から、ステレオの音を作ります。使えるのは、商用ではない学術研究だけです。",
+     "show": "曲調の指定と歌詞から、ステレオの音を作ります。使えるのは、非商用の学術研究だけです。"
+    }
+   ],
+   "details": [
+    "AI.info の記事によると、Ant Group は12月30日、inclusionAI の名義で、GroovaMusic の音を作る部分である Producer の重みと推論コードを公開しました。Producer は、曲調の指定と構成つきの歌詞から、48kHz ステレオの波形で1曲まるごとを作ります。歌詞に入れたイントロ、バース、コーラスなどの区切りのタグで、曲の構成を導けます。",
+    "公開されたのは Producer だけです。文章や画像から曲調の指定と歌詞を作る Composer と、エージェントでまとめる部分は含まれていません。技術報告によると、長い曲では誤りが積み重なって崩れやすいため、ABC 記譜法による計画と、複数回の強化学習などを使いました。社内の専門家による評価は良好だったとしていますが、記事は具体的な数字を示していません。",
+    "ライセンスは GroovaMusic Academic Research License で、非商用の学術研究に限られます。商用利用と本番での運用は禁止です。モデルは、事実、曲調、歌詞、著作権の正しさを保証しません。使う歌詞や参考の素材、配る音声については、利用者が責任を負うとされています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/ant-group-groovamusic-song-model-weights",
+    "title": "Ant Group releases song model weights for academic research",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F4624f1e9-2b93-40ab-b9d7-969329faf646.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  },
+  {
+   "label": "中国の最高人民法院、AI の DABUS を発明者とした特許出願の拒絶を支持。「発明者は自然人でなければならない」",
+   "points": [
+    "出願人 Stephen Thaler 氏の上訴を退けた終審の判決。判決は12月8日付で、裁判所は12月28日に判決を、30日に要旨を公開した",
+    "発明者は、発明の実質的な特徴に創造的な貢献をした自然人に限るとした。いまの中国の法律は、AI に民事上の権利能力を認めていない",
+    "AI を使った発明が特許を取れないという意味ではない。創造的な貢献をした人が発明者になる"
+   ],
+   "url": "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor",
+   "lines": [
+    {
+     "say": "最後は、特許です。中国の最高人民法院が、エーアイのダバスを発明者とした特許出願について、拒絶を支持する判決を出しました。",
+     "show": "最後は、特許です。中国の最高人民法院が、AI の DABUS を発明者とした特許出願について、拒絶を支持する判決を出しました。"
+    },
+    {
+     "say": "発明者は、人でなければならないという判断です。エーアイを使った発明が、特許を取れないという意味ではないとしています。",
+     "show": "発明者は、人でなければならないという判断です。AI を使った発明が、特許を取れないという意味ではないとしています。"
+    }
+   ],
+   "details": [
+    "AI.info の記事によると、中国の最高人民法院は、AI システムの DABUS を発明者とした特許出願の拒絶を支持し、出願人の Stephen Thaler 氏の上訴を退けました。出願は食品の容器などに関するもので、2020年6月1日に中国の国内段階に入りました。国家知識産権局が2021年4月に拒絶し、北京知識産権法院も2025年8月に訴えを退けていました。判決は2026年12月8日付で、裁判所は12月28日に判決を、30日に事件の要旨を公開しました。",
+    "裁判所は、発明者は、発明の実質的な特徴に創造的な貢献をした自然人でなければならないと判断しました。発明者の立場は、特許の書類に名前が載る権利などの民事上の権利と結びついています。中国の民法が認める主体は、自然人、法人、非法人組織で、DABUS はどれにも当たらないとしました。AI を発明者と認めないと技術の革新や公開を妨げる、という Thaler 氏の主張も退けました。",
+    "裁判所は、AI を発明者と認めないことは、AI が作った発明が特許を取れないという意味ではないとしています。出願人は、AI が作った部分を、明細書などで自分から開示できます。最高人民法院は2026年9月7日の指針で、AI を使って発明を完成させた人は、実質的な特徴に創造的な貢献をしていれば発明者と認めるべきだとしています。"
+   ],
+   "link": {
+    "url": "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor",
+    "title": "China's Supreme People's Court upholds DABUS patent rejection, says an inventor must be a person",
+    "site": "AI.info",
+    "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F8b7992ad-56fe-4d00-940a-d9b587989cb0.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、リバー・エーアイの、二兆パラメータを超える公開モデルでした。数字は同社の説明によるものです。",
+   "show": "今日の注目は、River AI の、2兆パラメータを超える公開モデルでした。数字は同社の説明によるものです。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 117.19,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.488,
+   "show": "おつかれさまです、AIテックラジオです。1月1日、金曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 6.738,
+   "end": 13.767,
+   "show": "この時間は、4人のチームが作ったという、2兆パラメータを超える公開モデルなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.817,
+   "end": 23.329,
+   "show": "まずは、大きな公開モデルです。River AI が、2.66兆パラメータのモデル River-1-Base の重みを公開しました。",
+   "part": 1
+  },
+  {
+   "start": 23.579,
+   "end": 31.803,
+   "show": "4人のチームが、約60日で作ったと説明しています。学習の費用は、試算で約750万ドルだそうです。",
+   "part": 1
+  },
+  {
+   "start": 32.853,
+   "end": 43.264,
+   "show": "続いて、中国の通信会社です。China Telecom の AI 部門が、2,850億パラメータのモデル Xing4.1-Flash の重みを公開しました。",
+   "part": 2
+  },
+  {
+   "start": 43.514,
+   "end": 50.949,
+   "show": "ライセンスは Apache 2.0 です。学習には、Ascend のチップを8,192基使ったそうです。",
+   "part": 2
+  },
+  {
+   "start": 51.999,
+   "end": 61.62,
+   "show": "次は、動画のモデルです。Meta が、撮ったあとの動画のカメラの動きと、時間の流れを変えて作り直すモデル Spacetimer を公開しました。",
+   "part": 3
+  },
+  {
+   "start": 61.87,
+   "end": 68.601,
+   "show": "止めた瞬間を、カメラが回り込むような映像も作れます。ライセンスは、研究用の非商用です。",
+   "part": 3
+  },
+  {
+   "start": 69.651,
+   "end": 77.672,
+   "show": "続いて、音楽です。Ant Group が、1曲まるごとの歌を作るモデル GroovaMusic の重みを公開しました。",
+   "part": 4
+  },
+  {
+   "start": 77.922,
+   "end": 84.717,
+   "show": "曲調の指定と歌詞から、ステレオの音を作ります。使えるのは、非商用の学術研究だけです。",
+   "part": 4
+  },
+  {
+   "start": 85.767,
+   "end": 95.505,
+   "show": "最後は、特許です。中国の最高人民法院が、AI の DABUS を発明者とした特許出願について、拒絶を支持する判決を出しました。",
+   "part": 5
+  },
+  {
+   "start": 95.755,
+   "end": 103.649,
+   "show": "発明者は、人でなければならないという判断です。AI を使った発明が、特許を取れないという意味ではないとしています。",
+   "part": 5
+  },
+  {
+   "start": 104.699,
+   "end": 112.005,
+   "show": "今日の注目は、River AI の、2兆パラメータを超える公開モデルでした。数字は同社の説明によるものです。",
+   "part": 6
+  },
+  {
+   "start": 112.255,
+   "end": 115.135,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.817
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.817,
+   "end": 32.853
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.853,
+   "end": 51.999
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 51.999,
+   "end": 69.651
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.651,
+   "end": 85.767
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 85.767,
+   "end": 104.699
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 104.699,
+   "end": 117.185
+  }
+ ],
+ "made_at": "2027-01-01T16:29:39"
+}

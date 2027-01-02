@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-19",
+ "title": "Google、高速モデル Gemini Helium",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月十九日、土曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月19日、土曜日の朝です。"
+  },
+  {
+   "say": "今日は、グーグルの新しい高速モデル、ジェミニ・ヘリウムなど、五本お届けします。",
+   "show": "今日は、Googleの新しい高速モデル、Gemini Heliumなど、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google、高速・低コスト向けのモデル Gemini Helium を公開。単価は Hydrogen と同じで、出力トークンは4割超減ると説明",
+   "points": [
+    "米国時間の12月18日に公開。11月の Gemini 4 Hydrogen を土台に調整したモデル",
+    "料金は100万トークンあたり入力1.50ドル、出力7.50ドル。Hydrogen と同じ",
+    "Gemini アプリでは全ユーザーが対象。Gemini API と Google AI Studio では無料枠でも使える"
+   ],
+   "url": "https://innovatopia.jp/ai/ai-news/123272/",
+   "lines": [
+    {
+     "say": "まずは、グーグルです。高速で低コスト向けの新しいモデル、ジェミニ・ヘリウムを公開しました。",
+     "show": "まずは、Googleです。高速で低コスト向けの新しいモデル、Gemini Heliumを公開しました。"
+    },
+    {
+     "say": "料金は、十一月に出たハイドロジェンと同じ。標準の設定でその最高点に並び、出力のトークンは四割以上減ると説明しています。",
+     "show": "料金は、11月に出たHydrogenと同じ。標準の設定でその最高点に並び、出力のトークンは4割以上減ると説明しています。"
+    }
+   ],
+   "details": [
+    "innovaTopia の12月19日付の記事によると、Google は米国時間の12月18日、高速・低コスト向けのモデル Gemini Helium を公開しました。11月の Gemini 4 Hydrogen を土台に調整したモデルです。Google は、既定の設定で Hydrogen の最高点に並びながら、出力トークンが4割超減ると説明しています。社内の評価では、頼まれていない操作が Hydrogen の半分以下になり、事実と違う主張がほぼ半減したとしています。",
+    "料金は100万トークンあたり入力1.50ドル、出力7.50ドルで、Hydrogen と同じです。扱える長さも100万トークンのまま。思考レベルには minimal が加わって5段階になり、既定は high です。記事は、Artificial Analysis の総合指標で、いちばん高い思考設定の Helium が55、Hydrogen が50だったことと、その設定では1件あたりの費用が Helium のほうがわずかに高かったことも伝えています。",
+    "Gemini API と Google AI Studio では、無料枠と有料枠の両方で使えます。Gemini アプリでは全ユーザーが対象で、無料の利用者には、プロンプトに合うときに自動のモデル選択で使われます。検索の AI モードでは、Google AI Pro と Ultra の契約者が対象です。新しい Gemini エージェントの既定のモデルにもなります。記事は、日本での提供について、発表に記載がないとしています。"
+   ],
+   "link": {
+    "url": "https://innovatopia.jp/ai/ai-news/123272/",
+    "title": "Google「Gemini Helium」公開、単価はHydrogenと同じ 変わるのは使うトークンの量と無駄な動き",
+    "site": "innovaTopia",
+    "image": "https://innovatopia.jp/inv-content/uploads/2026/12/gemini-helium.jpg"
+   }
+  },
+  {
+   "label": "Noetra、初の大規模言語モデル2種を発表。重みの提供は国内の法人・団体に限り、非商用・審査制",
+   "points": [
+    "12月18日に発表。1,100億パラメータの Noetra-110B と、2,260億パラメータの Noetra-226B-A20B",
+    "経済産業省と NEDO の FRONTia プロジェクトの、初の開発成果。重みの利用申請の受け付けを開始",
+    "対象は審査を通った国内の法人・団体で、国内での非商用利用に限る。料金は無償"
+   ],
+   "url": "https://innovatopia.jp/ai/ai-news/123273/",
+   "lines": [
+    {
+     "say": "続いて、日本のノエトラです。初めての大規模言語モデルを、二つ発表しました。経済産業省と、ネドの、プロジェクトの最初の成果です。",
+     "show": "続いて、日本のNoetraです。初めての大規模言語モデルを、2つ発表しました。経済産業省とNEDOのプロジェクトの、最初の成果です。"
+    },
+    {
+     "say": "重みは、審査を通った国内の法人や団体に、無償で提供します。使いみちは、非商用に限られます。",
+     "show": "重みは、審査を通った国内の法人や団体に、無償で提供します。使いみちは、非商用に限られます。"
+    }
+   ],
+   "details": [
+    "innovaTopia の12月19日付の記事によると、Noetra は12月18日、初の大規模言語モデルを2種発表しました。Noetra-110B は1,100億パラメータで、追加学習に向くとされています。Noetra-226B-A20B は2,260億パラメータの MoE 型で、1回の処理で動くのは約200億パラメータです。経済産業省と NEDO の FRONTia プロジェクトによる、初の開発成果です。",
+    "同じ日に、学習済みの重みの利用申請の受け付けを始めました。対象は、審査を通った国内の法人・団体で、国内での非商用利用（研究開発や社内業務など）に限ります。料金は無償です。個人や、海外の拠点・子会社は対象外で、誰でもダウンロードできる形での公開はしていません。商用利用できるモデルは検討中とされています。",
+    "評価は同社自身によるもので、226B-A20B は、8種類のベンチマークの総合スコアが gpt-oss-120b や Qwen3-235B-A22B-Thinking-2507 と同等以上だったとしています。一方、科学的な推論を測る GPQA Diamond では、両モデルを下回りました。Noetra は東京都渋谷区の AI 開発会社で、ソニーグループ、ソフトバンク、NEC、ホンダを中心に設立され、2026年7月に事業を始めています。"
+   ],
+   "link": {
+    "url": "https://innovatopia.jp/ai/ai-news/123273/",
+    "title": "Noetraが初の大規模言語モデル2種を発表 提供は国内の法人・団体に限り、非商用・審査制",
+    "site": "innovaTopia",
+    "image": "https://innovatopia.jp/inv-content/uploads/2026/12/noetra-llm.jpg"
+   }
+  },
+  {
+   "label": "Perplexity、コーディングエージェント Perplexity for Engineering を公開。作業の途中でモデルを切り替えられる",
+   "points": [
+    "手元の PC、リモートのマシン、クラウドで動くコーディングエージェント。Mac アプリと CLI で提供",
+    "作業の途中でモデルを切り替えたり、書くモデルと確かめるモデルを組み合わせたりできる",
+    "対象は Pro、Max と、セルフサービスの Enterprise。ブラウザーと Windows は「近日中」"
+   ],
+   "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
+   "lines": [
+    {
+     "say": "三本目は、パープレキシティです。コードを書くエージェント、パープレキシティ・フォー・エンジニアリングを公開しました。",
+     "show": "3本目は、Perplexityです。コードを書くエージェント、Perplexity for Engineeringを公開しました。"
+    },
+    {
+     "say": "作業の途中で、使うモデルを切り替えられます。ノートパソコンを閉じたあとも、別のマシンで作業を続けるそうです。",
+     "show": "作業の途中で、使うモデルを切り替えられます。ノートPCを閉じたあとも、別のマシンで作業を続けるそうです。"
+    }
+   ],
+   "details": [
+    "TestingCatalog の12月17日付の記事によると、Perplexity は、コーディングエージェントの Perplexity for Engineering を公開しました。手元の PC、リモートのマシン、クラウドで動きます。ノート PC やワークステーション、リモートの Linux や GPU のサーバーを、Mac アプリと Perplexity CLI につなげられ、Claude Code、Codex、Cursor からスキルや MCP、セッションを取り込めます。",
+    "作業の途中で先端のモデルを切り替えたり、1つがコードを書き、もう1つがそれを確かめるように、2つのモデルを組み合わせたりできます。ノート PC を閉じたあとも作業は続き、Web、Slack、iOS、Android から進み具合を追って、差分を確かめられます。記事によると、Perplexity CLI は、Artificial Analysis の Coding Agent Index v2.1 で60.2を記録し、首位になりました。",
+    "Mac アプリと、macOS・Linux 向けの Perplexity CLI で、Pro、Max と、セルフサービスの Enterprise の契約者が使えます。ブラウザー、Windows などへの対応は「近日中」としています。CEO のアラヴィンド・スリニヴァス氏によると、12月の最初の週、同社のプルリクエストの80%が、この道具で作られたそうです。"
+   ],
+   "link": {
+    "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
+    "title": "Perplexity launches Perplexity for Engineering coding agent",
+    "site": "TestingCatalog",
+    "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-41.webp"
+   }
+  },
+  {
+   "label": "Google DeepMind、医療向けの埋め込みモデル EmbeddingGemma for Biomedicine を公開。医療画像・臨床の文章・細胞のデータを1つの空間に",
+   "points": [
+    "医療画像、臨床の文章、単一細胞の遺伝子発現を、1つの共通のベクトル空間に写す、重みを公開したモデル",
+    "全体で7億4,000万パラメータ。CPU や Apple シリコンでも動き、端末向けの版は200MB未満から",
+    "画像と臨床の文章の27の課題のうち26で、8億パラメータの MedSigLIP を上回ったと Google"
+   ],
+   "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+   "lines": [
+    {
+     "say": "四本目は、グーグル・ディープマインドです。医療向けの埋め込みモデル、エンベディング・ジェマ・フォー・バイオメディシンを公開しました。",
+     "show": "4本目は、Google DeepMindです。医療向けの埋め込みモデル、EmbeddingGemma for Biomedicineを公開しました。"
+    },
+    {
+     "say": "医療画像、カルテの文章、細胞のデータを、まとめて検索できるようにします。端末向けの版は、二百メガバイト未満からです。",
+     "show": "医療画像、カルテの文章、細胞のデータを、まとめて検索できるようにします。端末向けの版は、200MB未満からです。"
+    }
+   ],
+   "details": [
+    "MarkTechPost の12月18日付の記事によると、Google DeepMind は、医療 AI の開発者向けに、埋め込みモデル EmbeddingGemma for Biomedicine を公開しました。医療画像、臨床の文章、単一細胞の遺伝子発現を、1つの共通のベクトル空間に写します。Gemma 4 をもとにした EmbeddingGemma 2 を調整したもので、Health AI Developer Foundations（HAI-DEF）の一部として提供されます。",
+    "全体で7億4,000万パラメータ。文字と画像を扱うときに動くのは4億4,000万、文字だけなら2億7,000万です。扱える長さは8,192トークン。NVIDIA の GPU のほか、Apple シリコンや CPU でも動き、端末向けの版は200MB未満からです。重みは Hugging Face（申請制）、Kaggle、Google Cloud の Model Garden で配られ、利用には HAI-DEF の利用規約が適用されます。",
+    "数字は Google 自身がモデルカードで報告したものです。画像と臨床の文章の27の課題のうち26で、8億パラメータの MedSigLIP を上回りました。たとえば、胸部 X 線の画像から所見の文章を探す課題（MIMIC-CXR、Recall@5）は49.96で、MedSigLIP は13.66。一方、一般的な埋め込みの指標 MTEB は、もとのモデルの61.36から59.31に下がっています。"
+   ],
+   "link": {
+    "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+    "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+    "site": "MarkTechPost",
+    "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-3-1-scaled.png"
+   }
+  },
+  {
+   "label": "OpenAI、初の「公益インパクト報告書」を公表。週に12億人超が利用、今年は先端モデルの学習を2回止めた",
+   "points": [
+    "2025年の組織再編のあと、初めての報告書。今後は毎年公表する予定",
+    "製品を使う人は週に12億人超（10月時点）。10人に9人以上は無料で使っている",
+    "今年、最も高度なモデルの学習を2回、一時的に止めたと記している"
+   ],
+   "url": "https://www.etvbharat.com/en/technology/openai-impact-report-2026-1-2-billion-weekly-users-agi-gpt-6-3-astra-enn26121803210",
+   "lines": [
+    {
+     "say": "最後は、オープンエーアイです。公益への貢献をまとめた、初めての報告書を公表しました。製品を使う人は、週に十二億人を超えたそうです。",
+     "show": "最後は、OpenAIです。公益への貢献をまとめた、初めての報告書を公表しました。製品を使う人は、週に12億人を超えたそうです。"
+    },
+    {
+     "say": "十人のうち九人以上は、無料で使っています。今年、最も高度なモデルの学習を、二回止めたことも明かしました。",
+     "show": "10人のうち9人以上は、無料で使っています。今年、最も高度なモデルの学習を、2回止めたことも明かしました。"
+    }
+   ],
+   "details": [
+    "ETV Bharat の12月18日付の記事によると、OpenAI は、初めての「Public Benefit Impact Report」を公表しました。2025年の組織再編のあと初めての報告書で、今後は毎年公表する予定です。OpenAI Group PBC は公益法人（public benefit corporation）として運営され、非営利の OpenAI Foundation が支配しています。",
+    "報告書によると、OpenAI の製品を使う人は、2026年10月の時点で週に12億人超。10人に9人以上は無料で使っています（9月時点）。180の国と地域で、150近い言語で使われ、週に3億人以上が健康について質問しています。また、33か国の少なくとも2万人の研究者に、最も高度なモデルを無料で提供しているとしています。",
+    "安全については、今年、最も高度なモデルの学習を2回、一時的に止めたと記しています。記事は、その理由の詳しい説明は伝えていません。10代の利用者の保護を広げたことなども挙げています。記事は、この報告書は OpenAI 自身による説明で、内容は第三者による確認を受けていないと注記しています。"
+   ],
+   "link": {
+    "url": "https://www.etvbharat.com/en/technology/openai-impact-report-2026-1-2-billion-weekly-users-agi-gpt-6-3-astra-enn26121803210",
+    "title": "OpenAI Releases Its First Impact Report, Saying 1.2 Billion People Now Use Its Products Each Week",
+    "site": "ETV Bharat",
+    "image": "https://imgs.etvbharat.com/etvbharat/prod-images/18-12-2026/1200-675-28378176-248-28378176-1797582890771.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、グーグルのジェミニ・ヘリウム。料金はそのままで、無駄な動きを減らしたモデルです。",
+   "show": "今日の注目は、GoogleのGemini Helium。料金はそのままで、無駄な動きを減らしたモデルです。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 114.01,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.445,
+   "show": "おはようございます、AIテックラジオです。12月19日、土曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 6.695,
+   "end": 12.359,
+   "show": "今日は、Googleの新しい高速モデル、Gemini Heliumなど、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.409,
+   "end": 19.788,
+   "show": "まずは、Googleです。高速で低コスト向けの新しいモデル、Gemini Heliumを公開しました。",
+   "part": 1
+  },
+  {
+   "start": 20.038,
+   "end": 29.403,
+   "show": "料金は、11月に出たHydrogenと同じ。標準の設定でその最高点に並び、出力のトークンは4割以上減ると説明しています。",
+   "part": 1
+  },
+  {
+   "start": 30.453,
+   "end": 40.629,
+   "show": "続いて、日本のNoetraです。初めての大規模言語モデルを、2つ発表しました。経済産業省とNEDOのプロジェクトの、最初の成果です。",
+   "part": 2
+  },
+  {
+   "start": 40.879,
+   "end": 48.634,
+   "show": "重みは、審査を通った国内の法人や団体に、無償で提供します。使いみちは、非商用に限られます。",
+   "part": 2
+  },
+  {
+   "start": 49.684,
+   "end": 56.639,
+   "show": "3本目は、Perplexityです。コードを書くエージェント、Perplexity for Engineeringを公開しました。",
+   "part": 3
+  },
+  {
+   "start": 56.889,
+   "end": 64.174,
+   "show": "作業の途中で、使うモデルを切り替えられます。ノートPCを閉じたあとも、別のマシンで作業を続けるそうです。",
+   "part": 3
+  },
+  {
+   "start": 65.224,
+   "end": 72.755,
+   "show": "4本目は、Google DeepMindです。医療向けの埋め込みモデル、EmbeddingGemma for Biomedicineを公開しました。",
+   "part": 4
+  },
+  {
+   "start": 73.005,
+   "end": 82.061,
+   "show": "医療画像、カルテの文章、細胞のデータを、まとめて検索できるようにします。端末向けの版は、200MB未満からです。",
+   "part": 4
+  },
+  {
+   "start": 83.111,
+   "end": 93.532,
+   "show": "最後は、OpenAIです。公益への貢献をまとめた、初めての報告書を公表しました。製品を使う人は、週に12億人を超えたそうです。",
+   "part": 5
+  },
+  {
+   "start": 93.782,
+   "end": 102.07,
+   "show": "10人のうち9人以上は、無料で使っています。今年、最も高度なモデルの学習を、2回止めたことも明かしました。",
+   "part": 5
+  },
+  {
+   "start": 103.12,
+   "end": 109.573,
+   "show": "今日の注目は、GoogleのGemini Helium。料金はそのままで、無駄な動きを減らしたモデルです。",
+   "part": 6
+  },
+  {
+   "start": 109.823,
+   "end": 111.957,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.409
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.409,
+   "end": 30.453
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.453,
+   "end": 49.684
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.684,
+   "end": 65.224
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.224,
+   "end": 83.111
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 83.111,
+   "end": 103.12
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 103.12,
+   "end": 114.007
+  }
+ ],
+ "made_at": "2026-12-19T08:35:08"
+}

@@ -1,0 +1,312 @@
+{
+ "title": "Google、曲の設計図から作る Lyria 4",
+ "opening": [
+  {
+   "say": "おつかれさまです、エーアイ・テックラジオです。十二月十六日、水曜日の夕方です。",
+   "show": "おつかれさまです、AIテックラジオです。12月16日、水曜日の夕方です。"
+  },
+  {
+   "say": "夕方は、グーグルの新しい音楽生成モデル、リリア・フォーなど、五本お届けします。",
+   "show": "夕方は、Google の新しい音楽生成モデル Lyria 4 など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Google DeepMind、音楽生成モデル Lyria 4 を公開。先に曲の設計図を作り、一部だけ直せる",
+   "points": [
+    "最長5分の曲を 48kHz の音で作る。音を出す前に、テンポ・楽器・歌詞・各セクションの設計図を作る",
+    "ドラムやボーカルなどのパートだけを取り出したり、差し替えたりできる。曲はそのままでジャンルの変更も",
+    "Google Flow Music で順次提供。Gemini API と Google AI Studio でも使える"
+   ],
+   "url": "https://www.neowin.net/news/google-announces-lyria-4-with-longer-music-generation-and-more-granular-editing-controls/",
+   "lines": [
+    {
+     "say": "まずは、グーグル・ディープマインドです。音楽を作るモデル、「リリア・フォー」を公開しました。最長五分の曲を作れます。",
+     "show": "まずは、Google DeepMind です。音楽を作るモデル「Lyria 4」を公開しました。最長5分の曲を作れます。"
+    },
+    {
+     "say": "音を出す前に、テンポや楽器、歌詞などの設計図を作るので、曲の一部だけを直せるそうです。",
+     "show": "音を出す前に、テンポや楽器、歌詞などの設計図を作るので、曲の一部だけを直せるそうです。"
+    }
+   ],
+   "details": [
+    "Neowin の記事（12月15日付）によります。これまでは、2月の Lyria 3 が30秒、3月の Lyria 3 Pro が3分でした。設計図があるので、曲全体を作り直さずに、一部分だけを直せます。",
+    "歌声のサンプル、ギターのリフ、ドラムのループ、鼻歌を手がかりとしてアップロードできます。できた曲を、歌い手の声の特徴やメロディを保ったまま、いくつかの言語に翻訳することもできるそうです。",
+    "Gemini API と AI Studio では、歌声のアップロードは「近日」です。Gemini アプリでは、Google AI Ultra の会員への早期プレビューです。作った曲や編集した曲には、すべて SynthID の透かしが入ります。"
+   ],
+   "link": {
+    "url": "https://www.neowin.net/news/google-announces-lyria-4-with-longer-music-generation-and-more-granular-editing-controls/",
+    "title": "Google announces Lyria 4 with longer music generation and more granular editing controls",
+    "site": "Neowin",
+    "image": "https://cdn.neowin.com/news/images/uploaded/2026/12/1797341288_google_lyria_4_full.webp"
+   }
+  },
+  {
+   "label": "Gemini の Mac アプリ、コンピューター操作が無料プランでも。日本も対象",
+   "points": [
+    "Google が12月15日、Mac 版 Gemini のコンピューター操作を無料プランに広げた。有料の契約は不要に",
+    "無料での提供は、米国・インド・日本・韓国の個人の Google アカウント向けで、英語で使う",
+    "Apple のメール、メモ、リマインダー、カレンダー、メッセージと直接つながる機能も追加。こちらは米国のみ"
+   ],
+   "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
+   "lines": [
+    {
+     "say": "続いて、グーグルのジェミニです。マックのアプリを代わりに操作する機能が、無料のプランでも使えるようになりました。",
+     "show": "続いて、Google の Gemini です。Mac のアプリを代わりに操作する機能が、無料のプランでも使えるようになりました。"
+    },
+    {
+     "say": "対象は、アメリカ、インド、日本、韓国の、個人のアカウントです。いまのところ、英語での提供です。",
+     "show": "対象は、米国、インド、日本、韓国の、個人のアカウントです。いまのところ、英語での提供です。"
+    }
+   ],
+   "details": [
+    "MacRumors の記事（12月15日付）によります。Google の発表は、Gemini のリリースノートに載っています。手元のファイル、デスクトップのアプリ、Web をまたぐ繰り返しの作業を任せられます。",
+    "Gemini は専用の仮想ディスプレイの中で動くので、自分の画面とカーソルはそのまま使えます。使ってよいアプリは自分で選び、操作のようすはチャットで見られます。ワンクリックで止められ、慎重さが要る操作の前には確認を求めます。",
+    "Apple のアプリとの直接の連携は、米国だけです。チャットの中で、すぐ使えるファイルをいくつかの形式で作る機能なども、世界で順次提供されます。"
+   ],
+   "link": {
+    "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
+    "title": "Gemini's Mac Computer Use Feature is Now Free",
+    "site": "MacRumors",
+    "image": "https://images.macrumors.com/t/pPDCn-hQtSI9kC8urpqYAeRxKF0=/2000x/article-new/2026/04/gemini-for-mac-app-google.jpg"
+   }
+  },
+  {
+   "label": "Google、判断モデル Gemini Decision 2 を公開。応答は120〜170ミリ秒、料金は据え置き",
+   "points": [
+    "文章を書かずに、はい・いいえ、選択、採点で答える「判断モデル」の新しい版。12月15日に公開",
+    "Artificial Analysis の Decision Index は79で首位タイ、13ポイント上がったと発表。API の応答は120〜170ミリ秒",
+    "料金は入力100万トークンあたり0.10ドル、出力は0ドル。Google AI Studio で利用できる"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "lines": [
+    {
+     "say": "三本目も、グーグルです。文章を書かずに、はい、いいえや、選択で答える判断モデル、「ジェミニ・ディシジョン・ツー」を公開しました。",
+     "show": "3本目も、Google です。文章を書かずに、はい・いいえや選択で答える判断モデル「Gemini Decision 2」を公開しました。"
+    },
+    {
+     "say": "応答は、百二十から百七十ミリ秒。前のモデルより速く、料金は変わらないと発表しています。",
+     "show": "応答は、120〜170ミリ秒。前のモデルより速く、料金は変わらないと発表しています。"
+    }
+   ],
+   "details": [
+    "Google の発表（12月15日付）です。1つの入力に対して、数百の質問（はい・いいえ、選択、基準に沿った採点）にまとめて答えます。入力は1回分だけ課金され、質問の数では変わりません。",
+    "入力は、文章、画像、音声、動画、PDF で、1回のリクエストで最大25万6,000トークンです。Google AI Studio には、試作用の無料枠があります。",
+    "Gemini for business では公開プレビューです。OpenRouter、LangChain、LiteLLM などからも使えます。これまでの利用者は、モデルの指定を gemini-decision-2 に変えます。"
+   ],
+   "link": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "site": "Google",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
+   }
+  },
+  {
+   "label": "Anthropic、経済指標の報告書を公表。AI は米国の労働生産性の伸びを年0.3〜1ポイント押し上げたと推定",
+   "points": [
+    "AI の影響を受けやすい上位4分の1の産業では、労働生産性が2022年の終わりから20%超の伸び。ほかの産業は3%",
+    "AI は2025年以降、米国の労働生産性の伸びを年0.3〜1ポイント押し上げたと推定。原因は AI だけではなさそうだとも",
+    "失業率と賃金には、AI の影響を受けやすいかどうかによる違いは見られなかった"
+   ],
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "lines": [
+    {
+     "say": "四本目は、アンソロピックの経済の報告書です。エーアイは、二千二十五年以降、アメリカの労働生産性の伸びを、年にれいてんさんから一ポイント押し上げた、と推定しています。",
+     "show": "4本目は、Anthropic の経済の報告書です。AI は、2025年以降、米国の労働生産性の伸びを、年に0.3〜1ポイント押し上げた、と推定しています。"
+    },
+    {
+     "say": "一方で、失業率や賃金には、エーアイの影響を受けやすい仕事かどうかによる違いは、見られなかったそうです。",
+     "show": "一方で、失業率や賃金には、AI の影響を受けやすい仕事かどうかによる違いは、見られなかったそうです。"
+    }
+   ],
+   "details": [
+    "報告書「Undercurrents」（12月15日付）です。影響を受けやすい産業の生産性の伸びは、2025年以降、ほかの産業より年に約6ポイント速くなっています。ただし著者らは、この差は AI の効果を大きく見せているのではないかとしています。",
+    "原因は AI だけではなさそうだ、とも書いています。リモートワーク、金利の変動、貿易が、同じ時期に重なっているためです。単純に引きのばすと年4.4ポイントになりますが、ほかのデータと合わせにくいとしています。",
+    "影響を受けやすい働き手とそうでない働き手の失業率の差は、2022年から約マイナス1ポイントのままです。実質の時給は、2012年からほぼ同じように伸び、2025年以降はどちらも伸びが止まっています。"
+   ],
+   "link": {
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "title": "Anthropic Economic Index report: Undercurrents",
+    "site": "Anthropic",
+    "image": "https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg"
+   }
+  },
+  {
+   "label": "OpenAI、企業のAI利用の調査を公表。先頭の企業と一般的な企業の差は8.1倍に広がる",
+   "points": [
+    "中央値に近い一般的な企業の AI 利用は、この1年で2倍以上に増えた",
+    "上位10%の企業は、利用者1人あたりの出力トークンが一般的な企業の8.1倍（11月）。5月は4.9倍だった",
+    "エージェント型の製品が、企業の出力トークンの76%に。半年前は38%、1年前は3%"
+   ],
+   "url": "https://openai.com/index/enterprise-ai-in-2027/",
+   "lines": [
+    {
+     "say": "最後は、オープンエーアイの調査です。一般的な企業のエーアイの利用は、この一年で二倍以上に増えました。",
+     "show": "最後は、OpenAI の調査です。一般的な企業の AI の利用は、この1年で2倍以上に増えました。"
+    },
+    {
+     "say": "ただ、上位一割の企業との差は、五月の四点九倍から、十一月には八点一倍に広がったそうです。",
+     "show": "ただ、上位1割の企業との差は、5月の4.9倍から、11月には8.1倍に広がったそうです。"
+    }
+   ],
+   "details": [
+    "OpenAI の発表（12月15日付）です。「一般的な企業」は、利用の量が中央値に近い企業のことです。",
+    "差は、利用している人1人あたりの出力トークンの量で比べています。上位10%の企業は、2026年11月の時点で、一般的な企業の8.1倍でした。",
+    "エージェント型の製品の割合は、2026年11月の終わりごろの数字です。例として、BNY は法務の確認にかかる時間を75%減らしたと紹介されています。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/enterprise-ai-in-2027/",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "site": "OpenAI",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "夕方の注目は、グーグルのリリア・フォー。先に曲の設計図を作って、一部だけを直せる、音楽生成モデルでした。",
+   "show": "夕方の注目は、Google の Lyria 4。先に曲の設計図を作って、一部だけを直せる、音楽生成モデルでした。"
+  },
+  {
+   "say": "それでは、今日も一日おつかれさまでした。",
+   "show": "それでは、今日も一日おつかれさまでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-16",
+ "edition": "pm",
+ "lang": "ja",
+ "seconds": 117.6,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.861,
+   "show": "おつかれさまです、AIテックラジオです。12月16日、水曜日の夕方です。",
+   "part": 0
+  },
+  {
+   "start": 7.111,
+   "end": 13.106,
+   "show": "夕方は、Google の新しい音楽生成モデル Lyria 4 など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 14.156,
+   "end": 23.319,
+   "show": "まずは、Google DeepMind です。音楽を作るモデル「Lyria 4」を公開しました。最長5分の曲を作れます。",
+   "part": 1
+  },
+  {
+   "start": 23.569,
+   "end": 30.15,
+   "show": "音を出す前に、テンポや楽器、歌詞などの設計図を作るので、曲の一部だけを直せるそうです。",
+   "part": 1
+  },
+  {
+   "start": 31.2,
+   "end": 38.688,
+   "show": "続いて、Google の Gemini です。Mac のアプリを代わりに操作する機能が、無料のプランでも使えるようになりました。",
+   "part": 2
+  },
+  {
+   "start": 38.938,
+   "end": 47.077,
+   "show": "対象は、米国、インド、日本、韓国の、個人のアカウントです。いまのところ、英語での提供です。",
+   "part": 2
+  },
+  {
+   "start": 48.127,
+   "end": 58.783,
+   "show": "3本目も、Google です。文章を書かずに、はい・いいえや選択で答える判断モデル「Gemini Decision 2」を公開しました。",
+   "part": 3
+  },
+  {
+   "start": 59.033,
+   "end": 66.105,
+   "show": "応答は、120〜170ミリ秒。前のモデルより速く、料金は変わらないと発表しています。",
+   "part": 3
+  },
+  {
+   "start": 67.155,
+   "end": 79.283,
+   "show": "4本目は、Anthropic の経済の報告書です。AI は、2025年以降、米国の労働生産性の伸びを、年に0.3〜1ポイント押し上げた、と推定しています。",
+   "part": 4
+  },
+  {
+   "start": 79.533,
+   "end": 87.01,
+   "show": "一方で、失業率や賃金には、AI の影響を受けやすい仕事かどうかによる違いは、見られなかったそうです。",
+   "part": 4
+  },
+  {
+   "start": 88.06,
+   "end": 95.409,
+   "show": "最後は、OpenAI の調査です。一般的な企業の AI の利用は、この1年で2倍以上に増えました。",
+   "part": 5
+  },
+  {
+   "start": 95.659,
+   "end": 103.062,
+   "show": "ただ、上位1割の企業との差は、5月の4.9倍から、11月には8.1倍に広がったそうです。",
+   "part": 5
+  },
+  {
+   "start": 104.112,
+   "end": 112.421,
+   "show": "夕方の注目は、Google の Lyria 4。先に曲の設計図を作って、一部だけを直せる、音楽生成モデルでした。",
+   "part": 6
+  },
+  {
+   "start": 112.671,
+   "end": 115.551,
+   "show": "それでは、今日も一日おつかれさまでした。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.156
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.156,
+   "end": 31.2
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.2,
+   "end": 48.127
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.127,
+   "end": 67.155
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.155,
+   "end": 88.06
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 88.06,
+   "end": 104.112
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 104.112,
+   "end": 117.601
+  }
+ ],
+ "made_at": "2026-12-16T16:29:29"
+}

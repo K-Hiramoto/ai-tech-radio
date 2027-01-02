@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-21",
+ "title": "OpenAI、BSD予想のランクを証明と公表",
+ "opening": [
+  {
+   "say": "おはようございます、エーアイ・テックラジオです。十二月二十一日、月曜日の朝です。",
+   "show": "おはようございます、AIテックラジオです。12月21日、月曜日の朝です。"
+  },
+  {
+   "say": "今日は、オープンエーアイが公表した数学の証明など、五本お届けします。",
+   "show": "今日は、OpenAIが公表した数学の証明など、5本お届けします。"
+  }
+ ],
+ "news": [
+  {
+   "label": "OpenAI、社内のモデルがバーチ・スウィンナートン=ダイアー予想のランクの部分を証明したと公表。社外の検証はこれから",
+   "points": [
+    "有理数体上の楕円曲線について、ランクが L 関数の s=1 での零点の位数に等しいことを証明したと主張。予想の全体ではない",
+    "12月19日に、論文、関連する論文3本、Lean のコードを公開。主論文は約900ページと報じられている",
+    "OpenAI は論文を「生の研究データ」と呼び、社外で確かめた人がいるとは述べていない"
+   ],
+   "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+   "lines": [
+    {
+     "say": "まずは、オープンエーアイです。社内のモデルが、数学の未解決問題、バーチ・スウィンナートン・ダイアー予想のうち、ランクに関する部分を証明したと公表しました。",
+     "show": "まずは、OpenAIです。社内のモデルが、数学の未解決問題、バーチ・スウィンナートン=ダイアー予想のうち、ランクに関する部分を証明したと公表しました。"
+    },
+    {
+     "say": "論文は、およそ九百ページと報じられています。証明を機械で確かめる、リーンのコードも公開しましたが、社外の検証は、まだこれからです。",
+     "show": "論文は、およそ900ページと報じられています。証明を機械で確かめる、Leanのコードも公開しましたが、社外の検証は、まだこれからです。"
+    }
+   ],
+   "details": [
+    "The Next Web の12月20日付の記事によると、OpenAI の未公開の社内モデルが、バーチ・スウィンナートン=ダイアー予想のランクの部分を証明したとされています。この予想は、クレイ数学研究所の7つのミレニアム懸賞問題の1つで、賞金は各100万ドルです。主論文は、有理数体上の楕円曲線について、ランクが L 関数の s=1 での零点の位数に等しいと主張しています。最初のゼロでない係数についての公式は、一般の場合には決めておらず、予想の全体を証明したという主張ではありません。",
+    "証明と関連する論文3本、Lean のコードは、12月19日に OpenAI の公開の数学リポジトリに置かれました。関連する論文は、数体上のアーベル多様体のテイト・シャファレヴィッチ群の有限性、これらの曲線の L 関数についてのリーマン予想、正標数での因子についてのテイト予想を扱います。記事は The Verge の報道として、主論文は約900ページだと伝えています。Lean のファイルは23,600個で、ランクの結果、有限性、楕円曲線版のリーマン予想などを扱っているとのことです。",
+    "記事によると、OpenAI は、社外の誰かがこの成果を確かめたとは述べていません。リポジトリでは、論文を、磨かれた学術論文ではなく「生の研究データ」と呼び、形式化していない結果には問題があるかもしれないと注意しています。クレイ数学研究所の賞には、出版と、少なくとも2年の検証を経て分野で広く受け入れられることが必要で、同研究所はこの結果を公には認めていないと記事は伝えています。"
+   ],
+   "link": {
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+    "title": "OpenAI calls its Birch and Swinnerton-Dyer proof 'raw research data'",
+    "site": "The Next Web",
+    "image": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.jpg"
+   }
+  },
+  {
+   "label": "OpenAI、自社のモデルが Etched のチップ向けの推論カーネルを書き、28時間で性能の上限の見積もりの97%に達したと発表",
+   "points": [
+    "Etched のチップの設計は、モデルの学習データになかった。資料を渡して、Kimi-K3 向けのカーネルを書かせた",
+    "28時間で、ルーフライン（性能の上限の見積もり）の97%に。出力は基準とほぼ同じ",
+    "専門の技術者らが最適化した実装からも、1チップあたりの処理量を30時間で14.21%伸ばした"
+   ],
+   "url": "https://openai.com/index/faster-inference-with-etched/",
+   "lines": [
+    {
+     "say": "続いて、こちらもオープンエーアイ。自社のモデルが、エッチドのチップ向けに、推論用のプログラムを書いたと発表しました。",
+     "show": "続いて、こちらもOpenAI。自社のモデルが、Etchedのチップ向けに、推論用のプログラムを書いたと発表しました。"
+    },
+    {
+     "say": "学習データにない設計のチップでしたが、資料を読んで、二十八時間で、性能の上限の見積もりの、九十七パーセントに達したそうです。",
+     "show": "学習データにない設計のチップでしたが、資料を読んで、28時間で、性能の上限の見積もりの、97%に達したそうです。"
+    }
+   ],
+   "details": [
+    "OpenAI は12月18日、Etched との共同の取り組みを発表しました。OpenAI のモデルに、Etched のプログラミングのモデルと設計についての資料を渡しました。この設計は、モデルの学習データには含まれていなかったとしています。",
+    "モデルは、Kimi-K3 の Gated MLA というカーネルを、数値的に正確な形で書き、28時間でルーフラインの97%まで最適化したと発表しています。ルーフラインは、ハードウェアの計算とメモリ帯域の限界から決まる、性能の上限の見積もりです。基準の出力とのコサイン類似度は0.999を超えたとしています。",
+    "Kimi-K3 のプリフィルでは、専門のカーネル技術者とAIエージェントがすでに最適化した実装から始めて、1チップあたりの処理量を30時間で14.21%伸ばしたとのことです。DeepSeek-V3.1 のデコードは、同時256件で116%速くなったとしています。OpenAI はこれらを初期の結果と呼び、Etched との協力を続けるとしています。"
+   ],
+   "link": {
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "title": "From better models to faster inference with Etched",
+    "site": "OpenAI",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
+   }
+  },
+  {
+   "label": "AMD、7,630億パラメータの DeepSeek V4.1 Flash を、メモリ192GB の Ryzen 搭載 PC で動かせると発表。最大で毎秒32トークン",
+   "points": [
+    "Ryzen AI Max PRO 400 シリーズと最大192GB のメモリを載せた PC で、DeepSeek V4.1 Flash 1214 が手元で動く",
+    "1,960億パラメータの参照テーブル（Engram）を、高速な NVMe SSD に置く。メモリ170GB 超と SSD 135GB が要る",
+    "AMD の試験で、Linux 上で最大毎秒32トークン。暫定の数字だとしている"
+   ],
+   "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+   "lines": [
+    {
+     "say": "三本目は、エーエムディーです。七千六百三十億パラメータのモデル、ディープシーク・ブイよんてんいち・フラッシュを、ライゼンを載せたパソコンで動かせると発表しました。",
+     "show": "3本目は、AMDです。7,630億パラメータのモデル、DeepSeek V4.1 Flashを、Ryzenを載せたパソコンで動かせると発表しました。"
+    },
+    {
+     "say": "メモリは、百九十二ギガバイト。モデルの一部を、エスエスディーに置くのがポイントで、速さは、最大で毎秒三十二トークンだそうです。",
+     "show": "メモリは、192GB。モデルの一部を、SSDに置くのがポイントで、速さは、最大で毎秒32トークンだそうです。"
+    }
+   ],
+   "details": [
+    "AMD は12月18日、DeepSeek V4.1 Flash 1214 を、Ryzen AI Max PRO 400 シリーズのプロセッサーと最大192GB のユニファイドメモリを載せた PC で、手元で動かせると発表しました。AMD の説明では、このモデルは、5,520億パラメータの本体、1,960億パラメータの Engram という参照テーブル、140億パラメータのドラフターからなり、合計は7,630億パラメータです。",
+    "Engram の参照は結果が決まっているので、テーブルを GPU のメモリの外、高速な NVMe SSD に置けると AMD は説明しています。Unsloth による IQ2_XXS の量子化版では、GPU から使えるメモリが170GB 超と、高速な NVMe が135GB 必要です。AMD は、このモデルを手元で動かせるメモリを持つ x86 の製品は自社のものだけだと主張しています。",
+    "試験には、Ryzen AI Max+ PRO 495 と192GB のメモリを載せた機材を使い、Linux 上で最大毎秒32トークンだったとしています。文脈は256K、投機的デコードを使う設定です。AMD は、この数字は暫定で、性能は変わりうるとしています。LM Studio、Unsloth Desktop、Lemonade から使えます。"
+   ],
+   "link": {
+    "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+    "title": "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs",
+    "site": "AMD",
+    "image": "https://www.amd.com/content/dam/amd/en/images/blogs/designs/5881351-amd-deepseek-blog/5881351-amd-deepseek.jpg"
+   }
+  },
+  {
+   "label": "Google、コードの構造をグラフにしてAIエージェントに渡す SpannerCG をオープンソースで公開。トークンは最大50%減と説明",
+   "points": [
+    "コードの構文、定義、呼び出しの経路、リポジトリをまたぐ依存を、Spanner のグラフに入れる。MCP のツールとして使う",
+    "社内の比較で、トークンは最大50%、ツールの呼び出しは最大65%減ったと説明",
+    "Claude Code、Google Antigravity、OpenAI Codex 向けのプラグインがある"
+   ],
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "lines": [
+    {
+     "say": "四本目は、グーグルです。コードのつながりをグラフにして、エーアイのエージェントに渡す道具、スパナー・シージーを、オープンソースで公開しました。",
+     "show": "4本目は、Googleです。コードのつながりをグラフにして、AIのエージェントに渡す道具、SpannerCGを、オープンソースで公開しました。"
+    },
+    {
+     "say": "ファイルを何度も読み直さずに済むので、使うトークンは最大で五十パーセント、ツールの呼び出しは、最大で六十五パーセント減ると説明しています。",
+     "show": "ファイルを何度も読み直さずに済むので、使うトークンは最大で50%、ツールの呼び出しは、最大で65%減ると説明しています。"
+    }
+   ],
+   "details": [
+    "Google Cloud は12月19日、Spanner code graph（SpannerCG）を公開しました。コードの構文の構造、シンボルの定義、呼び出しの経路、リポジトリをまたぐ依存関係を、Spanner のグラフに入れる、オープンソースの道具です。エージェントは、ファイルを何度も調べる代わりに、グラフに問い合わせます。Google は、エージェントは会話のターンとトークンの40〜60%を、コードを探すことに使いがちだと説明しています。",
+    "オープンソースのリポジトリを使った社内の比較で、ふつうのファイル検索に比べて、トークンは最大50%、ツールの呼び出しは最大65%減ったとしています。減り方は、コードベースの構造、言語、モデルの推論の設定などで変わったとのことです。",
+    "Claude Code、Google Antigravity、OpenAI Codex 向けのプラグインがあり、MCP に対応するほかのエージェントも CLI からつなげます。ソースコードは利用者の環境に残り、グラフのメタデータだけを利用者自身の Spanner のインスタンスに入れるしくみです。コードは GitHub で公開されています。"
+   ],
+   "link": {
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "title": "Cut AI coding agent token costs with code graphs on Spanner",
+    "site": "Google Cloud Blog",
+    "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png"
+   }
+  },
+  {
+   "label": "Grok Build、クラウドのエージェントが macOS の仮想マシンで iOS アプリをビルド・テストできるように。ベータ提供",
+   "points": [
+    "macOS の仮想マシンに、Xcode 27.2 と 26.6、iOS Simulator が入っている。ベータ版",
+    "CocoaPods と Homebrew に対応。リポジトリの取得からビルドまでエージェントが進められる",
+    "エージェントを、違う OS で同時に動かせる。Windows の仮想マシンは12月16日に対応"
+   ],
+   "url": "https://cryptobriefing.com/grok-build-cloud-agents-ios-xcode/",
+   "lines": [
+    {
+     "say": "最後は、グロック・ビルドです。クラウドで動くエージェントが、マックオーエスの仮想マシンを使えるようになりました。",
+     "show": "最後は、Grok Buildです。クラウドで動くエージェントが、macOSの仮想マシンを使えるようになりました。"
+    },
+    {
+     "say": "エックスコードと、アイオーエス・シミュレーターが入っていて、手元にマックがなくても、アイオーエスのアプリを、ビルドしてテストできます。まだベータ版です。",
+     "show": "Xcodeと、iOS Simulatorが入っていて、手元にMacがなくても、iOSのアプリを、ビルドしてテストできます。まだベータ版です。"
+    }
+   ],
+   "details": [
+    "Crypto Briefing の12月18日付の記事によると、Grok Build は X への投稿で、Cloud Agents の更新を発表しました。エージェントが、ベータ版の macOS の仮想マシンで、Xcode を使って iOS アプリをビルドし、テストできます。仮想マシンには、Xcode 27.2 と 26.6、iOS Simulator があらかじめ入っています。",
+    "macOS の仮想マシンは CocoaPods と Homebrew に対応していて、エージェントは、リポジトリの取得からビルドの実行まで進められます。開発者は、macOS のプラットフォームを選び、インストール用のスクリプトを設定します。記事は、料金やプラン、提供する地域には触れていません。",
+    "Cloud Agents は、違う OS で同時に動かせるようになりました。記事によると、Windows の仮想マシンへの対応は12月16日、Android アプリは12月17日に始まっています。iOS と Android のアプリからは、エージェントを離れた場所から操作し、様子を見られます。"
+   ],
+   "link": {
+    "url": "https://cryptobriefing.com/grok-build-cloud-agents-ios-xcode/",
+    "title": "Grok Build's Cloud Agents can now run in parallel and build iOS apps in Xcode",
+    "site": "Crypto Briefing",
+    "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/18132228/library-grok-build-s-cloud-agents-can-now-run-in-parallel-and-bu.jpg"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、オープンエーアイが公表した数学の証明。社外の検証は、これからです。",
+   "show": "今日の注目は、OpenAIが公表した数学の証明。社外の検証は、これからです。"
+  },
+  {
+   "say": "それでは今日も、いってらっしゃい。",
+   "show": "それでは今日も、いってらっしゃい。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "lang": "ja",
+ "seconds": 124.36,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.829,
+   "show": "おはようございます、AIテックラジオです。12月21日、月曜日の朝です。",
+   "part": 0
+  },
+  {
+   "start": 7.079,
+   "end": 12.178,
+   "show": "今日は、OpenAIが公表した数学の証明など、5本お届けします。",
+   "part": 0
+  },
+  {
+   "start": 13.228,
+   "end": 24.097,
+   "show": "まずは、OpenAIです。社内のモデルが、数学の未解決問題、バーチ・スウィンナートン=ダイアー予想のうち、ランクに関する部分を証明したと公表しました。",
+   "part": 1
+  },
+  {
+   "start": 24.347,
+   "end": 34.342,
+   "show": "論文は、およそ900ページと報じられています。証明を機械で確かめる、Leanのコードも公開しましたが、社外の検証は、まだこれからです。",
+   "part": 1
+  },
+  {
+   "start": 35.392,
+   "end": 43.552,
+   "show": "続いて、こちらもOpenAI。自社のモデルが、Etchedのチップ向けに、推論用のプログラムを書いたと発表しました。",
+   "part": 2
+  },
+  {
+   "start": 43.802,
+   "end": 53.231,
+   "show": "学習データにない設計のチップでしたが、資料を読んで、28時間で、性能の上限の見積もりの、97%に達したそうです。",
+   "part": 2
+  },
+  {
+   "start": 54.281,
+   "end": 64.735,
+   "show": "3本目は、AMDです。7,630億パラメータのモデル、DeepSeek V4.1 Flashを、Ryzenを載せたパソコンで動かせると発表しました。",
+   "part": 3
+  },
+  {
+   "start": 64.985,
+   "end": 74.35,
+   "show": "メモリは、192GB。モデルの一部を、SSDに置くのがポイントで、速さは、最大で毎秒32トークンだそうです。",
+   "part": 3
+  },
+  {
+   "start": 75.4,
+   "end": 84.829,
+   "show": "4本目は、Googleです。コードのつながりをグラフにして、AIのエージェントに渡す道具、SpannerCGを、オープンソースで公開しました。",
+   "part": 4
+  },
+  {
+   "start": 85.079,
+   "end": 94.477,
+   "show": "ファイルを何度も読み直さずに済むので、使うトークンは最大で50%、ツールの呼び出しは、最大で65%減ると説明しています。",
+   "part": 4
+  },
+  {
+   "start": 95.527,
+   "end": 102.556,
+   "show": "最後は、Grok Buildです。クラウドで動くエージェントが、macOSの仮想マシンを使えるようになりました。",
+   "part": 5
+  },
+  {
+   "start": 102.806,
+   "end": 112.395,
+   "show": "Xcodeと、iOS Simulatorが入っていて、手元にMacがなくても、iOSのアプリを、ビルドしてテストできます。まだベータ版です。",
+   "part": 5
+  },
+  {
+   "start": 113.445,
+   "end": 119.931,
+   "show": "今日の注目は、OpenAIが公表した数学の証明。社外の検証は、これからです。",
+   "part": 6
+  },
+  {
+   "start": 120.181,
+   "end": 122.314,
+   "show": "それでは今日も、いってらっしゃい。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 13.228
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.228,
+   "end": 35.392
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.392,
+   "end": 54.281
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 54.281,
+   "end": 75.4
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 75.4,
+   "end": 95.527
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 95.527,
+   "end": 113.445
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 113.445,
+   "end": 124.364
+  }
+ ],
+ "made_at": "2026-12-21T08:30:47"
+}
